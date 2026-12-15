@@ -1,0 +1,91 @@
+{
+  "historicalPNG": 615,
+  "newPNG": 74,
+  "roiChecks": 306,
+  "frameDifferenceCounters": 72,
+  "maxMAEDifference": 5.551115123125783e-17,
+  "maxChangedFractionDifference": 0,
+  "maxForegroundRecallDifference": 0,
+  "frameCounterMismatches": 0,
+  "desktopRGB": {
+    "frames": 30,
+    "changed": 0
+  },
+  "chainRGB": {
+    "frames": 12,
+    "changed": 0
+  },
+  "frozenRGB": {
+    "frames": 18,
+    "changed": 0
+  },
+  "join": {
+    "color810": {
+      "outside": 211,
+      "inside": 40,
+      "extra": 30,
+      "ssim": 0.9365204194995954,
+      "mae": 0.01472311348781937,
+      "changed": 0.5187878787878788,
+      "recall": 0.9491491085899514,
+      "precision": 0.9936373276776246,
+      "bbox": 0
+    },
+    "shape811": {
+      "outside": 243,
+      "inside": 40,
+      "extra": 26,
+      "ssim": 0.9693878397768936,
+      "mae": 0.012306991483462072,
+      "changed": 0.5183333333333333,
+      "recall": 0.9426661264181524,
+      "precision": 0.9944432571062193,
+      "bbox": 0
+    },
+    "gradient811": {
+      "outside": 14,
+      "inside": 37,
+      "extra": 38,
+      "ssim": 0.9699673733368044,
+      "mae": 0.011838978015448604,
+      "changed": 0.2910606060606061,
+      "recall": 0.9896677471636953,
+      "precision": 0.9922811293926468,
+      "bbox": 0
+    }
+  },
+  "headerGradient": {
+    "ssim": 0.9294931146230258,
+    "mae": 0.03223192711428006,
+    "changed": 0.39484848484848484,
+    "recall": 0.9359267734553776,
+    "precision": 0.9538246268656716,
+    "edgePrecision": 0.634974533106961,
+    "bbox": 0,
+    "remainingV85Failures": [
+      "fg.precision",
+      "edge.precision"
+    ]
+  },
+  "glyph": {
+    "benefits": {
+      "ssim": 0.685954408612472,
+      "mae": 0.09001024703666777,
+      "changed": 0.19477401129943503
+    },
+    "chain": {
+      "ssim": 0.5895076254997238,
+      "mae": 0.16872786330102454,
+      "changed": 0.33395532058259475,
+      "changedPixels": 12886,
+      "previousChangedPixels": 13322,
+      "noticeRowsChanged": 6018
+    },
+    "intro": {
+      "ssim": 0.8285552820945467,
+      "mae": 0.0480412324929972,
+      "changed": 0.12042857142857143
+    }
+  },
+  "note": "Pillow/NumPy independently decoded/hash-verified all 615 historical and 74 new screenshots; recalculated 306 ROI MAE/exact RGB/foreground recall, 72 frame counters and accepted full-frame RGB checks. Color proxy and gradient fit are diagnostic, not semantic segmentation. Notice retained. No new original requests."
+}
