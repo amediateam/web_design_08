@@ -1,0 +1,22 @@
+{
+  "mandatory": "PASS_CONTROL_DESKTOP_CHAIN_FAIL_CLOSED",
+  "control": "PASS_51_OF_51",
+  "desktop": "PASS_51_OF_51",
+  "chain": "PASS_51_OF_51",
+  "desktopRGB": "PASS_24_OF_24",
+  "chainRGB": "PASS_12_OF_12",
+  "frozenRGB": "PASS_18_OF_18",
+  "geometry": "PASS_192_OF_192",
+  "protectedGeometry": "PASS_168_OF_168",
+  "color810": "REJECT_3_FROZEN_ROI_1_V85_HEADER",
+  "colorJoin": "PASS_NONREGRESSION_EXPERIMENT_ONLY",
+  "type810": "REJECT_4_FROZEN_ROI_1_V85_HEADER",
+  "headerPreservation": "FAIL_1_OF_12_BOTH_TRIALS",
+  "mobileV85": "PASS_3_OF_3_BOTH_TRIALS",
+  "copy": "FAIL_EXACT_RGB",
+  "notice": "RETAINED",
+  "originalTypography": "HOLD",
+  "continuousMotion": "HOLD",
+  "absoluteParity": "NOT_ACCEPTED",
+  "deployment": "NOT_RUN"
+}

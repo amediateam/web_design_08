@@ -1,0 +1,67 @@
+{
+  "historicalPNG": 553,
+  "newPNG": 62,
+  "roiChecks": 255,
+  "frameDifferenceCounters": 60,
+  "maxMAEDifference": 5.551115123125783e-17,
+  "maxChangedFractionDifference": 0,
+  "maxForegroundRecallDifference": 0,
+  "frameCounterMismatches": 0,
+  "desktopRGB": {
+    "frames": 24,
+    "changed": 0
+  },
+  "chainRGB": {
+    "frames": 12,
+    "changed": 0
+  },
+  "frozenRGB": {
+    "frames": 18,
+    "changed": 0
+  },
+  "join": {
+    "v88": {
+      "outside": 1899,
+      "inside": 97,
+      "sharedOutside": 0
+    },
+    "v89": {
+      "outside": 2256,
+      "inside": 138,
+      "sharedOutside": 0
+    },
+    "color810": {
+      "outside": 211,
+      "inside": 40,
+      "sharedOutside": 211,
+      "ssim": 0.9365204194995954,
+      "mae": 0.01472311348781937,
+      "recall": 0.9491491085899514,
+      "precision": 0.9936373276776246,
+      "bbox": 0
+    },
+    "type810": {
+      "outside": 1899,
+      "inside": 97,
+      "sharedOutside": 0
+    }
+  },
+  "notice": {
+    "changedPixels": 6018,
+    "rows": "827–843",
+    "retained": true
+  },
+  "textExactBudget": {
+    "benefits": {
+      "frozen": 6509,
+      "v89": 7782,
+      "excess": 1273
+    },
+    "chain": {
+      "frozen": 12594,
+      "v89": 13322,
+      "excess": 728
+    }
+  },
+  "notes": "Independent Pillow/NumPy audit verified all archive PNG hashes/dimensions, exact RGB, MAE and modal-bin recall on 255 ROI. Shared background diagnostic is not a replacement for frozen metrics. No new original source requests."
+}
