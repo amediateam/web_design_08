@@ -1,0 +1,123 @@
+{
+  "sourceCommit": "51407307c5543a9d38fa05fe6550e692051ab1d3",
+  "run": 49525413654,
+  "artifact": 16871396503,
+  "archiveSHA256": "08fb67615f1da8b8b9662cb3a4126c3f56208b721c169f772d963a04bb07b288",
+  "experimentsSHA256": "635698e619d20c5bf5079aba8bdcf35ce5e0a98c7b320c32ad3cadfe9af4386f",
+  "acceptedMode": "control",
+  "rejectedModes": [
+    "header",
+    "hero",
+    "devices",
+    "accounts"
+  ],
+  "modes": [
+    {
+      "summary": {
+        "mode": "control",
+        "regions": 51,
+        "regressions": 0,
+        "ssimImproved": 0,
+        "maeImproved": 0,
+        "pixelProxyPass": 0,
+        "failedParity": 50,
+        "hold": 1
+      },
+      "decision": "PASS_REGRESSION",
+      "regressed": []
+    },
+    {
+      "summary": {
+        "mode": "header",
+        "regions": 51,
+        "regressions": 12,
+        "ssimImproved": 22,
+        "maeImproved": 22,
+        "pixelProxyPass": 0,
+        "failedParity": 50,
+        "hold": 1
+      },
+      "decision": "REJECT_REGRESSION",
+      "regressed": [
+        "desktop-1-join",
+        "desktop-2-join",
+        "desktop-3-join",
+        "desktop-4-join",
+        "desktop-5-header",
+        "desktop-5-join",
+        "mobile-1-join",
+        "mobile-2-join",
+        "mobile-3-join",
+        "mobile-4-header",
+        "mobile-4-join",
+        "mobile-5-join"
+      ]
+    },
+    {
+      "summary": {
+        "mode": "hero",
+        "regions": 51,
+        "regressions": 8,
+        "ssimImproved": 5,
+        "maeImproved": 6,
+        "pixelProxyPass": 0,
+        "failedParity": 50,
+        "hold": 1
+      },
+      "decision": "REJECT_REGRESSION",
+      "regressed": [
+        "desktop-0-hero-typography",
+        "desktop-0-hero-cta",
+        "desktop-0-card",
+        "desktop-1-intro-icons",
+        "desktop-1-intro-copy",
+        "mobile-0-hero-cta",
+        "mobile-1-intro-icons",
+        "mobile-1-intro-copy"
+      ]
+    },
+    {
+      "summary": {
+        "mode": "devices",
+        "regions": 51,
+        "regressions": 6,
+        "ssimImproved": 0,
+        "maeImproved": 1,
+        "pixelProxyPass": 0,
+        "failedParity": 50,
+        "hold": 1
+      },
+      "decision": "REJECT_REGRESSION",
+      "regressed": [
+        "desktop-0-card",
+        "desktop-0-phone",
+        "desktop-1-intro-icons",
+        "desktop-1-intro-copy",
+        "mobile-0-card",
+        "mobile-0-phone"
+      ]
+    },
+    {
+      "summary": {
+        "mode": "accounts",
+        "regions": 51,
+        "regressions": 4,
+        "ssimImproved": 1,
+        "maeImproved": 0,
+        "pixelProxyPass": 0,
+        "failedParity": 50,
+        "hold": 1
+      },
+      "decision": "REJECT_REGRESSION",
+      "regressed": [
+        "desktop-2-vault-title",
+        "desktop-3-smart-title",
+        "mobile-2-vault-field",
+        "mobile-3-smart-title"
+      ]
+    }
+  ],
+  "semanticComponentsAccepted": 0,
+  "fullVisualAcceptance": "NOT_ACCEPTED",
+  "notes": "No experiment promoted. Preserve all evidence. Header ten individually improved ROIs, mobile hero one; not sufficient for acceptance. No changes to homepage."
+}

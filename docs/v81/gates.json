@@ -1,0 +1,16 @@
+{
+  "frozenV8": "PASS_SHA256_AND_RECOMPUTE",
+  "controlRegionalRegression": "PASS_51_OF_51",
+  "originalSampledGeometry": "PASS_192_OF_192",
+  "protectedGeometry": "PASS_168_OF_168",
+  "revealPositions": "PASS_12_OF_12_SAMPLED_ONLY",
+  "continuousRevealMotion": "HOLD",
+  "intermediateLocal": "PASS_6_OF_6_ORIGINAL_HOLD",
+  "header": "REJECT_REGRESSION_12",
+  "heroTypography": "REJECT_REGRESSION_8",
+  "phoneCard": "REJECT_REGRESSION_6",
+  "accounts": "REJECT_REGRESSION_4",
+  "absoluteParity": "NOT_ACCEPTED_50_FAIL_1_HOLD",
+  "finalGate": "PENDING_REPEAT_CI",
+  "deployment": "NOT_RUN"
+}

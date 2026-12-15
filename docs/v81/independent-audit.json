@@ -1,0 +1,14 @@
+{
+  "sourceArtifact": 16871396503,
+  "archiveSHA256": "08fb67615f1da8b8b9662cb3a4126c3f56208b721c169f772d963a04bb07b288",
+  "originalArtifact": 16858529444,
+  "verifiedPNG": 60,
+  "regions": 255,
+  "method": "Independent Python Pillow/NumPy decode of original and candidate PNG RGB; direct normalized absolute error, exact per-pixel channel mismatch, luminance population-moment SSIM in nonoverlapping 8x8 windows, including partial edge windows.",
+  "maxMAEError": 5.551115123125783e-17,
+  "maxChangedPixelFractionError": 0,
+  "maxSSIMError": 5.597744490160039e-13,
+  "revealMaxError": 0.01470947265625,
+  "allGeometryMaxError": 0.625,
+  "limitations": "Independent RGB metric recomputation only, not independent semantic or foreground segmentation validation."
+}
