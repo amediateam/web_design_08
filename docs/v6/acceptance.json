@@ -1,0 +1,65 @@
+{
+  "run": 49497066302,
+  "job": 152377676745,
+  "codeCommit": "4702811b5cbbf19c9009e6d78ebe4c85df937a74",
+  "tests": {
+    "nodeV1": 3,
+    "nodeV2": 7,
+    "nodeV3": 6,
+    "nodeV4": 11,
+    "nodeV5": 4,
+    "nodeV6": 3,
+    "python": 4,
+    "browser": 13,
+    "total": 51,
+    "failed": 0
+  },
+  "buildSeconds": 2.32,
+  "browserSeconds": 7.5,
+  "comparisons": [
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "report": {
+        "poseChecks": 567,
+        "poseMax": 0,
+        "meshChecks": 648,
+        "meshMax": 6.661338147750939e-16,
+        "frameChecks": 1296,
+        "frameMax": 0,
+        "mediaChecks": 14
+      }
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "report": {
+        "poseChecks": 567,
+        "poseMax": 0,
+        "meshChecks": 648,
+        "meshMax": 6.661338147750939e-16,
+        "frameChecks": 1296,
+        "frameMax": 0,
+        "mediaChecks": 14
+      }
+    }
+  ],
+  "totals": {
+    "pose": 1134,
+    "mesh": 1296,
+    "framing": 2592,
+    "mediaLifecycleAssertions": 28,
+    "mathematical": 5022,
+    "all": 5050
+  },
+  "historicalV3V5": 8158,
+  "cumulativeMathematicalAndControlledChecks": 13208,
+  "originalDesktopObservations": 6,
+  "originalMobileObservations": 0,
+  "originalInternalMatrixComparisons": 0,
+  "originalPixelComparisons": 0
+}

@@ -15,5 +15,11 @@
   "timelineConstantCandidates": "4_RECORDS_3_DISTINCT_VALUES",
   "sourceMaps": "HOLD",
   "pixelParity": "NOT_TESTED",
-  "deployment": "NOT_RUN"
+  "deployment": "NOT_RUN",
+  "localPoseComposition": "PASS_LOCAL_1134",
+  "localMeshProjection": "PASS_LOCAL_1296",
+  "localFraming": "PASS_LOCAL_2592",
+  "localMediaAdapter": "PASS_LOCAL_28",
+  "frozenIntegrity": "PASS_3_OF_3",
+  "localCI": "PASS_51_OF_51"
 }
