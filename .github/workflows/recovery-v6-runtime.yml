@@ -1,0 +1,26 @@
+name: TARA V6 bounded original browser evidence
+on:
+  push:
+    branches: [recovery/production-audit]
+    paths: ['.github/workflows/recovery-v6-runtime.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  runtime:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci --no-audit --no-fund
+      - run: node --test tests/v6/*.test.mjs
+      - run: npx playwright install chromium
+      - run: node scripts/v6/runtime.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tara-v6-runtime-evidence
+          path: recovery-output/v6.json
+          retention-days: 14
