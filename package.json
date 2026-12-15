@@ -11,7 +11,9 @@
     "test": "node --test tests/*.test.mjs",
     "audit:v2": "node scripts/v2/run.mjs",
     "test:v2": "node --test tests/v2/*.test.mjs",
-    "test:browser": "playwright test"
+    "test:browser": "playwright test",
+    "audit:v3": "node scripts/v3/acquire.mjs",
+    "test:v3": "node --test tests/v3/*.test.mjs"
   },
   "dependencies": {
     "react": "^19.1.1",

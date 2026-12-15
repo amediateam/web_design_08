@@ -1,0 +1,9 @@
+import test from 'node:test'
+import assert from 'node:assert/strict'
+import {graph,resolveImport,extractHTML} from '../../scripts/v3/graph.mjs'
+test('bare imports resolved by import map not fake local paths',()=>{assert.equal(resolveImport('three',{}).kind,'unresolved_bare');assert.equal(resolveImport('three',{imports:{three:'https://cdn.test/three.js'}}).host,'cdn.test');assert.equal(resolveImport('three/addons/x.js',{imports:{'three/addons/':'https://cdn.test/a/'}}).path,'/a/x.js')})
+test('relative module uses actual file base',()=>assert.equal(resolveImport('./x.js',{},'https://tara.com/phone-scene/core.js').path,'/phone-scene/x.js'))
+test('lexical edges preserve duplicate names',()=>{const g=graph('function a(){function tick(){} tick()} function b(){function tick(){} tick()} a(); b();','fixture');assert.equal(g.nodes.filter(n=>n.name==='tick').length,2);assert.equal(new Set(g.edges.filter(e=>g.nodes.some(n=>n.id===e.to&&n.name==='tick')).map(e=>e.to)).size,2)})
+test('extract numeric camera and GSAP metadata',()=>{const g=graph('new THREE.PerspectiveCamera(40,1,0.1,100); gsap.to(obj,{duration:0.8,ease:"power2.out",x:-5});','fixture');assert.equal(g.constructors[0].args[0].value,40);assert.equal(g.calls[0].args[1].properties.duration.value,0.8);assert.equal(g.calls[0].args[1].properties.x.value,-5)})
+test('cleanup is evidence not execution',()=>{const g=graph('function stop(){renderer.dispose();cancelAnimationFrame(id); observer.disconnect()}','fixture');assert.equal(g.cleanup.length,3);assert.equal(g.diagnostics,0)})
+test('extract import map without executing scripts',()=>{const h=extractHTML('<script type="importmap">{"imports":{"three":"https://cdn.test/x.js"}}</script><script type="module">import * as THREE from "three"</script>');assert.equal(h.maps[0].imports.three,'https://cdn.test/x.js');assert.equal(h.scripts.length,2)})

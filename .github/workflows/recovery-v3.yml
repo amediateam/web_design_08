@@ -1,0 +1,28 @@
+name: TARA V3 Scene Graph
+on:
+  push:
+    branches: [recovery/production-audit]
+    paths:
+      - 'scripts/v3/**'
+      - 'tests/v3/**'
+      - '.github/workflows/recovery-v3.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  evidence:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-audit --no-fund
+      - run: npm run test:v3
+      - run: npm run audit:v3
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tara-v3-scene-graph
+          path: recovery-output/v3.json
+          retention-days: 14
