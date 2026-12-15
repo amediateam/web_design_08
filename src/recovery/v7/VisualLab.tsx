@@ -3,10 +3,13 @@ import {Link} from 'react-router-dom'
 import {selectProfile,TOKENS} from './layout'
 import Wireframe from './Wireframe'
 import './visual.css'
+// A bounded interpolation between observed endpoints, not reconstructed source animation.
+export const benefitsShift=(scroll:number,mobile:boolean)=>{const [a,b]=mobile?[7051,10576]:[12878,17170];return -24*Math.max(0,Math.min(1,(scroll-a)/(b-a)))}
 const size=()=>({width:window.innerWidth,height:window.innerHeight})
 export default function VisualLab(){
- const [viewport,setViewport]=useState(size),[wire,setWire]=useState(false)
+ const [viewport,setViewport]=useState(size),[wire,setWire]=useState(false),[scroll,setScroll]=useState(()=>window.scrollY)
  useEffect(()=>{const cb=()=>setViewport(size());window.addEventListener('resize',cb);return()=>window.removeEventListener('resize',cb)},[])
+ useEffect(()=>{const cb=()=>setScroll(window.scrollY);window.addEventListener('scroll',cb,{passive:true});cb();return()=>window.removeEventListener('scroll',cb)},[])
  const {p,exact,sx,sy}=selectProfile(viewport.width,viewport.height),mobile=p.width===390
  const d=p.sections,y=(n:number)=>n*sy,rect=(r:{x:number;y:number;w:number;h:number})=>({left:r.x*sx,top:y(r.y),width:r.w*sx,height:y(r.h)})
  return <main className={'v7-layout '+(mobile?'v7-mobile':'v7-desktop')} style={{height:y(p.scrollHeight),background:TOKENS.background,color:TOKENS.ink}} data-profile={exact?'measured':'extrapolated'}>
@@ -30,7 +33,7 @@ export default function VisualLab(){
  })}
  <section id="why" className="v7-region" style={rect(d.why)}><h2>Benefits</h2><p>Content and media not recovered.</p></section>
  {/* Absolute document-space canvas: avoids the padded, clipped section containing-block discrepancy. No media pixels. */}
- <canvas aria-label="Unrecovered benefits canvas" width={p.canvases[3].width} height={p.canvases[3].height} style={{position:'absolute',pointerEvents:'none',left:p.canvases[3].x*sx,top:y(p.canvases[3].y),width:p.canvases[3].w*sx,height:y(p.canvases[3].h)}}/>
+ <canvas aria-label="Unrecovered benefits canvas" width={p.canvases[3].width} height={p.canvases[3].height} style={{position:'absolute',pointerEvents:'none',left:p.canvases[3].x*sx,top:y(p.canvases[3].y)+y(benefitsShift(scroll/sy,mobile)),width:p.canvases[3].w*sx,height:y(p.canvases[3].h)}}/>
  {/* Desktop terminal checkpoint requires a 1179px containment extension. This is a fitted model, not original motion. */}
  {!mobile?<div style={{position:'absolute',left:d.how.x*sx,top:y(d.how.y),width:d.how.w*sx,height:y(d.how.h+1179)}}><section id="how" className="v7-region" style={{position:'sticky',top:0,width:'100%',height:y(d.how.h)}}><h2>Technology</h2><p>Content and media not recovered.</p></section></div>:<section id="how" className="v7-region" style={rect(d.how)}><h2>Technology</h2><p>Content and media not recovered.</p></section>}
  <section id="join" className="v7-region" style={rect(d.join)}><h2>Registration unavailable</h2><p>No data is collected.</p></section>

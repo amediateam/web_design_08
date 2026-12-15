@@ -1,0 +1,12 @@
+{
+  "run": 49523514602,
+  "artifact": 16869023565,
+  "commit": "804856e27b13124e2c6c4cfdfdb9d69c3e8b7c5f",
+  "archiveSHA256": "41b7740f78653a5907593ac17f81e618edab00232d1d34f7714ca4d6116e78d6",
+  "conclusion": "failure",
+  "protectedChecks": 156,
+  "protectedFailures": 3,
+  "technologyCorrection": "PASS",
+  "roiRegressions": 0,
+  "reason": "Original archived benefits canvas changes relative document offset by -24px at late checkpoints. Static document position insufficient."
+}
