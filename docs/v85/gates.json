@@ -1,0 +1,22 @@
+{
+  "history": "PASS_228_PNG",
+  "newEvidence": "PASS_62_PNG",
+  "independentRGB": "PASS_255_ROI_61_COUNTERS",
+  "controlFrozenRGB": "PASS_12_OF_12",
+  "controlROI": "PASS_51_OF_51",
+  "geometry": "PASS_192_OF_192",
+  "protectedGeometry": "PASS_168_OF_168",
+  "joinGeometry": "PASS_20_OF_20_SAMPLED_MAX_0_796875",
+  "join": "REJECT_6_ROI_RECALL_12_HEADER_PRESERVED",
+  "joinWhite": "REJECT_6_ROI_AND_1_V84_HEADER",
+  "mobileColors": "REJECT_3_ROI",
+  "mobileCopy": "REJECT_1_INTRO_COPY_ROI_3_IMPROVED",
+  "h1EdgePrecision": "PASS_NONREGRESSION_EXPERIMENT_ONLY",
+  "introIconsBBox": "PASS_SAMPLED_EXPERIMENT_ONLY",
+  "inkSpillCause": "PASS_LOCAL_18_OF_18_NO_GATE_RELAXATION",
+  "semanticComponentsAccepted": 0,
+  "originalTypography": "HOLD",
+  "continuousMotion": "HOLD",
+  "absoluteParity": "NOT_ACCEPTED_50_FAIL_1_HOLD_CONTROL",
+  "deployment": "NOT_RUN"
+}

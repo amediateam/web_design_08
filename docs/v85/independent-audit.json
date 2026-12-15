@@ -1,0 +1,98 @@
+{
+  "historicalPNG": 228,
+  "newPNG": 62,
+  "independentROIRGBChecks": 255,
+  "independentChangedPixelCounters": 61,
+  "maxMAEDifference": 5.551115123125783e-17,
+  "maxChangedFractionDifference": 0,
+  "changedCounterMismatches": 0,
+  "originalJoin": {
+    "sampledInitialAbsent": 2,
+    "sampledLaterPresent": 10,
+    "desktopBounds": [
+      1282,
+      20,
+      1340,
+      46
+    ],
+    "mobileBounds": [
+      308,
+      20,
+      366,
+      46
+    ],
+    "bboxConvention": "exclusive right and bottom",
+    "darkMaskMaxRGBExclusive": 35,
+    "darkPixelsPerLaterFrame": 1102
+  },
+  "candidateJoin": {
+    "sampledChecks": 20,
+    "maxGeometryError": 0.796875
+  },
+  "introMixedROI": {
+    "originalColorMask": {
+      "vault": [
+        195,
+        237,
+        206
+      ],
+      "card": [
+        255,
+        199,
+        199
+      ]
+    },
+    "originalFirstTextInkY": 424,
+    "priorCandidateFirstInkY": 425,
+    "originalFullROIBox": [
+      85,
+      263,
+      305,
+      425
+    ],
+    "v84FullROIBox": [
+      85,
+      263,
+      305,
+      383
+    ],
+    "newMobileCopyBBoxError": 0
+  },
+  "inkAblation": {
+    "changed": 11948,
+    "priorSpillChanged": 18,
+    "geometrySame": true,
+    "oldBoundaryUnchanged": true
+  },
+  "terminalJoin": {
+    "frozen": {
+      "ssim": 0.8986744500614746,
+      "mae": 0.06523950617283951,
+      "foregroundRecall": 0.9652366863905325
+    },
+    "v84": {
+      "ssim": 0.8735224656914644,
+      "foregroundRecall": 0.9659763313609467
+    },
+    "v85": {
+      "ssim": 0.9323243830886511,
+      "mae": 0.019895715323166304,
+      "foregroundRecall": 0.9371301775147929,
+      "bboxError": 20,
+      "foregroundPrecision": 0.867214236824093
+    }
+  },
+  "introCopy": {
+    "frozen": {
+      "ssim": 0.7394038687208718,
+      "mae": 0.047122240896358546,
+      "changedPixelFraction": 0.0904
+    },
+    "v85": {
+      "ssim": 0.8184349677582138,
+      "mae": 0.04863260504201681,
+      "changedPixelFraction": 0.12257142857142857
+    }
+  },
+  "note": "Independent Pillow/NumPy SHA-256 and decoded dimension verification, RGB MAE and exact per-pixel RGB mismatch fractions on all 255 ROI; exact frame-diff counters for all 60 evaluation frames plus H1 visibility ablation. Sampled Join mask is optical evidence, not original DOM source. CTA recall is strict relative to oversized frozen placeholder; no metric changed to permit promotion."
+}
