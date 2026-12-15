@@ -1,0 +1,45 @@
+{
+  "priorArtifact": 16878685767,
+  "priorReportSHA256": "038a3ad6258d80143a20f46d2bdaaae417b56e41db4074abafd6f6a9da97f95d",
+  "join": {
+    "calibration": [
+      "desktop-1",
+      "mobile-1"
+    ],
+    "holdout": [
+      "desktop-2",
+      "desktop-3",
+      "desktop-4",
+      "desktop-5",
+      "mobile-2",
+      "mobile-3",
+      "mobile-4",
+      "mobile-5"
+    ],
+    "original": {
+      "lightCore": 117,
+      "lightBBox": [
+        15,
+        7,
+        43,
+        17
+      ],
+      "chromaticPixels": 199,
+      "maxChannelSpread": 145,
+      "darkPixels": 1102
+    },
+    "v85": {
+      "desktopLightCore": 132,
+      "mobileLightCore": 130,
+      "chromaticPixels": 0
+    }
+  },
+  "copy": {
+    "calibration": "mobile-1",
+    "independentOriginalHoldout": "UNAVAILABLE_SINGLE_OBSERVED_STATE",
+    "guard": "V85 H1/CTA/Icons metrics must not regress",
+    "phase": "HOLD"
+  },
+  "selection": "fewest metric failures, then mean MAE, then exact changed fraction, then id",
+  "noPromotion": true
+}
