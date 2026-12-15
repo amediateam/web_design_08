@@ -1,0 +1,13 @@
+source,symbols,target,status
+scene-core,makeRenderer;setupEnvironment,scene/renderer,PARTIAL_STATIC
+scene-core,buildCard;face,scene/materials,PARTIAL_STATIC
+scene-core,loadPhone;loadScreen;makeScreenOverlay,scene/phone,HOLD_ASSETS
+home#11,restBounds;reframe;applyPoses,scene/camera,PARTIAL_STATIC
+home#11,flipCard;flipLift;phonePush,scene/card,HOLD
+home#11,spring;updatePoke,interaction/spring,HOLD_FORMULA
+home#11,addPokeTarget;aim,interaction/pointer,HOLD_MAPPING
+home#11,tick;render;loop,scene/lifecycle,HOLD_ORIGINAL
+home#11,buildScrollStory;buildRevealBlock,motion/timeline,PARTIAL_LITERAL
+home#11,paintClipFrame;playClip;tapScreen;showScreen,scene/phone,HOLD_STATE
+home#11,syncCopyLanes;cardRoom;slotShiftPct,layout/responsive,HOLD_GEOMETRY
+home#13,chapters;currentChapter;restore;gate,interaction/scroll,HOLD

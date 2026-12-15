@@ -1,0 +1,118 @@
+{
+  "baseline": "dee396a3b5b16fe2db7b6b6d9fdf2f4059bcbc82",
+  "run": 49489716250,
+  "artifact": 16856005038,
+  "zipSha256": "e6d78bc9149494b233a6a746efc4a333463e5f30d48650e3f76c1c558a9f12ba",
+  "summary": {
+    "records": 2,
+    "success": 2,
+    "graphs": 8,
+    "nodes": 323,
+    "edges": 229,
+    "calls": 426,
+    "constructors": 55,
+    "cleanup": 16,
+    "diagnostics": 0
+  },
+  "core": {
+    "path": "/phone-scene/scene-core.js",
+    "bytes": 7983,
+    "sha256": "64e24f64938f13721c53979352b01a40465572698a31ba9b7dd45999832ce550",
+    "functions": 14
+  },
+  "main": {
+    "id": "home#11",
+    "functions": 198,
+    "edges": 151,
+    "calls": 314,
+    "constructors": 45,
+    "cleanup": 10
+  },
+  "importMap": {
+    "three": "0.165.0",
+    "scopes": 0,
+    "loaders": [
+      "GLTFLoader",
+      "DRACOLoader",
+      "RGBELoader"
+    ]
+  },
+  "camera": {
+    "lines": [
+      127,
+      1726,
+      3300
+    ],
+    "fov": 35,
+    "aspect": 1,
+    "near": 0.1,
+    "far": 100
+  },
+  "lighting": {
+    "lines": [
+      3320,
+      3323
+    ],
+    "color": 16777215,
+    "intensities": [
+      2.4,
+      0.7
+    ]
+  },
+  "material": {
+    "lines": [
+      69,
+      76
+    ],
+    "roughness": 0.5,
+    "metalness": 0,
+    "edgeColor": 15853289
+  },
+  "overlay": {
+    "line": 143,
+    "transparent": true,
+    "opacity": 0
+  },
+  "timelineSamples": [
+    {
+      "line": 789,
+      "duration": 1.1,
+      "ease": "power2.out"
+    },
+    {
+      "line": 789,
+      "duration": 0.95,
+      "ease": "power2.out"
+    },
+    {
+      "line": 1623,
+      "duration": 1,
+      "ease": "expo.out"
+    },
+    {
+      "line": 1623,
+      "duration": 0.65,
+      "ease": "expo.out"
+    },
+    {
+      "line": 1623,
+      "duration": 0.75,
+      "ease": "power2.inOut"
+    },
+    {
+      "line": 2740,
+      "duration": 0.4,
+      "ease": "power2.out"
+    },
+    {
+      "line": 2747,
+      "duration": 0.55,
+      "ease": "power2.out"
+    },
+    {
+      "line": 3393,
+      "duration": 0.8,
+      "ease": "power2.out"
+    }
+  ]
+}

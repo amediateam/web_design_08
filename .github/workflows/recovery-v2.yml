@@ -17,6 +17,7 @@ jobs:
       - run: npm install --no-audit --no-fund
       - run: npm test
       - run: npm run test:v2
+      - run: npm run test:v3
       - run: python3 -m unittest discover -s scripts -p 'test_*.py'
       - run: npm run build
       - run: npx playwright install chromium

@@ -1,11 +1,5 @@
 name: TARA V3 Scene Graph
 on:
-  push:
-    branches: [recovery/production-audit]
-    paths:
-      - 'scripts/v3/**'
-      - 'tests/v3/**'
-      - '.github/workflows/recovery-v3.yml'
   workflow_dispatch:
 permissions:
   contents: read
