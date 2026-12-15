@@ -1,0 +1,10 @@
+import test from 'node:test'
+import assert from 'node:assert/strict'
+import {analyzeHTML,analyzeJS,analyzeCSS,analyzeSitemap,reference} from '../../scripts/v2/analyze.mjs'
+test('HTML DOM, forms, SVG and script metadata',()=>{const r=analyzeHTML('<main id="root"><h1>example</h1><form action="/api"><input type="email" required></form><svg><path/></svg><script>document.querySelector("#root")</script></main>','/');assert.equal(r.tags.main,1);assert.equal(r.svgTags.path,1);assert.deepEqual(r.forms[0].inputs,[{type:'email',required:true}]);assert.deepEqual(r.scripts[0].analysis.selectors,['#root'])})
+test('JS AST distinguishes comments from calls',()=>{const r=analyzeJS('// fetch("bad")\nfunction init(){window.addEventListener("load",()=>{});document.querySelector(".card");gsap.to(".card",{})}','a');assert.equal(r.parseErrors,0);assert.equal(r.functionsTotal,2);assert.ok(r.calls.some(([k])=>k==='addEventListener'));assert.ok(!r.calls.some(([k])=>k==='fetch'));assert.deepEqual(r.events,[['load',1]])})
+test('CSS media and keyframes parsed structurally',()=>{const r=analyzeCSS('@media (min-width: 900px){.a{--x:1;transform:none}} @keyframes move{from{opacity:0}to{opacity:1}}','a');assert.equal(r.parseError,false);assert.equal(r.rules,3);assert.deepEqual(r.media,['(min-width: 900px)']);assert.deepEqual(r.keyframes,['move']);assert.deepEqual(r.customProperties,['--x'])})
+test('CSS malformed source not accepted',()=>assert.equal(analyzeCSS('.x{','a').parseError,true))
+test('sitemap path inventory excludes query values',()=>{const r=analyzeSitemap('<urlset><url><loc>https://tara.com/legal?x=private</loc></url></urlset>');assert.deepEqual(r.locations,[{host:'tara.com',path:'/legal',external:false,queryPresent:true}])})
+test('external references contain host only and no query values',()=>{assert.deepEqual(reference('https://other.test/a?x=secret'),{host:'other.test',path:undefined,external:true,queryPresent:true});assert.equal(reference('javascript:alert(1)'),null)})
+test('script JSON is not parsed as executable JS',()=>{const r=analyzeHTML('<script type="application/ld+json">{"x":1}</script>','a');assert.equal(r.scripts[0].analysis,undefined)})

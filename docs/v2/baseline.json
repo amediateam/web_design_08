@@ -1,0 +1,58 @@
+{
+  "origin": "https://tara.com",
+  "run": 49488184728,
+  "artifact": 16854665744,
+  "records": [
+    [
+      "/",
+      "html",
+      304061,
+      "e8fac4f7814c5d3389610390b0d3a4691176776683aba78fdc5bccde672d100a"
+    ],
+    [
+      "/legal",
+      "html",
+      9605,
+      "f37b513ccb87e4d9313418904ea0bc32a274e06f37581acac627c7ed1999e7f8"
+    ],
+    [
+      "/robots.txt",
+      "robots",
+      269,
+      "ab577a4341d51be72c8348acedc4f60af78c24f90026ac848eb2cc2dd980a7cc"
+    ],
+    [
+      "/sitemap.xml",
+      "sitemap",
+      3098,
+      "ba0f121b0714e213e534a824b80a7084c01f948d0f01eb8137a469cf6d435502"
+    ],
+    [
+      "/desktop.css",
+      "css",
+      19696,
+      "e2c31cc7fc1624e9d9f5d19358738202c37f0b01467cb46ca6be21f45eeb624e"
+    ],
+    [
+      "/landscape.css",
+      "css",
+      6533,
+      "417b6fd1b3d5560b9c4a9e2968d51d18799a9cf626d44a2d8b1c6fa52f19b857"
+    ],
+    [
+      "/cookie-consent.js",
+      "js",
+      4562,
+      "4a678d6319a0be810d82b0249109dc0c37d4e4825a54fc91438d856ba066dceb"
+    ],
+    [
+      "/analytics.js",
+      "js",
+      8550,
+      "3776e80ddfcc900ded848e02b140d47fa946943ad8115df532fbcefddc7202fe"
+    ]
+  ],
+  "blocked": [
+    "/desktop.css.map"
+  ]
+}
