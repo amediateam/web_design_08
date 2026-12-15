@@ -1,0 +1,41 @@
+{
+  "baseline": "48fc8f35cf12e123da3b96b0dfd09186c0c17ed7",
+  "run": 49561860248,
+  "artifact": 16893085220,
+  "reportSHA256": "3c9781c3c8d43522e07943205cd855838d15e411791a4c988775f25e7c2bb706",
+  "header": {
+    "extraForeground": 99,
+    "missingForeground": 140,
+    "extraEdge": 215,
+    "missingEdge": 282,
+    "extraForegroundX78to87": 74,
+    "extraEdgeX78to87": 74
+  },
+  "integerTranslationDiagnostic": {
+    "chainHeading": {
+      "dx": 0,
+      "dy": 0
+    },
+    "chainBody": {
+      "dx": -3,
+      "dy": 0,
+      "baseMAERGB": 25.26055660179954,
+      "bestMAERGB": 23.20636116342331
+    },
+    "benefitsHeading": {
+      "dx": -1,
+      "dy": 0
+    },
+    "benefitsBody": {
+      "dx": 2,
+      "dy": 0
+    },
+    "note": "Diagnostic on archived crops with shifted RGB arrays; not rendered acceptance or permission to patch pixels."
+  },
+  "experiments": [
+    "edge812",
+    "chain812",
+    "text812"
+  ],
+  "policy": "Gradient811 card and best Benefits preserved in edge/chain; chain isolated Glyph811 typography with optical horizontal scaling. Existing 51 ROI and V85 preservation, mandatory archived RGB and geometry remain unchanged; compare Gradient811 and Glyph811 target metrics separately. Retain notice and text."
+}
