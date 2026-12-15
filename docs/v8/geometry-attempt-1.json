@@ -1,0 +1,40 @@
+{
+  "run": 49523183583,
+  "artifact": 16870616140,
+  "commit": "2b2f0ae057dc1545d5bf098c4a6b97a35651b463",
+  "conclusion": "failure",
+  "archiveSHA256": "77455306aab39b65ae682924e6182618bfb1781a526c76a0ff8c1d43fe64de0a",
+  "protectedFailures": [
+    {
+      "frame": "desktop-5",
+      "id": "how",
+      "referenceY": -463.5625,
+      "candidateY": -1642.5625,
+      "error": 1179
+    },
+    {
+      "frame": "desktop-5",
+      "id": "canvas-3-position",
+      "referenceY": -3567.75,
+      "candidateY": -3543.75,
+      "error": 24
+    },
+    {
+      "frame": "mobile-4",
+      "id": "canvas-3-position",
+      "referenceY": -179.703125,
+      "candidateY": -155.703125,
+      "error": 24
+    },
+    {
+      "frame": "mobile-5",
+      "id": "canvas-3-position",
+      "referenceY": -3704.703125,
+      "candidateY": -3680.703125,
+      "error": 24
+    }
+  ],
+  "protectedChecks": 156,
+  "unprotectedFailures": 12,
+  "roiRegressions": 0
+}
