@@ -1,5 +1,6 @@
 import {test,expect} from '@playwright/test'
-import layout from '../../src/recovery/v7/layout.json'
+import {readFileSync} from 'node:fs'
+const layout=JSON.parse(readFileSync(new URL('../../src/recovery/v7/layout.json',import.meta.url),'utf8')) as typeof import('../../src/recovery/v7/layout.json')
 for(const [name,p] of Object.entries({desktop:layout.desktop,mobile:layout.mobile})){
  test('V7 sampled layout '+name,async({page})=>{
   await page.setViewportSize({width:p.width,height:p.height});const errors:string[]=[],external:string[]=[]
