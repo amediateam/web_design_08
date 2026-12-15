@@ -21,3 +21,5 @@ try{
 }finally{await browser.close()}
 const out={pairs,pass:pairs.length===12&&pairs.every(p=>p.nonRegression),note:'Exploratory geometry-only candidate; background similarity can inflate SSIM. No production promotion, no asset or motion parity claim.'}
 await writeFile('recovery-output/candidate/metrics.json',JSON.stringify(out,null,2)+'\n');console.log('V7_CANDIDATE',JSON.stringify(out))
+
+if(!out.pass)process.exitCode=1

@@ -1,7 +1,5 @@
 name: TARA V7 offline acceptance and candidate visual comparison
 on:
-  push:
-    branches: [recovery/production-audit]
   workflow_dispatch:
 permissions:
   contents: read

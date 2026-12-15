@@ -1,0 +1,628 @@
+{
+  "version": 1,
+  "source": "Manual pixel rectangles selected from the original V7 screenshots only, before scoring candidates. Fixed DPR1 screen-space crops, no resizing or alignment. Some regions contain clipped or transitional content; no semantic geometry parity claim.",
+  "thresholds": {
+    "ssim": 0.95,
+    "mae": 0.02,
+    "changed": 0.05,
+    "foregroundRecall": 0.95,
+    "foregroundPrecision": 0.95,
+    "edgeRecall": 0.95,
+    "edgePrecision": 0.95,
+    "bboxError": 1
+  },
+  "regions": [
+    {
+      "id": "desktop-0-header",
+      "frame": "desktop-0",
+      "component": "Header",
+      "rect": [
+        70,
+        0,
+        160,
+        70
+      ],
+      "kind": "content"
+    },
+    {
+      "id": "desktop-1-header",
+      "frame": "desktop-1",
+      "component": "Header",
+      "rect": [
+        70,
+        0,
+        160,
+        70
+      ],
+      "kind": "content"
+    },
+    {
+      "id": "desktop-1-join",
+      "frame": "desktop-1",
+      "component": "Header CTA",
+      "rect": [
+        1260,
+        0,
+        180,
+        75
+      ],
+      "kind": "content"
+    },
+    {
+      "id": "desktop-2-header",
+      "frame": "desktop-2",
+      "component": "Header",
+      "rect": [
+        70,
+        0,
+        160,
+        70
+      ],
+      "kind": "content"
+    },
+    {
+      "id": "desktop-2-join",
+      "frame": "desktop-2",
+      "component": "Header CTA",
+      "rect": [
+        1260,
+        0,
+        180,
+        75
+      ],
+      "kind": "content"
+    },
+    {
+      "id": "desktop-3-header",
+      "frame": "desktop-3",
+      "component": "Header",
+      "rect": [
+        70,
+        0,
+        160,
+        70
+      ],
+      "kind": "content"
+    },
+    {
+      "id": "desktop-3-join",
+      "frame": "desktop-3",
+      "component": "Header CTA",
+      "rect": [
+        1260,
+        0,
+        180,
+        75
+      ],
+      "kind": "content"
+    },
+    {
+      "id": "desktop-4-header",
+      "frame": "desktop-4",
+      "component": "Header",
+      "rect": [
+        70,
+        0,
+        160,
+        70
+      ],
+      "kind": "content"
+    },
+    {
+      "id": "desktop-4-join",
+      "frame": "desktop-4",
+      "component": "Header CTA",
+      "rect": [
+        1260,
+        0,
+        180,
+        75
+      ],
+      "kind": "content"
+    },
+    {
+      "id": "desktop-5-header",
+      "frame": "desktop-5",
+      "component": "Header",
+      "rect": [
+        70,
+        0,
+        160,
+        70
+      ],
+      "kind": "content"
+    },
+    {
+      "id": "desktop-5-join",
+      "frame": "desktop-5",
+      "component": "Header CTA",
+      "rect": [
+        1260,
+        0,
+        180,
+        75
+      ],
+      "kind": "content"
+    },
+    {
+      "id": "mobile-0-header",
+      "frame": "mobile-0",
+      "component": "Header",
+      "rect": [
+        8,
+        0,
+        100,
+        66
+      ],
+      "kind": "content"
+    },
+    {
+      "id": "mobile-1-header",
+      "frame": "mobile-1",
+      "component": "Header",
+      "rect": [
+        8,
+        0,
+        100,
+        66
+      ],
+      "kind": "content"
+    },
+    {
+      "id": "mobile-1-join",
+      "frame": "mobile-1",
+      "component": "Header CTA",
+      "rect": [
+        290,
+        0,
+        100,
+        66
+      ],
+      "kind": "content"
+    },
+    {
+      "id": "mobile-2-header",
+      "frame": "mobile-2",
+      "component": "Header",
+      "rect": [
+        8,
+        0,
+        100,
+        66
+      ],
+      "kind": "content"
+    },
+    {
+      "id": "mobile-2-join",
+      "frame": "mobile-2",
+      "component": "Header CTA",
+      "rect": [
+        290,
+        0,
+        100,
+        66
+      ],
+      "kind": "content"
+    },
+    {
+      "id": "mobile-3-header",
+      "frame": "mobile-3",
+      "component": "Header",
+      "rect": [
+        8,
+        0,
+        100,
+        66
+      ],
+      "kind": "content"
+    },
+    {
+      "id": "mobile-3-join",
+      "frame": "mobile-3",
+      "component": "Header CTA",
+      "rect": [
+        290,
+        0,
+        100,
+        66
+      ],
+      "kind": "content"
+    },
+    {
+      "id": "mobile-4-header",
+      "frame": "mobile-4",
+      "component": "Header",
+      "rect": [
+        8,
+        0,
+        100,
+        66
+      ],
+      "kind": "content"
+    },
+    {
+      "id": "mobile-4-join",
+      "frame": "mobile-4",
+      "component": "Header CTA",
+      "rect": [
+        290,
+        0,
+        100,
+        66
+      ],
+      "kind": "content"
+    },
+    {
+      "id": "mobile-5-header",
+      "frame": "mobile-5",
+      "component": "Header",
+      "rect": [
+        8,
+        0,
+        100,
+        66
+      ],
+      "kind": "content"
+    },
+    {
+      "id": "mobile-5-join",
+      "frame": "mobile-5",
+      "component": "Header CTA",
+      "rect": [
+        290,
+        0,
+        100,
+        66
+      ],
+      "kind": "content"
+    },
+    {
+      "id": "desktop-0-hero-typography",
+      "frame": "desktop-0",
+      "component": "Hero typography",
+      "rect": [
+        100,
+        270,
+        500,
+        210
+      ],
+      "kind": "content"
+    },
+    {
+      "id": "desktop-0-hero-cta",
+      "frame": "desktop-0",
+      "component": "Hero CTA",
+      "rect": [
+        100,
+        530,
+        450,
+        80
+      ],
+      "kind": "content"
+    },
+    {
+      "id": "desktop-0-card",
+      "frame": "desktop-0",
+      "component": "Card",
+      "rect": [
+        710,
+        155,
+        365,
+        415
+      ],
+      "kind": "content"
+    },
+    {
+      "id": "desktop-0-phone",
+      "frame": "desktop-0",
+      "component": "Phone",
+      "rect": [
+        990,
+        180,
+        310,
+        600
+      ],
+      "kind": "content"
+    },
+    {
+      "id": "desktop-1-intro-icons",
+      "frame": "desktop-1",
+      "component": "Intro icons",
+      "rect": [
+        550,
+        260,
+        340,
+        200
+      ],
+      "kind": "content"
+    },
+    {
+      "id": "desktop-1-intro-copy",
+      "frame": "desktop-1",
+      "component": "Intro copy",
+      "rect": [
+        360,
+        465,
+        720,
+        160
+      ],
+      "kind": "content"
+    },
+    {
+      "id": "desktop-2-vault-title",
+      "frame": "desktop-2",
+      "component": "Vault title",
+      "rect": [
+        570,
+        65,
+        300,
+        110
+      ],
+      "kind": "content"
+    },
+    {
+      "id": "desktop-2-vault-phone",
+      "frame": "desktop-2",
+      "component": "Vault phone",
+      "rect": [
+        300,
+        200,
+        350,
+        650
+      ],
+      "kind": "content"
+    },
+    {
+      "id": "desktop-2-vault-copy",
+      "frame": "desktop-2",
+      "component": "Vault copy",
+      "rect": [
+        680,
+        445,
+        410,
+        180
+      ],
+      "kind": "content"
+    },
+    {
+      "id": "desktop-3-smart-title",
+      "frame": "desktop-3",
+      "component": "Smart title",
+      "rect": [
+        470,
+        80,
+        520,
+        120
+      ],
+      "kind": "content"
+    },
+    {
+      "id": "desktop-3-smart-phone",
+      "frame": "desktop-3",
+      "component": "Smart phone",
+      "rect": [
+        230,
+        510,
+        370,
+        390
+      ],
+      "kind": "content"
+    },
+    {
+      "id": "desktop-4-benefits-media",
+      "frame": "desktop-4",
+      "component": "Benefits media",
+      "rect": [
+        375,
+        70,
+        450,
+        440
+      ],
+      "kind": "content"
+    },
+    {
+      "id": "desktop-4-benefits-copy",
+      "frame": "desktop-4",
+      "component": "Benefits copy",
+      "rect": [
+        375,
+        520,
+        450,
+        160
+      ],
+      "kind": "content"
+    },
+    {
+      "id": "desktop-5-footer-cta",
+      "frame": "desktop-5",
+      "component": "Footer CTA",
+      "rect": [
+        500,
+        195,
+        450,
+        90
+      ],
+      "kind": "content"
+    },
+    {
+      "id": "desktop-5-footer-artwork",
+      "frame": "desktop-5",
+      "component": "Footer artwork",
+      "rect": [
+        0,
+        500,
+        1440,
+        400
+      ],
+      "kind": "content"
+    },
+    {
+      "id": "mobile-0-hero-typography",
+      "frame": "mobile-0",
+      "component": "Hero typography",
+      "rect": [
+        36,
+        185,
+        318,
+        130
+      ],
+      "kind": "content"
+    },
+    {
+      "id": "mobile-0-hero-cta",
+      "frame": "mobile-0",
+      "component": "Hero CTA",
+      "rect": [
+        20,
+        356,
+        350,
+        75
+      ],
+      "kind": "content"
+    },
+    {
+      "id": "mobile-0-card",
+      "frame": "mobile-0",
+      "component": "Card",
+      "rect": [
+        0,
+        665,
+        165,
+        179
+      ],
+      "kind": "content"
+    },
+    {
+      "id": "mobile-0-phone",
+      "frame": "mobile-0",
+      "component": "Phone",
+      "rect": [
+        200,
+        680,
+        190,
+        164
+      ],
+      "kind": "content"
+    },
+    {
+      "id": "mobile-1-intro-icons",
+      "frame": "mobile-1",
+      "component": "Intro icons",
+      "rect": [
+        75,
+        245,
+        250,
+        180
+      ],
+      "kind": "content"
+    },
+    {
+      "id": "mobile-1-intro-copy",
+      "frame": "mobile-1",
+      "component": "Intro copy",
+      "rect": [
+        20,
+        415,
+        350,
+        100
+      ],
+      "kind": "content"
+    },
+    {
+      "id": "mobile-2-vault-field",
+      "frame": "mobile-2",
+      "component": "Vault field",
+      "rect": [
+        20,
+        100,
+        350,
+        650
+      ],
+      "kind": "background-only"
+    },
+    {
+      "id": "mobile-3-smart-title",
+      "frame": "mobile-3",
+      "component": "Smart title",
+      "rect": [
+        65,
+        105,
+        260,
+        210
+      ],
+      "kind": "content"
+    },
+    {
+      "id": "mobile-4-benefits-copy",
+      "frame": "mobile-4",
+      "component": "Benefits copy",
+      "rect": [
+        18,
+        175,
+        354,
+        120
+      ],
+      "kind": "content"
+    },
+    {
+      "id": "mobile-4-chain-media",
+      "frame": "mobile-4",
+      "component": "Chain media",
+      "rect": [
+        18,
+        375,
+        354,
+        350
+      ],
+      "kind": "content"
+    },
+    {
+      "id": "mobile-4-chain-copy",
+      "frame": "mobile-4",
+      "component": "Chain copy",
+      "rect": [
+        18,
+        735,
+        354,
+        109
+      ],
+      "kind": "content"
+    },
+    {
+      "id": "mobile-5-technology-card",
+      "frame": "mobile-5",
+      "component": "Technology card",
+      "rect": [
+        18,
+        105,
+        354,
+        330
+      ],
+      "kind": "content"
+    },
+    {
+      "id": "mobile-5-footer-cta",
+      "frame": "mobile-5",
+      "component": "Footer CTA",
+      "rect": [
+        18,
+        470,
+        354,
+        100
+      ],
+      "kind": "content"
+    },
+    {
+      "id": "mobile-5-footer-artwork",
+      "frame": "mobile-5",
+      "component": "Footer artwork",
+      "rect": [
+        0,
+        690,
+        390,
+        154
+      ],
+      "kind": "content"
+    }
+  ]
+}
