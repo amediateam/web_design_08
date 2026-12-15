@@ -1,0 +1,143 @@
+{
+  "historicalPNG": 290,
+  "newPNG": 69,
+  "independentROIRGBChecks": 153,
+  "independentChangedPixelCounters": 37,
+  "maxMAEDifference": 5.551115123125783e-17,
+  "maxChangedFractionDifference": 0,
+  "changedCounterMismatches": 0,
+  "originalJoinCentralCrop": {
+    "frames": 10,
+    "distinctRGB": 1,
+    "sha256": "a19cc1ad2b714e0a7f6b9ceac043f5ea17f3dd39c51e651f161019c666bfaa89",
+    "crop": "central 38x20 pixels, x+10 y+3 from measured 58x26 button",
+    "interpretation": "Holdout frames have identical central glyph RGB, different surrounding page content; not independent glyph shapes or fonts."
+  },
+  "v85MissingForeground": [
+    {
+      "roi": "desktop-1-join",
+      "reference": 1353,
+      "inside": 85,
+      "outside": 0,
+      "lostVsFrozen": 55,
+      "gainedVsFrozen": 17
+    },
+    {
+      "roi": "desktop-4-join",
+      "reference": 1353,
+      "inside": 85,
+      "outside": 0,
+      "lostVsFrozen": 55,
+      "gainedVsFrozen": 17
+    },
+    {
+      "roi": "desktop-5-join",
+      "reference": 1352,
+      "inside": 85,
+      "outside": 0,
+      "lostVsFrozen": 55,
+      "gainedVsFrozen": 17
+    },
+    {
+      "roi": "mobile-1-join",
+      "reference": 1353,
+      "inside": 64,
+      "outside": 0,
+      "lostVsFrozen": 55,
+      "gainedVsFrozen": 31
+    },
+    {
+      "roi": "mobile-4-join",
+      "reference": 4936,
+      "inside": 183,
+      "outside": 3464,
+      "lostVsFrozen": 555,
+      "gainedVsFrozen": 31
+    },
+    {
+      "roi": "mobile-5-join",
+      "reference": 1353,
+      "inside": 64,
+      "outside": 0,
+      "lostVsFrozen": 55,
+      "gainedVsFrozen": 31
+    }
+  ],
+  "foregroundMethod": "Independent per-image quantized RGB modal-bin centroid, max channel distance >=24, original ROI unchanged; classify original foreground not present in candidate, inside/outside measured Join box. Proxy mask, not semantic alpha extraction.",
+  "introRows": {
+    "threshold": "max channel distance from RGB248 >20",
+    "bboxConvention": "exclusive right and bottom",
+    "original": [
+      {
+        "bbox": [
+          31,
+          424,
+          359,
+          447
+        ],
+        "count": 2242
+      },
+      {
+        "bbox": [
+          31,
+          456,
+          130,
+          479
+        ],
+        "count": 557
+      }
+    ],
+    "v85": [
+      {
+        "bbox": [
+          30,
+          423,
+          357,
+          447
+        ],
+        "count": 2188
+      },
+      {
+        "bbox": [
+          31,
+          455,
+          127,
+          479
+        ],
+        "count": 522
+      }
+    ],
+    "originalIndependentPhaseHoldout": "UNAVAILABLE"
+  },
+  "newJoinInk": {
+    "desktop": {
+      "count": 100,
+      "bbox": [
+        14,
+        8,
+        41,
+        17
+      ],
+      "dark": 1188,
+      "chromatic": 0,
+      "maxSpread": 0
+    },
+    "mobile": {
+      "count": 105,
+      "bbox": [
+        15,
+        8,
+        42,
+        17
+      ],
+      "dark": 1176,
+      "chromatic": 0,
+      "maxSpread": 0
+    }
+  },
+  "newIntroIconsEdgeRecall": {
+    "v85": 0.6576855123674912,
+    "v86": 0.6568021201413428
+  },
+  "note": "Pillow/NumPy independently verified PNG SHA256 and dimensions, normalized RGB MAE and exact pixel change fraction for 153 evaluation ROI, all 36 evaluation difference counts plus H1 ablation. No semantic parity or original AA algorithm inferred."
+}

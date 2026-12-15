@@ -1,0 +1,1028 @@
+{
+  "run": 49539303365,
+  "job": 152523892352,
+  "codeCommit": "b305d5ad5a908fbda2bc770ea6443ae19feeedf2",
+  "conclusion": "success",
+  "tests": {
+    "node": 53,
+    "python": 4,
+    "browser": 16,
+    "total": 73
+  },
+  "buildSeconds": 2.21,
+  "browserSeconds": 8.5,
+  "artifact": 16878343715,
+  "archiveSHA256": "5d3f8d3f4492cace12e2b510a36d6e63dadd5c9d1212c6a53320d1c114222a26",
+  "glyph": {
+    "sha256": "0c3a797f0aa2b5daba23ab6b4f23b43bd85fc14ecb930bbfc319cbcc959d0209",
+    "summary": {
+      "screenshots": 69,
+      "regionalComparisons": 153,
+      "semanticComponentsAccepted": 0
+    },
+    "diagnostics": [
+      {
+        "label": "desktop",
+        "original": {
+          "count": 117,
+          "bbox": [
+            15,
+            7,
+            43,
+            17
+          ],
+          "dark": 1102,
+          "chromatic": 199,
+          "maxSpread": 145
+        },
+        "v85": {
+          "count": 132,
+          "bbox": [
+            14,
+            7,
+            42,
+            18
+          ],
+          "dark": 1155,
+          "chromatic": 0,
+          "maxSpread": 0
+        },
+        "font": {
+          "font": "Arial, sans-serif",
+          "size": "14px",
+          "weight": "700",
+          "tracking": "normal",
+          "lineHeight": "26px",
+          "width": 28.779296875,
+          "ascent": 11,
+          "descent": 0
+        }
+      },
+      {
+        "label": "mobile",
+        "original": {
+          "count": 117,
+          "bbox": [
+            15,
+            7,
+            43,
+            17
+          ],
+          "dark": 1102,
+          "chromatic": 199,
+          "maxSpread": 145
+        },
+        "v85": {
+          "count": 130,
+          "bbox": [
+            15,
+            7,
+            43,
+            18
+          ],
+          "dark": 1160,
+          "chromatic": 0,
+          "maxSpread": 0
+        },
+        "font": {
+          "font": "Arial, sans-serif",
+          "size": "14px",
+          "weight": "700",
+          "tracking": "normal",
+          "lineHeight": "26px",
+          "width": 28.779296875,
+          "ascent": 11,
+          "descent": 0
+        }
+      }
+    ],
+    "selected": {
+      "join": {
+        "id": "j7",
+        "css": ".v7-header .v85-join-action{font-size:13.5px;letter-spacing:.25px;line-height:26px;color:#f0f0f0}",
+        "failures": 1,
+        "mae": 0.010015375982042649,
+        "changed": 0.03161111111111111
+      },
+      "copy": {
+        "id": "c3",
+        "css": ".v85-mobile-copy .v84-intro p{top:418px;letter-spacing:0px}",
+        "failures": 2,
+        "mae": 0.03593546218487395,
+        "changed": 0.11145714285714285
+      }
+    },
+    "calibration": [
+      {
+        "family": "join",
+        "id": "j1",
+        "label": "desktop",
+        "ssim": 0.952233408032555,
+        "mae": 0.01255444202372307,
+        "changed": 0.02962962962962963,
+        "recall": 0.9460458240946046,
+        "regressions": [
+          "fg.recall"
+        ]
+      },
+      {
+        "family": "join",
+        "id": "j2",
+        "label": "desktop",
+        "ssim": 0.9513746543628352,
+        "mae": 0.01278005325587025,
+        "changed": 0.029555555555555557,
+        "recall": 0.9475240206947524,
+        "regressions": [
+          "fg.recall"
+        ]
+      },
+      {
+        "family": "join",
+        "id": "j3",
+        "label": "desktop",
+        "ssim": 0.9584537349306073,
+        "mae": 0.01115671750181554,
+        "changed": 0.029111111111111112,
+        "recall": 0.9379157427937915,
+        "regressions": [
+          "fg.recall"
+        ]
+      },
+      {
+        "family": "join",
+        "id": "j4",
+        "label": "desktop",
+        "ssim": 0.9583556803980781,
+        "mae": 0.010852965383684339,
+        "changed": 0.027925925925925927,
+        "recall": 0.9526977087952697,
+        "regressions": [
+          "fg.recall"
+        ]
+      },
+      {
+        "family": "join",
+        "id": "j5",
+        "label": "desktop",
+        "ssim": 0.9435855855710288,
+        "mae": 0.01626153473735173,
+        "changed": 0.03133333333333333,
+        "recall": 0.9312638580931264,
+        "regressions": [
+          "fg.recall",
+          "edge.recall"
+        ]
+      },
+      {
+        "family": "join",
+        "id": "j6",
+        "label": "desktop",
+        "ssim": 0.9578688077296543,
+        "mae": 0.011146066327765674,
+        "changed": 0.02962962962962963,
+        "recall": 0.9475240206947524,
+        "regressions": [
+          "fg.recall"
+        ]
+      },
+      {
+        "family": "join",
+        "id": "j7",
+        "label": "desktop",
+        "ssim": 0.9586911204273781,
+        "mae": 0.010725344952795934,
+        "changed": 0.02822222222222222,
+        "recall": 0.9526977087952697,
+        "regressions": [
+          "fg.recall"
+        ]
+      },
+      {
+        "family": "join",
+        "id": "j8",
+        "label": "desktop",
+        "ssim": 0.9508658165843732,
+        "mae": 0.013584507383200193,
+        "changed": 0.10548148148148148,
+        "recall": 0.9460458240946046,
+        "regressions": [
+          "fg.recall"
+        ]
+      },
+      {
+        "family": "join",
+        "id": "j1",
+        "label": "mobile",
+        "ssim": 0.9616989114216442,
+        "mae": 0.015134878193701724,
+        "changed": 0.03848484848484848,
+        "recall": 0.9623059866962306,
+        "regressions": [
+          "fg.recall"
+        ]
+      },
+      {
+        "family": "join",
+        "id": "j2",
+        "label": "mobile",
+        "ssim": 0.9598495195178011,
+        "mae": 0.015451772628243217,
+        "changed": 0.03848484848484848,
+        "recall": 0.9630450849963045,
+        "regressions": [
+          "fg.recall"
+        ]
+      },
+      {
+        "family": "join",
+        "id": "j3",
+        "label": "mobile",
+        "ssim": 0.9786789814105242,
+        "mae": 0.011276094276094276,
+        "changed": 0.03803030303030303,
+        "recall": 0.9475240206947524,
+        "regressions": [
+          "fg.recall"
+        ]
+      },
+      {
+        "family": "join",
+        "id": "j4",
+        "label": "mobile",
+        "ssim": 0.9786762718493323,
+        "mae": 0.009853436324024559,
+        "changed": 0.03424242424242424,
+        "recall": 0.9689578713968958,
+        "regressions": [
+          "fg.recall"
+        ]
+      },
+      {
+        "family": "join",
+        "id": "j5",
+        "label": "mobile",
+        "ssim": 0.9344367276957797,
+        "mae": 0.024731431966726083,
+        "changed": 0.04196969696969697,
+        "recall": 0.9460458240946046,
+        "regressions": [
+          "fg.recall"
+        ]
+      },
+      {
+        "family": "join",
+        "id": "j6",
+        "label": "mobile",
+        "ssim": 0.9757611844500155,
+        "mae": 0.012090512972865914,
+        "changed": 0.03848484848484848,
+        "recall": 0.9645232815964523,
+        "regressions": [
+          "fg.recall"
+        ]
+      },
+      {
+        "family": "join",
+        "id": "j7",
+        "label": "mobile",
+        "ssim": 0.9806606005160944,
+        "mae": 0.009305407011289363,
+        "changed": 0.035,
+        "recall": 0.9726533628972653,
+        "regressions": []
+      },
+      {
+        "family": "join",
+        "id": "j8",
+        "label": "mobile",
+        "ssim": 0.9610601067694036,
+        "mae": 0.016290354525648643,
+        "changed": 0.20893939393939395,
+        "recall": 0.959349593495935,
+        "regressions": [
+          "fg.recall"
+        ]
+      },
+      {
+        "family": "copy",
+        "id": "c1",
+        "ssim": 0.8469261823345188,
+        "mae": 0.04134924369747899,
+        "changed": 0.11517142857142858,
+        "recall": 0.6393805309734514,
+        "regressions": [
+          "changedPixelFraction"
+        ],
+        "preservation": [
+          "edge.recall"
+        ]
+      },
+      {
+        "family": "copy",
+        "id": "c2",
+        "ssim": 0.8469261823345188,
+        "mae": 0.04134924369747899,
+        "changed": 0.11517142857142858,
+        "recall": 0.6393805309734514,
+        "regressions": [
+          "changedPixelFraction"
+        ],
+        "preservation": [
+          "edge.recall"
+        ]
+      },
+      {
+        "family": "copy",
+        "id": "c3",
+        "ssim": 0.8661894526828842,
+        "mae": 0.03593546218487395,
+        "changed": 0.11145714285714285,
+        "recall": 0.6814159292035398,
+        "regressions": [
+          "changedPixelFraction"
+        ],
+        "preservation": [
+          "edge.recall"
+        ]
+      },
+      {
+        "family": "copy",
+        "id": "c4",
+        "ssim": 0.8174667772621083,
+        "mae": 0.050788571428571426,
+        "changed": 0.12288571428571429,
+        "recall": 0.5608407079646017,
+        "regressions": [
+          "mae",
+          "changedPixelFraction"
+        ],
+        "preservation": [
+          "edge.recall"
+        ]
+      },
+      {
+        "family": "copy",
+        "id": "c5",
+        "ssim": 0.8492065668447069,
+        "mae": 0.04056840336134454,
+        "changed": 0.11377142857142857,
+        "recall": 0.6408554572271387,
+        "regressions": [
+          "changedPixelFraction"
+        ],
+        "preservation": [
+          "edge.recall"
+        ]
+      },
+      {
+        "family": "copy",
+        "id": "c6",
+        "ssim": 0.848661007690093,
+        "mae": 0.04114532212885154,
+        "changed": 0.11222857142857143,
+        "recall": 0.6371681415929203,
+        "regressions": [
+          "changedPixelFraction"
+        ],
+        "preservation": [
+          "edge.recall"
+        ]
+      },
+      {
+        "family": "copy",
+        "id": "c7",
+        "ssim": 0.820350862887286,
+        "mae": 0.04845669467787115,
+        "changed": 0.11962857142857143,
+        "recall": 0.5589970501474927,
+        "regressions": [
+          "mae",
+          "changedPixelFraction"
+        ],
+        "preservation": []
+      },
+      {
+        "family": "copy",
+        "id": "c8",
+        "ssim": 0.8476129120247884,
+        "mae": 0.041179159663865546,
+        "changed": 0.11222857142857143,
+        "recall": 0.6290560471976401,
+        "regressions": [
+          "changedPixelFraction"
+        ],
+        "preservation": [
+          "edge.recall"
+        ]
+      },
+      {
+        "family": "copy",
+        "id": "c9",
+        "ssim": 0.848158909225015,
+        "mae": 0.0412503081232493,
+        "changed": 0.11425714285714286,
+        "recall": 0.6393805309734514,
+        "regressions": [
+          "changedPixelFraction"
+        ],
+        "preservation": [
+          "edge.recall"
+        ]
+      },
+      {
+        "family": "copy",
+        "id": "c10",
+        "ssim": 0.8522147539534193,
+        "mae": 0.039814117647058826,
+        "changed": 0.11217142857142857,
+        "recall": 0.6522861356932154,
+        "regressions": [
+          "changedPixelFraction"
+        ],
+        "preservation": [
+          "edge.recall"
+        ]
+      },
+      {
+        "family": "copy",
+        "id": "c11",
+        "ssim": 0.8469261823345188,
+        "mae": 0.04134924369747899,
+        "changed": 0.11517142857142858,
+        "recall": 0.6393805309734514,
+        "regressions": [
+          "changedPixelFraction"
+        ],
+        "preservation": [
+          "edge.recall"
+        ]
+      },
+      {
+        "family": "copy",
+        "id": "c12",
+        "ssim": 0.820461341918046,
+        "mae": 0.0474787675070028,
+        "changed": 0.12474285714285714,
+        "recall": 0.5564159292035398,
+        "regressions": [
+          "mae",
+          "changedPixelFraction"
+        ],
+        "preservation": []
+      }
+    ],
+    "ink": {
+      "geometrySame": true,
+      "controlRGB": 0,
+      "changedPriorSpill": 18,
+      "count": 11948,
+      "outside": 18,
+      "bbox": [
+        25,
+        210,
+        277,
+        368
+      ]
+    },
+    "reports": [
+      {
+        "mode": "control",
+        "summary": {
+          "regressions": 0,
+          "improved": 0,
+          "boundaryFailures": 0,
+          "v84HeaderRegressions": 0,
+          "headerImprovements": 0,
+          "v85MobileRegressions": 0,
+          "pixelProxyPass": 0
+        },
+        "decision": "PASS_CONTROL",
+        "headerPreservation": [],
+        "mobilePreservation": [],
+        "regressed": [],
+        "improved": [],
+        "boundaryFailures": [],
+        "targetMetrics": [
+          {
+            "id": "desktop-5-header",
+            "ssim": 0.5765679149482076,
+            "bbox": 31,
+            "recall": 0.1543172075933864
+          },
+          {
+            "id": "desktop-5-join",
+            "ssim": 0.8986744500614746,
+            "bbox": 22,
+            "recall": 0.9652366863905325
+          },
+          {
+            "id": "mobile-0-hero-typography",
+            "ssim": 0.4523284819005061,
+            "bbox": 97,
+            "recall": 0.2382035247299602
+          },
+          {
+            "id": "mobile-0-hero-cta",
+            "ssim": 0.47009603363722,
+            "bbox": 89,
+            "recall": 0.0878594249201278
+          },
+          {
+            "id": "mobile-1-intro-icons",
+            "ssim": 0.5715118663257277,
+            "bbox": 28,
+            "recall": 0.2273627031257193
+          },
+          {
+            "id": "mobile-1-intro-copy",
+            "ssim": 0.7394038687208718,
+            "bbox": null,
+            "recall": 0
+          }
+        ]
+      },
+      {
+        "mode": "join",
+        "summary": {
+          "regressions": 4,
+          "improved": 18,
+          "boundaryFailures": 0,
+          "v84HeaderRegressions": 0,
+          "headerImprovements": 12,
+          "v85MobileRegressions": 0,
+          "pixelProxyPass": 0
+        },
+        "decision": "REJECT",
+        "headerPreservation": [
+          {
+            "id": "desktop-0-header",
+            "againstV84": [],
+            "againstV8": [],
+            "improved": true
+          },
+          {
+            "id": "desktop-1-header",
+            "againstV84": [],
+            "againstV8": [],
+            "improved": true
+          },
+          {
+            "id": "desktop-2-header",
+            "againstV84": [],
+            "againstV8": [],
+            "improved": true
+          },
+          {
+            "id": "desktop-3-header",
+            "againstV84": [],
+            "againstV8": [],
+            "improved": true
+          },
+          {
+            "id": "desktop-4-header",
+            "againstV84": [],
+            "againstV8": [],
+            "improved": true
+          },
+          {
+            "id": "desktop-5-header",
+            "againstV84": [],
+            "againstV8": [],
+            "improved": true
+          },
+          {
+            "id": "mobile-0-header",
+            "againstV84": [],
+            "againstV8": [],
+            "improved": true
+          },
+          {
+            "id": "mobile-1-header",
+            "againstV84": [],
+            "againstV8": [],
+            "improved": true
+          },
+          {
+            "id": "mobile-2-header",
+            "againstV84": [],
+            "againstV8": [],
+            "improved": true
+          },
+          {
+            "id": "mobile-3-header",
+            "againstV84": [],
+            "againstV8": [],
+            "improved": true
+          },
+          {
+            "id": "mobile-4-header",
+            "againstV84": [],
+            "againstV8": [],
+            "improved": true
+          },
+          {
+            "id": "mobile-5-header",
+            "againstV84": [],
+            "againstV8": [],
+            "improved": true
+          }
+        ],
+        "mobilePreservation": [],
+        "regressed": [
+          {
+            "id": "desktop-1-join",
+            "metrics": [
+              "fg.recall"
+            ]
+          },
+          {
+            "id": "desktop-4-join",
+            "metrics": [
+              "fg.recall"
+            ]
+          },
+          {
+            "id": "desktop-5-join",
+            "metrics": [
+              "fg.recall"
+            ]
+          },
+          {
+            "id": "mobile-4-join",
+            "metrics": [
+              "fg.recall"
+            ]
+          }
+        ],
+        "improved": [
+          "desktop-0-header",
+          "desktop-1-header",
+          "desktop-2-header",
+          "desktop-2-join",
+          "desktop-3-header",
+          "desktop-3-join",
+          "desktop-4-header",
+          "desktop-5-header",
+          "mobile-0-header",
+          "mobile-1-header",
+          "mobile-1-join",
+          "mobile-2-header",
+          "mobile-2-join",
+          "mobile-3-header",
+          "mobile-3-join",
+          "mobile-4-header",
+          "mobile-5-header",
+          "mobile-5-join"
+        ],
+        "boundaryFailures": [],
+        "targetMetrics": [
+          {
+            "id": "desktop-5-header",
+            "ssim": 0.8148651522887129,
+            "bbox": 1,
+            "recall": 0.6197183098591549
+          },
+          {
+            "id": "desktop-5-join",
+            "ssim": 0.9328095630749568,
+            "bbox": 20,
+            "recall": 0.9526627218934911
+          },
+          {
+            "id": "mobile-0-hero-typography",
+            "ssim": 0.4523284819005061,
+            "bbox": 97,
+            "recall": 0.2382035247299602
+          },
+          {
+            "id": "mobile-0-hero-cta",
+            "ssim": 0.47009603363722,
+            "bbox": 89,
+            "recall": 0.0878594249201278
+          },
+          {
+            "id": "mobile-1-intro-icons",
+            "ssim": 0.5715118663257277,
+            "bbox": 28,
+            "recall": 0.2273627031257193
+          },
+          {
+            "id": "mobile-1-intro-copy",
+            "ssim": 0.7394038687208718,
+            "bbox": null,
+            "recall": 0
+          }
+        ]
+      },
+      {
+        "mode": "mobile-copy",
+        "summary": {
+          "regressions": 1,
+          "improved": 3,
+          "boundaryFailures": 0,
+          "v84HeaderRegressions": 0,
+          "headerImprovements": 0,
+          "v85MobileRegressions": 1,
+          "pixelProxyPass": 0
+        },
+        "decision": "REJECT",
+        "headerPreservation": [],
+        "mobilePreservation": [
+          {
+            "id": "mobile-0-hero-typography",
+            "againstV85": [],
+            "againstV8": []
+          },
+          {
+            "id": "mobile-0-hero-cta",
+            "againstV85": [],
+            "againstV8": []
+          },
+          {
+            "id": "mobile-1-intro-icons",
+            "againstV85": [
+              "edge.recall"
+            ],
+            "againstV8": []
+          }
+        ],
+        "regressed": [
+          {
+            "id": "mobile-1-intro-copy",
+            "metrics": [
+              "changedPixelFraction"
+            ]
+          }
+        ],
+        "improved": [
+          "mobile-0-hero-typography",
+          "mobile-0-hero-cta",
+          "mobile-1-intro-icons"
+        ],
+        "boundaryFailures": [],
+        "targetMetrics": [
+          {
+            "id": "desktop-5-header",
+            "ssim": 0.5765679149482076,
+            "bbox": 31,
+            "recall": 0.1543172075933864
+          },
+          {
+            "id": "desktop-5-join",
+            "ssim": 0.8986744500614746,
+            "bbox": 22,
+            "recall": 0.9652366863905325
+          },
+          {
+            "id": "mobile-0-hero-typography",
+            "ssim": 0.5855821013212553,
+            "bbox": 5,
+            "recall": 0.631771298627467
+          },
+          {
+            "id": "mobile-0-hero-cta",
+            "ssim": 0.8064491452395348,
+            "bbox": 0,
+            "recall": 0.8889776357827476
+          },
+          {
+            "id": "mobile-1-intro-icons",
+            "ssim": 0.9493460182194827,
+            "bbox": 0,
+            "recall": 0.9947521060626985
+          },
+          {
+            "id": "mobile-1-intro-copy",
+            "ssim": 0.8661894526828842,
+            "bbox": 5,
+            "recall": 0.6814159292035398
+          }
+        ]
+      }
+    ]
+  },
+  "geometry": {
+    "summary": {
+      "frames": 12,
+      "geometryChecks": 192,
+      "protectedChecks": 168,
+      "protectedFailures": 0,
+      "unprotectedFailures": 0,
+      "intermediateLocalChecks": 6,
+      "intermediateFailures": 0
+    },
+    "failures": [],
+    "intermediate": [
+      {
+        "viewport": [
+          320,
+          640
+        ],
+        "profile": "extrapolated",
+        "canvasCount": 4,
+        "overflow": 0,
+        "pass": true
+      },
+      {
+        "viewport": [
+          768,
+          1024
+        ],
+        "profile": "extrapolated",
+        "canvasCount": 4,
+        "overflow": 0,
+        "pass": true
+      },
+      {
+        "viewport": [
+          860,
+          800
+        ],
+        "profile": "extrapolated",
+        "canvasCount": 4,
+        "overflow": 0,
+        "pass": true
+      },
+      {
+        "viewport": [
+          861,
+          800
+        ],
+        "profile": "extrapolated",
+        "canvasCount": 4,
+        "overflow": 0,
+        "pass": true
+      },
+      {
+        "viewport": [
+          1024,
+          768
+        ],
+        "profile": "extrapolated",
+        "canvasCount": 4,
+        "overflow": 0,
+        "pass": true
+      },
+      {
+        "viewport": [
+          1280,
+          720
+        ],
+        "profile": "extrapolated",
+        "canvasCount": 4,
+        "overflow": 0,
+        "pass": true
+      }
+    ]
+  },
+  "independentAudit": {
+    "historicalPNG": 290,
+    "newPNG": 69,
+    "independentROIRGBChecks": 153,
+    "independentChangedPixelCounters": 37,
+    "maxMAEDifference": 5.551115123125783e-17,
+    "maxChangedFractionDifference": 0,
+    "changedCounterMismatches": 0,
+    "originalJoinCentralCrop": {
+      "frames": 10,
+      "distinctRGB": 1,
+      "sha256": "a19cc1ad2b714e0a7f6b9ceac043f5ea17f3dd39c51e651f161019c666bfaa89",
+      "crop": "central 38x20 pixels, x+10 y+3 from measured 58x26 button",
+      "interpretation": "Holdout frames have identical central glyph RGB, different surrounding page content; not independent glyph shapes or fonts."
+    },
+    "v85MissingForeground": [
+      {
+        "roi": "desktop-1-join",
+        "reference": 1353,
+        "inside": 85,
+        "outside": 0,
+        "lostVsFrozen": 55,
+        "gainedVsFrozen": 17
+      },
+      {
+        "roi": "desktop-4-join",
+        "reference": 1353,
+        "inside": 85,
+        "outside": 0,
+        "lostVsFrozen": 55,
+        "gainedVsFrozen": 17
+      },
+      {
+        "roi": "desktop-5-join",
+        "reference": 1352,
+        "inside": 85,
+        "outside": 0,
+        "lostVsFrozen": 55,
+        "gainedVsFrozen": 17
+      },
+      {
+        "roi": "mobile-1-join",
+        "reference": 1353,
+        "inside": 64,
+        "outside": 0,
+        "lostVsFrozen": 55,
+        "gainedVsFrozen": 31
+      },
+      {
+        "roi": "mobile-4-join",
+        "reference": 4936,
+        "inside": 183,
+        "outside": 3464,
+        "lostVsFrozen": 555,
+        "gainedVsFrozen": 31
+      },
+      {
+        "roi": "mobile-5-join",
+        "reference": 1353,
+        "inside": 64,
+        "outside": 0,
+        "lostVsFrozen": 55,
+        "gainedVsFrozen": 31
+      }
+    ],
+    "foregroundMethod": "Independent per-image quantized RGB modal-bin centroid, max channel distance >=24, original ROI unchanged; classify original foreground not present in candidate, inside/outside measured Join box. Proxy mask, not semantic alpha extraction.",
+    "introRows": {
+      "threshold": "max channel distance from RGB248 >20",
+      "bboxConvention": "exclusive right and bottom",
+      "original": [
+        {
+          "bbox": [
+            31,
+            424,
+            359,
+            447
+          ],
+          "count": 2242
+        },
+        {
+          "bbox": [
+            31,
+            456,
+            130,
+            479
+          ],
+          "count": 557
+        }
+      ],
+      "v85": [
+        {
+          "bbox": [
+            30,
+            423,
+            357,
+            447
+          ],
+          "count": 2188
+        },
+        {
+          "bbox": [
+            31,
+            455,
+            127,
+            479
+          ],
+          "count": 522
+        }
+      ],
+      "originalIndependentPhaseHoldout": "UNAVAILABLE"
+    },
+    "newJoinInk": {
+      "desktop": {
+        "count": 100,
+        "bbox": [
+          14,
+          8,
+          41,
+          17
+        ],
+        "dark": 1188,
+        "chromatic": 0,
+        "maxSpread": 0
+      },
+      "mobile": {
+        "count": 105,
+        "bbox": [
+          15,
+          8,
+          42,
+          17
+        ],
+        "dark": 1176,
+        "chromatic": 0,
+        "maxSpread": 0
+      }
+    },
+    "newIntroIconsEdgeRecall": {
+      "v85": 0.6576855123674912,
+      "v86": 0.6568021201413428
+    },
+    "note": "Pillow/NumPy independently verified PNG SHA256 and dimensions, normalized RGB MAE and exact pixel change fraction for 153 evaluation ROI, all 36 evaluation difference counts plus H1 ablation. No semantic parity or original AA algorithm inferred."
+  },
+  "calibrationMeasurements": 28,
+  "decision": "KEEP_CONTROL_REJECT_BOTH_SELECTED_PRESETS",
+  "fullVisualAcceptance": "NOT_ACCEPTED",
+  "semanticComponentsAccepted": 0,
+  "sourceRequests": 0,
+  "deployment": "NOT_RUN"
+}
