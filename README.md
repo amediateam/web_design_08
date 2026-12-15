@@ -1,5 +1,16 @@
-# TARA recovery
+# TARA recovery workspace
 
-Recovery target: https://tara.com/. This repository contains an independently authored recovery workspace, not the original source. No public deployment or live financial/waitlist integration is configured.
+Independent React + Vite scaffold; original code not yet recovered. Read RECOVERY_V1.md for evidence and limitations.
 
-See branch `recovery/production-audit` for the recovery work. Source maps, original module graph and runtime parity must be established from evidence before acceptance.
+Node 22.12+:
+
+```sh
+npm install
+npm run dev
+npm test
+npm run build
+python3 -m unittest discover -s scripts -p 'test_*.py'
+python3 scripts/audit.py
+```
+
+The audit uses bounded public read-only requests and stores metadata, not original source. No deployment. Form intentionally disabled. Original source maps and behavior remain HOLD.

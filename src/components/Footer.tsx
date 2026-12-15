@@ -1,0 +1,3 @@
+import {Link} from 'react-router-dom'
+import WaitlistNotice from './WaitlistNotice'
+export default function Footer(){return <footer id="waitlist" className="shell footer"><h2>Waitlist preview</h2><WaitlistNotice/><nav aria-label="Footer"><a href="/#vault">Vault</a><a href="/#smart-account">Smart Account</a><Link to="/legal">Legal index</Link></nav><p>Independent local reconstruction. Not affiliated with a live service.</p></footer>}

@@ -1,0 +1,13 @@
+observed_role,observed_route,target_path,original_module,status
+hero,/,src/components/Hero.tsx,UNKNOWN,INFERRED
+navigation,/,src/components/Header.tsx,UNKNOWN,INFERRED
+account_sections,/,src/components/AccountSection.tsx,UNKNOWN,INFERRED
+benefits,/,src/components/FeatureGrid.tsx,UNKNOWN,INFERRED
+technical_capabilities,/,src/components/FeatureGrid.tsx,UNKNOWN,INFERRED
+partners,/,src/components/Partners.tsx,UNKNOWN,INFERRED
+waitlist_ui,/,src/components/WaitlistNotice.tsx,UNKNOWN,INFERRED_DISABLED
+footer,/,src/components/Footer.tsx,UNKNOWN,INFERRED
+home,/,src/pages/HomePage.tsx,UNKNOWN,INFERRED
+legal,/legal,src/pages/LegalPage.tsx,UNKNOWN,INFERRED
+routing,UNKNOWN,src/app/App.tsx,UNKNOWN,INFERRED
+content,/,src/config/content.ts,UNKNOWN,INFERRED

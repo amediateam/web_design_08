@@ -1,0 +1,2 @@
+import WaitlistNotice from './WaitlistNotice'
+export default function Hero(){return <section className="hero shell"><div><p className="eyebrow">Two-account concept</p><h1>Hold and spend,<br/>separately.</h1><p>Explore the structure of an account experience.</p><WaitlistNotice/></div><div className="hero-art" aria-hidden="true"><div className="mock-card">Account concept</div><div className="phone"><span>Overview</span><strong>Illustrative</strong><div/><div/><div/></div></div></section>}

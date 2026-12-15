@@ -1,0 +1,1 @@
+export default function Header(){return <header className="shell nav"><a href="/" className="wordmark">Recovery / 08</a><a className="button" href="#waitlist">Join preview</a></header>}

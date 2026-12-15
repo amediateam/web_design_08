@@ -1,0 +1,2 @@
+type Props={id:string;label:string;title:string;description:string;items:readonly string[]}
+export default function AccountSection({id,label,title,description,items}:Props){return <section id={id} className="shell account"><p className="eyebrow">{label}</p><h2>{title}</h2><p>{description}</p><div className="grid">{items.map(item=><article key={item}><div className="placeholder" aria-hidden="true"/><h3>{item}</h3></article>)}</div></section>}

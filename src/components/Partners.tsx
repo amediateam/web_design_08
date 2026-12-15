@@ -1,0 +1,2 @@
+import {partners} from '../config/content'
+export default function Partners(){return <section className="shell section"><h2>Partner section</h2><p>Names observed in the original public page; no affiliation claimed by this preview.</p><ul className="partner-list">{partners.map(name=><li key={name}>{name}</li>)}</ul></section>}

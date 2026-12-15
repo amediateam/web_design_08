@@ -1,0 +1,1 @@
+export default function FeatureGrid({title,items}:{title:string;items:readonly string[]}){return <section className="shell section"><h2>{title}</h2><div className="grid">{items.map(item=><article key={item}><h3>{item}</h3></article>)}</div></section>}
