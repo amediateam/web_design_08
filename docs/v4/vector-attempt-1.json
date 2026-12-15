@@ -1,0 +1,9 @@
+{
+  "run": 49491047782,
+  "artifact": 16856416174,
+  "commit": "67c1d0301ed95ae6aa62adfeaad18a181f29197c",
+  "attempted": 395,
+  "sampled": 0,
+  "reason": "Analyzer defect: selected functions not direct SourceFile children. Nested scopes not scanned. Not an original behavioral failure.",
+  "lockVerified": true
+}

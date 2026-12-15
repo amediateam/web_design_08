@@ -1,4 +1,4 @@
-name: TARA V4 bounded oracle acquisition
+name: TARA V4 lexical oracle acquisition
 on:
   push:
     branches: [recovery/production-audit]

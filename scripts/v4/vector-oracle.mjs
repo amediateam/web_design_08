@@ -14,22 +14,25 @@ function operation(op,a,b){switch(op){case '+':return a+b;case '-':return a-b;ca
 function safe(v){if(v instanceof Vector3)return [v.x,v.y,v.z];if(v===null||v===undefined)return null;if(scalar(v)||typeof v==='boolean')return v;if(v&&typeof v==='object'&&Object.getPrototypeOf(v)===null)return Object.fromEntries(Object.entries(v).map(([k,x])=>[k,safe(x)]));fail('unsupported result')}
 const targets=['spring','phonePush','flipLift']
 export function prepare(source){
- const sf=ts.createSourceFile('module.js',source,ts.ScriptTarget.Latest,true,ts.ScriptKind.JS)
- const decls=new Map(),fns=new Map()
- for(const s of sf.statements){
-  if(ts.isFunctionDeclaration(s)&&s.name&&targets.includes(s.name.text)){if(fns.has(s.name.text))fail('duplicate target');fns.set(s.name.text,s)}
-  if(ts.isVariableStatement(s))for(const d of s.declarationList.declarations)if(isId(d.name)){if(decls.has(d.name.text))fail('duplicate root binding');decls.set(d.name.text,d.initializer)}
- }
+ const sf=ts.createSourceFile('/module.js',source,ts.ScriptTarget.Latest,true,ts.ScriptKind.JS)
+ const opts={allowJs:true,noLib:true,noResolve:true,target:ts.ScriptTarget.Latest}
+ const host=ts.createCompilerHost(opts);host.getSourceFile=f=>f==='/module.js'?sf:undefined;host.fileExists=f=>f==='/module.js';host.readFile=f=>f==='/module.js'?source:undefined
+ const checker=ts.createProgram(['/module.js'],opts,host).getTypeChecker(),fns=new Map()
  const staticConfigs=new Map(),scratchNames=new Set()
- for(const [k,n] of decls){
-  if(!n)continue
-  if(ts.isNewExpression(n)&&ts.isPropertyAccessExpression(n.expression)&&id(n.expression.expression)==='THREE'&&n.expression.name.text==='Vector3'&&(n.arguments?.length??0)===0)scratchNames.add(k)
-  if(ts.isObjectLiteralExpression(n)){
-   const values=Object.create(null)
-   for(const p of n.properties)if(ts.isPropertyAssignment(p)&&isId(p.name)&&configKeys.has(p.name.text)){const v=numeric(p.initializer);if(scalar(v))values[p.name.text]=v}
-   if(Object.keys(values).length)staticConfigs.set(k,values)
+ function register(n){
+  if(ts.isFunctionDeclaration(n)&&n.name&&targets.includes(n.name.text)){if(fns.has(n.name.text))fail('duplicate target '+n.name.text);fns.set(n.name.text,n)}
+  if(ts.isVariableDeclaration(n)&&isId(n.name)&&n.initializer){
+   const k=n.name.text,v=n.initializer
+   if(ts.isNewExpression(v)&&ts.isPropertyAccessExpression(v.expression)&&id(v.expression.expression)==='THREE'&&v.expression.name.text==='Vector3'&&(v.arguments?.length??0)===0)scratchNames.add(k)
+   if(ts.isObjectLiteralExpression(v)){const values=Object.create(null);for(const p of v.properties)if(ts.isPropertyAssignment(p)&&isId(p.name)&&configKeys.has(p.name.text)){const a=numeric(p.initializer);if(scalar(a))values[p.name.text]=a}if(Object.keys(values).length)staticConfigs.set(k,values)}
   }
+  ts.forEachChild(n,register)
  }
+ register(sf)
+ const bound=n=>checker.getSymbolAtLocation(n)?.valueDeclaration
+ function config(n){if(!n||!ts.isObjectLiteralExpression(n))return null;const values=Object.create(null);for(const p of n.properties)if(ts.isPropertyAssignment(p)&&isId(p.name)&&configKeys.has(p.name.text)){const a=numeric(p.initializer);if(scalar(a))values[p.name.text]=a}return Object.keys(values).length?values:null}
+ function scratch(n){return n&&ts.isNewExpression(n)&&ts.isPropertyAccessExpression(n.expression)&&id(n.expression.expression)==='THREE'&&n.expression.name.text==='Vector3'&&(n.arguments?.length??0)===0}
+
  function execute(name,fixture){
   const fn=fns.get(name);if(!fn?.body)fail('missing target '+name)
   const env=new Map(),captures=new Set(),trace=[]
@@ -40,12 +43,14 @@ export function prepare(source){
   if(fn.parameters.length!==args.length)fail('arity')
   let budget=0
   const tick=()=>{if(++budget>3000)fail('operation budget')}
-  function read(k){
+  function read(node){
+   const k=node.text
    if(env.has(k))return env.get(k)
    if(k==='camera'){captures.add(k);return camera}
-   if(scratchNames.has(k)){const v=new Vector3();env.set(k,v);captures.add(k);return v}
-   if(staticConfigs.has(k)){captures.add(k);return staticConfigs.get(k)}
-   if(decls.has(k)&&decls.get(k)){const v=numeric(decls.get(k));if(scalar(v)){captures.add(k);return v}}
+   const d=bound(node),n=d&&ts.isVariableDeclaration(d)?d.initializer:undefined
+   if(scratch(n)){const v=new Vector3();env.set(k,v);captures.add(k);return v}
+   const cfg=config(n);if(cfg){captures.add(k);return cfg}
+   if(n){const v=numeric(n);if(scalar(v)){captures.add(k);return v}}
    fail('unsupported external binding '+k)
   }
   function ev(n){tick()
@@ -53,7 +58,7 @@ export function prepare(source){
    if(ts.isParenthesizedExpression(n))return ev(n.expression)
    if(ts.isNumericLiteral(n))return Number(n.text)
    if(n.kind===K.TrueKeyword||n.kind===K.FalseKeyword)return n.kind===K.TrueKeyword
-   if(isId(n))return read(n.text)
+   if(isId(n))return read(n)
    if(ts.isPrefixUnaryExpression(n)){const a=ev(n.operand);if(n.operator===K.ExclamationToken)return !a;if(n.operator===K.MinusToken)return -a;if(n.operator===K.PlusToken)return +a;fail('unary')}
    if(ts.isConditionalExpression(n))return ev(n.condition)?ev(n.whenTrue):ev(n.whenFalse)
    if(ts.isBinaryExpression(n)){
@@ -116,7 +121,7 @@ export function vectorSamples(source){
  const p=prepare(source),sf=ts.createSourceFile('module.js',source,ts.ScriptTarget.Latest,true,ts.ScriptKind.JS)
  const result={configs:p.configs,scratchNames:p.scratchNames,targets:[]}
  for(const name of targets){
-  const fn=sf.statements.find(n=>ts.isFunctionDeclaration(n)&&n.name?.text===name)
+  let fn;function find(n){if(ts.isFunctionDeclaration(n)&&n.name?.text===name)fn=n;ts.forEachChild(n,find)}find(sf)
   const item={name,status:'HOLD',samples:[],errors:[],expressionSites:[]}
   if(fn?.body)for(const stmt of fn.body.statements)if(ts.isExpressionStatement(stmt))item.expressionSites.push(shape(stmt.expression,sf))
   const fixtures=[]
