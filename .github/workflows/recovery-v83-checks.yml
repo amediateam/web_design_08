@@ -1,7 +1,5 @@
 name: TARA V8 optical typography and compositing
 on:
-  push:
-    branches: [recovery/production-audit]
   workflow_dispatch:
 permissions:
   contents: read

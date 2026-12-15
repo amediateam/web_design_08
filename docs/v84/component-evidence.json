@@ -1,0 +1,73 @@
+{
+  "source": {
+    "originalArtifact": 16858529444,
+    "opticalArtifact": 16874805511,
+    "opticalJSON": "2f41b32adfafc9edd86a4b0074bfe6f90923ed97ccd9a753409c202033801847"
+  },
+  "desktop": {
+    "frame": "desktop-5",
+    "observedCardBottom": 125,
+    "observedCardLefts": [
+      -32,
+      317,
+      666,
+      1015
+    ],
+    "observedGap": 24,
+    "sectionBottom": 189.03125,
+    "notes": "Leftmost card partly outside viewport. Upper parts offscreen; headings/height local placeholders."
+  },
+  "mobile": {
+    "initial": {
+      "frame": "mobile-0",
+      "h1": [
+        24,
+        202.54657,
+        342,
+        108
+      ],
+      "cta": [
+        24,
+        367,
+        342,
+        53
+      ],
+      "subtitleY": 327
+    },
+    "intro": {
+      "frame": "mobile-1",
+      "icons": [
+        85,
+        263,
+        220,
+        120
+      ],
+      "copy": [
+        30,
+        419,
+        336,
+        64
+      ]
+    },
+    "phase": {
+      "begin": 844,
+      "end": 1410,
+      "classification": "LOCAL_INTERPOLATION_FROM_TWO_OBSERVED_STATES"
+    },
+    "inkSpill": {
+      "y": 367,
+      "xInclusive": [
+        [
+          83,
+          90
+        ],
+        [
+          244,
+          253
+        ]
+      ],
+      "count": 18
+    }
+  },
+  "protocol": "Existing 51 ROI gates unchanged; no actual form submission; semantic DOM geometry and outside component RGB tested separately. Card sizes and timing not original source recovery."
+}

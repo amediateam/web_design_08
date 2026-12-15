@@ -1,0 +1,19 @@
+/* All styles scoped to opt-in semantic components; no phase-specific frame patches. */
+.v7-header .v84-optical-mark{display:block;font:800 30px/30px Arial,sans-serif;letter-spacing:.25px;color:#0a0a0a}
+.v84-tech-row{position:absolute;left:-32px;right:100px;bottom:64px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;text-align:left}
+.v84-tech-row article{position:relative;height:380px;border-radius:20px;background:#fcfcfc;box-shadow:0 18px 35px rgba(0,0,0,.045);padding:48px}
+.v84-tech-row h3{margin:0;font-size:23px;font-weight:600}
+.v84-tech-row p{position:absolute;left:48px;right:34px;bottom:92px;margin:0;font:400 16px/21px Arial,sans-serif;color:#666}
+.v84-story{position:absolute;inset:0;pointer-events:none;color:#0a0a0a;font-family:Arial,sans-serif}
+.v84-start,.v84-intro{position:absolute;inset:0}
+.v84-start h1{position:absolute;left:24px;right:24px;top:195px;margin:0;text-align:center;font:700 54px/54px "DejaVu Sans",Arial,sans-serif;letter-spacing:-1.1px}
+.v84-start p{position:absolute;top:323px;left:24px;right:24px;text-align:center;margin:0;color:#666;font:400 16px/20px Arial,sans-serif}
+.v84-cta{position:absolute;top:367px;left:24px;right:24px;height:53px;border-radius:999px;border:1px solid #cbd0d8;background:#fff;display:flex;align-items:center;justify-content:space-between;padding:4px 4px 4px 20px;color:#98a0af;font-size:16px}
+.v84-cta button{background:#0a0a0a;opacity:1;font-size:15px;font-weight:700;line-height:18px;padding:12px 22px}
+.v84-icons{position:absolute;top:263px;left:50%;margin-left:-110px;width:220px;height:120px;display:flex}
+.v84-icons>div{width:120px;height:120px;border-radius:50%;display:grid;place-items:center;flex:none}
+.v84-icons .v84-vault{background:#bfeacb;z-index:1}
+.v84-icons .v84-card-icon{background:#ffc3c4;margin-left:-20px}
+.v84-icons svg{width:48px;height:48px;fill:none;stroke:#101521;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.v84-intro p{position:absolute;left:30px;right:24px;top:419px;font:400 26px/32px Arial,sans-serif;margin:0;letter-spacing:-.7px}
+.v84-intro p span{color:#bbb}

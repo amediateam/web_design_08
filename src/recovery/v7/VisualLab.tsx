@@ -8,6 +8,8 @@ import {HeaderExperiment,HeroExperiment,DeviceExperiment,AccountExperiment,exper
 import '../v81/experiments.css'
 import {IsolationWordmark,IsolationTitle,isolationMode} from '../v82/Isolation'
 import '../v82/isolation.css'
+import {contentMode,TechCards,MobileStory,OpticalMark} from '../v84/Content'
+import '../v84/content.css'
 // A bounded interpolation between observed endpoints, not reconstructed source animation.
 export const benefitsShift=(scroll:number,mobile:boolean)=>{const [a,b]=mobile?[7051,10576]:[12878,17170];return -24*Math.max(0,Math.min(1,(scroll-a)/(b-a)))}
 const size=()=>({width:window.innerWidth,height:window.innerHeight})
@@ -17,13 +19,14 @@ export default function VisualLab(){
  useEffect(()=>{const cb=()=>setScroll(window.scrollY);window.addEventListener('scroll',cb,{passive:true});cb();return()=>window.removeEventListener('scroll',cb)},[])
  const {p,exact,sx,sy}=selectProfile(viewport.width,viewport.height),mobile=p.width===390
  const mode=experimentMode(window.location.search), isolation=mode==='control'?isolationMode(window.location.search):'control'
+ const content=mode==='control'&&isolation==='control'?contentMode(window.location.search):'control'
  const d=p.sections,y=(n:number)=>n*sy,rect=(r:{x:number;y:number;w:number;h:number})=>({left:r.x*sx,top:y(r.y),width:r.w*sx,height:y(r.h)})
  return <main className={'v7-layout '+(mobile?'v7-mobile':'v7-desktop')} style={{height:y(p.scrollHeight),background:TOKENS.background,color:TOKENS.ink}} data-profile={exact?'measured':'extrapolated'}>
- {mode==='header'?<HeaderExperiment scroll={scroll} mobile={mobile}/>:<header className="v7-header"><IsolationWordmark mode={isolation}/><button type="button" onClick={()=>setWire(!wire)}>{wire?'Stop fixture':'Motion fixture'}</button></header>}
+ {mode==='header'?<HeaderExperiment scroll={scroll} mobile={mobile}/>:<header className="v7-header">{content==='tech-mark'?<OpticalMark/>:<IsolationWordmark mode={isolation}/>}<button type="button" onClick={()=>setWire(!wire)}>{wire?'Stop fixture':'Motion fixture'}</button></header>}
  <div className="v7-hero-stage" style={{height:y(p.heroRelease+p.height)}}>
   <section id="hero-story" className="v7-hero" style={{height:viewport.height}}>
    <Wireframe width={viewport.width} height={viewport.height} enabled={wire}/>
-   {mode==='hero'?<HeroExperiment mobile={mobile}/>:<div className="v7-copy" style={mobile?{left:24*sx,top:y(TOKENS.mobileH1.y),width:342*sx}:undefined}>
+   {mobile&&content==='mobile-story'?<MobileStory scroll={scroll/sy}/>:mode==='hero'?<HeroExperiment mobile={mobile}/>:<div className="v7-copy" style={mobile?{left:24*sx,top:y(TOKENS.mobileH1.y),width:342*sx}:undefined}>
     <h1 className={mobile&&isolation.startsWith("title-")?"v82-title":undefined} style={mobile?{fontSize:54*sx,lineHeight:'1',letterSpacing:-2.16*sx,fontWeight:600}:undefined}><IsolationTitle mode={isolation} mobile={mobile}/></h1><p>Independent geometry preview</p>
    </div>}
    {mode==='devices'&&<DeviceExperiment mobile={mobile}/>}
@@ -42,7 +45,7 @@ export default function VisualLab(){
  {/* Absolute document-space canvas: avoids the padded, clipped section containing-block discrepancy. No media pixels. */}
  <canvas aria-label="Unrecovered benefits canvas" width={p.canvases[3].width} height={p.canvases[3].height} style={{position:'absolute',pointerEvents:'none',left:p.canvases[3].x*sx,top:y(p.canvases[3].y)+y(benefitsShift(scroll/sy,mobile)),width:p.canvases[3].w*sx,height:y(p.canvases[3].h)}}/>
  {/* Desktop terminal checkpoint requires a 1179px containment extension. This is a fitted model, not original motion. */}
- {!mobile?<div style={{position:'absolute',left:d.how.x*sx,top:y(d.how.y),width:d.how.w*sx,height:y(d.how.h+1179)}}><section id="how" className="v7-region" style={{position:'sticky',top:0,width:'100%',height:y(d.how.h)}}><h2>Technology</h2><p>Content and media not recovered.</p></section></div>:<section id="how" className="v7-region" style={rect(d.how)}><h2>Technology</h2><p>Content and media not recovered.</p></section>}
+ {!mobile?<div style={{position:'absolute',left:d.how.x*sx,top:y(d.how.y),width:d.how.w*sx,height:y(d.how.h+1179)}}><section id="how" className="v7-region" style={{position:'sticky',top:0,width:'100%',height:y(d.how.h)}}><h2>Technology</h2><p>Content and media not recovered.</p>{(content==='tech'||content==='tech-mark')&&<TechCards/>}</section></div>:<section id="how" className="v7-region" style={rect(d.how)}><h2>Technology</h2><p>Content and media not recovered.</p></section>}
  <section id="join" className="v7-region" style={rect(d.join)}><h2>Registration unavailable</h2><p>No data is collected.</p></section>
  <section id="partners" hidden/>
  <footer className="v7-footer" style={{top:y(d.join.y+d.join.h)}}><p>Independent recovery laboratory · {exact?'measured viewport':'extrapolated viewport'}</p><Link to="/__recovery/runtime">Evidence laboratory</Link></footer>
