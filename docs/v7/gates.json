@@ -3,7 +3,7 @@
   "desktop": "OBSERVED_6_PNG_AND_V6_GEOMETRY",
   "mobile": "OBSERVED_6_MATCHED_HTML",
   "visualBaseline": "PASS_MEASURED_12_PAIRS",
-  "originalVisualParity": "HOLD",
+  "originalVisualParity": "HOLD_GEOMETRY_ONLY",
   "heroPin": "PARTIAL_SAMPLED_GEOMETRY",
   "responsive": "PARTIAL_TWO_VIEWPORTS",
   "typography": "PARTIAL_MOBILE_METRICS_FONT_ASSET_HOLD",
@@ -11,6 +11,7 @@
   "originalAssets": "HOLD",
   "originalCamera": "HOLD",
   "originalMotion": "HOLD",
-  "optInCandidate": "PENDING_CI",
-  "deployment": "NOT_RUN"
+  "optInCandidate": "PASS_EXPLORATORY_12_OF_12_NOT_PARITY",
+  "deployment": "NOT_RUN",
+  "localCI": "PASS_56_OF_56"
 }

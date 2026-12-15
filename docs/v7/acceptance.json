@@ -1,0 +1,291 @@
+{
+  "run": 49499605694,
+  "job": 152386421461,
+  "codeCommit": "7fa77b25563584c0ff7f1287f4308655cd490eaa",
+  "tests": {
+    "node": 37,
+    "python": 4,
+    "browser": 15,
+    "total": 56
+  },
+  "buildSeconds": 1.61,
+  "browserSeconds": 8.9,
+  "artifact": 16859761015,
+  "archiveSHA256": "61cc2eec2053d1a927cd1a93a7c30f5b1dc724209c0fbc10734f057e1378e21a",
+  "baselineArtifact": 16858529444,
+  "baselineArchiveSHA256": "3128648a35aabcf2fdbcc1dad8a684d078dc9dee829bc573525b7982984ae4f8",
+  "summary": {
+    "desktop": {
+      "pairs": 6,
+      "baselineSSIM": 0.8326828801065047,
+      "candidateSSIM": 0.8995008424306047,
+      "baselineMAE": 0.10347599215955244,
+      "candidateMAE": 0.04713964654105813,
+      "changedPixelFraction": 0.21520614711934158
+    },
+    "mobile": {
+      "pairs": 6,
+      "baselineSSIM": 0.7231126501013674,
+      "candidateSSIM": 0.8290748365202383,
+      "baselineMAE": 0.13419897972286227,
+      "candidateMAE": 0.06490483930707888,
+      "changedPixelFraction": 0.307106473042492
+    }
+  },
+  "pairs": [
+    {
+      "name": "desktop-0",
+      "originalSHA256": "effe132c3e64b44cc23f84cd0de86cabb74a9b7dd9604f6b27f9511e933a4aa4",
+      "candidateSHA256": "1e5ac36fce3d96f1a7add0743011b8c0ba6539689dbad91a95707ce4c039edb4",
+      "baseline": {
+        "ssim": 0.7668435538116916,
+        "mae": 0.13148997014443636,
+        "changedPixelFraction": 0.9999992283950617
+      },
+      "candidate": {
+        "width": 1440,
+        "height": 900,
+        "changedPixelFraction": 0.2071712962962963,
+        "mae": 0.07076804446058259,
+        "ssim": 0.8512576926273405,
+        "windows": 20340
+      },
+      "deltaSSIM": 0.08441413881564896,
+      "deltaMAE": -0.060721925683853775,
+      "nonRegression": true
+    },
+    {
+      "name": "desktop-1",
+      "originalSHA256": "d5a5f0c7aae59e266b21c4b8b623eda7a9387f687e5d6eb5f91ae51fb9e48968",
+      "candidateSHA256": "1e5ac36fce3d96f1a7add0743011b8c0ba6539689dbad91a95707ce4c039edb4",
+      "baseline": {
+        "ssim": 0.8359524255318368,
+        "mae": 0.08260225026224481,
+        "changedPixelFraction": 0.9999992283950617
+      },
+      "candidate": {
+        "width": 1440,
+        "height": 900,
+        "changedPixelFraction": 0.08009953703703704,
+        "mae": 0.0468894890260631,
+        "ssim": 0.8986156747098865,
+        "windows": 20340
+      },
+      "deltaSSIM": 0.06266324917804966,
+      "deltaMAE": -0.03571276123618171,
+      "nonRegression": true
+    },
+    {
+      "name": "desktop-2",
+      "originalSHA256": "4c699c39b67ebf8dee44f9b4986bf8df975297a2fbb546c7e6cd23bec1f3a7e1",
+      "candidateSHA256": "eb909bd8158b427d93af995e53a4a35a4112cbbc19a1757873ee41173d6bb97e",
+      "baseline": {
+        "ssim": 0.8285616767707336,
+        "mae": 0.15180929052691036,
+        "changedPixelFraction": 0.9917716049382717
+      },
+      "candidate": {
+        "width": 1440,
+        "height": 900,
+        "changedPixelFraction": 0.1675841049382716,
+        "mae": 0.04745859759541677,
+        "ssim": 0.8901680451907429,
+        "windows": 20340
+      },
+      "deltaSSIM": 0.06160636842000933,
+      "deltaMAE": -0.1043506929314936,
+      "nonRegression": true
+    },
+    {
+      "name": "desktop-3",
+      "originalSHA256": "fba2fcb512c949994966bc936bc2a569c37d9c9fa4d92ede643ff1370e3c0d41",
+      "candidateSHA256": "abad3cc4c29cff7c397b136adb2122ea68b120e69b621f616dd053de3aea099a",
+      "baseline": {
+        "ssim": 0.8436249357414097,
+        "mae": 0.14547674392802387,
+        "changedPixelFraction": 0.9869359567901235
+      },
+      "candidate": {
+        "width": 1440,
+        "height": 900,
+        "changedPixelFraction": 0.10668055555555556,
+        "mae": 0.035189658476559346,
+        "ssim": 0.9192362793690323,
+        "windows": 20340
+      },
+      "deltaSSIM": 0.07561134362762256,
+      "deltaMAE": -0.11028708545146453,
+      "nonRegression": true
+    },
+    {
+      "name": "desktop-4",
+      "originalSHA256": "e14d4d18fc486eeb5a5e8ecbe445c92b9adf7c79b433d3c8cd83b5988e6c1148",
+      "candidateSHA256": "6ec00781e58b5b04a8e738b79d86f2502cd1e00e172c1e29d944f43a808d62ea",
+      "baseline": {
+        "ssim": 0.8459271266451752,
+        "mae": 0.05641231138545953,
+        "changedPixelFraction": 0.9999922839506172
+      },
+      "candidate": {
+        "width": 1440,
+        "height": 900,
+        "changedPixelFraction": 0.16211805555555556,
+        "mae": 0.038792636972484466,
+        "ssim": 0.921333091035638,
+        "windows": 20340
+      },
+      "deltaSSIM": 0.07540596439046277,
+      "deltaMAE": -0.017619674412975066,
+      "nonRegression": true
+    },
+    {
+      "name": "desktop-5",
+      "originalSHA256": "c8341ff84070b89a8321be2e7a1d8c235ef4c2cd8f76e95cc0f33ed2792318e0",
+      "candidateSHA256": "f8c18db9a8c481f02a8ddeaed1a06b8581109c731ae53de4b11a9d1e06154a68",
+      "baseline": {
+        "ssim": 0.8751875621381817,
+        "mae": 0.05306538671023965,
+        "changedPixelFraction": 1
+      },
+      "candidate": {
+        "width": 1440,
+        "height": 900,
+        "changedPixelFraction": 0.5675833333333333,
+        "mae": 0.043739452715242474,
+        "ssim": 0.9163942716509879,
+        "windows": 20340
+      },
+      "deltaSSIM": 0.04120670951280614,
+      "deltaMAE": -0.009325933994997176,
+      "nonRegression": true
+    },
+    {
+      "name": "mobile-0",
+      "originalSHA256": "08ad0a9e17053ac8067ffb59c6a903c063242da65a3e1265f2d064068a8d5bd6",
+      "candidateSHA256": "cab2156fdac02566ff3eecf876871954e1e001b896477895d51ce16cd79d38c5",
+      "baseline": {
+        "ssim": 0.6069519295308454,
+        "mae": 0.20278480298831567,
+        "changedPixelFraction": 0.9999969619637866
+      },
+      "candidate": {
+        "width": 390,
+        "height": 844,
+        "changedPixelFraction": 0.26896342204399076,
+        "mae": 0.11164437979185679,
+        "ssim": 0.7576036321225915,
+        "windows": 5194
+      },
+      "deltaSSIM": 0.1506517025917461,
+      "deltaMAE": -0.09114042319645888,
+      "nonRegression": true
+    },
+    {
+      "name": "mobile-1",
+      "originalSHA256": "52425ccd2f6fadf1408627f83fa7ded69391951335ad025bf79bf78893323b47",
+      "candidateSHA256": "cab2156fdac02566ff3eecf876871954e1e001b896477895d51ce16cd79d38c5",
+      "baseline": {
+        "ssim": 0.7426312782889648,
+        "mae": 0.10981046625317605,
+        "changedPixelFraction": 0.9999969619637866
+      },
+      "candidate": {
+        "width": 390,
+        "height": 844,
+        "changedPixelFraction": 0.1336705553530198,
+        "mae": 0.06385168585196464,
+        "ssim": 0.8378847488078596,
+        "windows": 5194
+      },
+      "deltaSSIM": 0.09525347051889477,
+      "deltaMAE": -0.0459587804012114,
+      "nonRegression": true
+    },
+    {
+      "name": "mobile-2",
+      "originalSHA256": "26d33d6dedb5e5e0923aae0d170d756a684b7c4f56e05ec74c6efe18c7941ae0",
+      "candidateSHA256": "772bd9169d43946dd44e0423ecdb617e5adf3d51698435b80bae7e0aa1de9178",
+      "baseline": {
+        "ssim": 0.8264672801290794,
+        "mae": 0.1381662055999943,
+        "changedPixelFraction": 1
+      },
+      "candidate": {
+        "width": 390,
+        "height": 844,
+        "changedPixelFraction": 0.06596791833758658,
+        "mae": 0.02621613979573277,
+        "ssim": 0.9046794347841715,
+        "windows": 5194
+      },
+      "deltaSSIM": 0.07821215465509201,
+      "deltaMAE": -0.11195006580426152,
+      "nonRegression": true
+    },
+    {
+      "name": "mobile-3",
+      "originalSHA256": "4d222544390dda34d18a4da1b5934b5d6b58c415aaafe6778d34c283d0104334",
+      "candidateSHA256": "cab4c6f6dcfbd918d127976eeeb29f665a5c5829d9f2edf83c61773b767b5319",
+      "baseline": {
+        "ssim": 0.7698640886330533,
+        "mae": 0.14313462987982084,
+        "changedPixelFraction": 1
+      },
+      "candidate": {
+        "width": 390,
+        "height": 844,
+        "changedPixelFraction": 0.0968647466277798,
+        "mae": 0.03309755789543913,
+        "ssim": 0.8532708372328854,
+        "windows": 5194
+      },
+      "deltaSSIM": 0.0834067485998321,
+      "deltaMAE": -0.1100370719843817,
+      "nonRegression": true
+    },
+    {
+      "name": "mobile-4",
+      "originalSHA256": "793382cf2654fc35c8647804757cc14eeff03adba6bcff1f1be8c1d8fdb2ad16",
+      "candidateSHA256": "366b62561707b7d7010744aa4566fa0901e34bd5cee79bb5fea1ff21f962cd41",
+      "baseline": {
+        "ssim": 0.6764933560074741,
+        "mae": 0.11673747872381829,
+        "changedPixelFraction": 0.9999878478551464
+      },
+      "candidate": {
+        "width": 390,
+        "height": 844,
+        "changedPixelFraction": 0.5832573824279985,
+        "mae": 0.08819570433593293,
+        "ssim": 0.8012149844984829,
+        "windows": 5194
+      },
+      "deltaSSIM": 0.12472162849100887,
+      "deltaMAE": -0.028541774387885355,
+      "nonRegression": true
+    },
+    {
+      "name": "mobile-5",
+      "originalSHA256": "0d2123c79ab41d4698f4688ec059baecfd8b2b1fdffd9ec982990a439ef55844",
+      "candidateSHA256": "dfa4c8169a5ee802aa616cc2a6173f7e74e6462f3666c0734d7a828dd9276687",
+      "baseline": {
+        "ssim": 0.7162679680187872,
+        "mae": 0.09456029489204845,
+        "changedPixelFraction": 1
+      },
+      "candidate": {
+        "width": 390,
+        "height": 844,
+        "changedPixelFraction": 0.6939148134645765,
+        "mae": 0.06642356817154699,
+        "ssim": 0.8197953816754393,
+        "windows": 5194
+      },
+      "deltaSSIM": 0.10352741365665208,
+      "deltaMAE": -0.028136726720501465,
+      "nonRegression": true
+    }
+  ],
+  "pass": true,
+  "note": "Exploratory geometry-only candidate; background similarity can inflate SSIM. No production promotion, no asset or motion parity claim."
+}
