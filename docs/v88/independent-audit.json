@@ -1,0 +1,75 @@
+{
+  "historicalExperimentalPNG": 441,
+  "newPNG": 50,
+  "regionalRGBChecks": 204,
+  "frameDifferenceCounters": 48,
+  "maxMAEDifference": 5.551115123125783e-17,
+  "maxChangedFractionDifference": 0,
+  "maxForegroundRecallDifference": 0,
+  "frameCounterMismatches": 0,
+  "fullFrozenRGBFrames": 18,
+  "desktopJoinSampledGeometry": {
+    "frames": 5,
+    "maxError": 0
+  },
+  "mobile4MissingForeground": {
+    "reference": 4936,
+    "control": {
+      "inside": 100,
+      "outside": 3023
+    },
+    "v85": {
+      "inside": 183,
+      "outside": 3464
+    },
+    "v87Closing": {
+      "inside": 126,
+      "outside": 2193
+    },
+    "v88Context": {
+      "inside": 97,
+      "outside": 1899
+    }
+  },
+  "contextGeometry": {
+    "card": [
+      24,
+      -179.703125,
+      342,
+      342
+    ],
+    "chain": [
+      24,
+      377,
+      342,
+      342
+    ],
+    "heading": [
+      24,
+      184.296875,
+      342,
+      28
+    ],
+    "copy": [
+      24,
+      220.296875,
+      280,
+      66
+    ]
+  },
+  "desktopJoin": {
+    "firstFour": {
+      "ssim": 0.9813695731255984,
+      "mae": 0.004549310094408133,
+      "bboxError": 0
+    },
+    "terminal": {
+      "ssim": 0.9555063804543042,
+      "mae": 0.013161946259985475,
+      "foregroundRecall": 0.9733727810650887,
+      "bboxError": 20
+    },
+    "absolutePixelProxyPass": 0
+  },
+  "note": "Independent Pillow/NumPy verified SHA256 and decoded dimensions for 441 historical and 50 new PNG. Recomputed normalized RGB MAE, exact changed fraction and modal-bin foreground recall on all 204 ROI, plus exact RGB difference counters on 48 evaluation frames. All 18 frozen frames (12 control and six desktop-only mobile frames) independently matched archived V8. Foreground is proxy mask, not semantic alpha segmentation. Card and chain dimensions are sampled geometry; original illustrations, fonts, continuous motion remain HOLD."
+}
