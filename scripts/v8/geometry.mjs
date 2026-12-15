@@ -30,7 +30,7 @@ try{
    row('canvas-count',{count:a.canvases.length},{count:b.canvases.length},['count'],true)
    for(let j=0;j<a.canvases.length;j++){
     row('canvas-'+j+'-size',a.canvases[j],b.canvases[j],['w','h','width','height'],true)
-    row('canvas-'+j+'-position',a.canvases[j],b.canvases[j],['x','y'],j===0||j===3||label==='mobile')
+    row('canvas-'+j+'-position',a.canvases[j],b.canvases[j],['x','y'],true)
    }
    records.push({frame:label+'-'+i,items})
   }await c.close()

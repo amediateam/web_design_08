@@ -1,0 +1,27 @@
+/* Four independent opt-in approximations. The default visual laboratory stays protected. */
+.v81-header{padding:20px max(24px,6.9vw);font-size:30px;line-height:1;font-weight:800;letter-spacing:-.06em}
+.v81-header button{font-size:13px;line-height:1.1;font-weight:700;padding:6px 15px;opacity:1;background:#0a0a0a}
+.v81-hero-copy{position:absolute;left:8.33%;top:32%;width:35%;font-family:Arial,Helvetica,sans-serif;text-align:left}
+.v81-hero-copy h1{margin:0;font-size:clamp(40px,6.65vw,96px);line-height:.9;letter-spacing:-.055em;font-weight:700}
+.v81-hero-copy p{font-size:clamp(15px,1.88vw,27px);color:#555;line-height:1.25;margin:18px 0 26px}
+.v81-waitlist{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:4px 4px 4px 18px;border-radius:999px;border:1px solid #d3d5db;background:#fff;color:#98a0af;font-size:17px;width:min(400px,100%)}
+.v81-waitlist button{font-size:15px;font-weight:700;opacity:1;background:#0a0a0a;padding:12px 20px;white-space:nowrap}
+.v81-copy-mobile{left:24px;top:24%;width:calc(100% - 48px);text-align:center}
+.v81-copy-mobile h1{font-size:54px;line-height:54px;letter-spacing:-2.16px;font-weight:700}
+.v81-copy-mobile p{font-size:16px;margin:14px 0 24px}
+.v81-copy-mobile .v81-waitlist{height:54px;text-align:left}
+.v81-devices{position:absolute;inset:0;pointer-events:none}
+.v81-phone{position:absolute;left:72%;top:24%;width:14%;height:58%;border:8px solid #141414;border-radius:15%/7%;transform:rotate(7deg);background:linear-gradient(155deg,#c3edce,#f9f9f9);box-shadow:9px 4px 0 #333;overflow:hidden}
+.v81-notch{position:absolute;top:2%;left:34%;width:32%;height:4%;background:#141414;border-radius:999px}
+.v81-device-body{padding:18% 6% 4%;display:grid;gap:12px;text-align:center}
+.v81-device-body div{height:42px;border-radius:9px;background:#fff;border:1px solid #e6e6e6}
+.v81-card{position:absolute;left:54%;top:25%;width:14%;height:35%;border-radius:7%;transform:rotate(-30deg);background:linear-gradient(155deg,#c3edce,#f8c7c9 65%);border:1px solid #d8d8d8}
+.v81-card i{position:absolute;top:16%;left:17%;width:18%;height:10%;background:#eee;border:1px solid #ddd;border-radius:4px}
+.v81-card b{position:absolute;right:10%;top:12%;font-size:20px;writing-mode:vertical-rl}
+.v81-devices-mobile .v81-phone{left:57%;top:82%;width:43%;height:45%;transform:rotate(9deg);background:linear-gradient(140deg,#f8c7c9,#fff)}
+.v81-devices-mobile .v81-card{left:-17%;top:82%;width:40%;height:33%}
+.v81-account-copy{position:absolute;left:0;right:0;top:220px;text-align:center}
+.v81-account-copy span{font-size:16px}
+.v81-account-copy h2{margin:0;font-size:48px;line-height:1.02}
+.v81-account-copy p{font-size:14px}
+.v81-account-mobile{top:378px}.v81-account-mobile h2{font-size:42.9px;letter-spacing:-1.716px;line-height:43.758px}
