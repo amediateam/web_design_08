@@ -1,0 +1,44 @@
+{
+  "run": 49489970178,
+  "job": 152353976006,
+  "codeCommit": "79c185fbc8cf2006df9ceee6357667d55108d1ab",
+  "tests": {
+    "nodeV1": 3,
+    "nodeV2": 7,
+    "nodeV3": 6,
+    "python": 4,
+    "browser": 7,
+    "total": 27,
+    "failed": 0
+  },
+  "buildSeconds": 1.67,
+  "browserSeconds": 4.8,
+  "comparisons": [
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "projectionChecks": 750,
+      "maxProjectionError": 3.552713678800501e-15,
+      "easingChecks": 210,
+      "maxEasingError": 1.1102230246251565e-16,
+      "cleanupChecks": 3
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "projectionChecks": 750,
+      "maxProjectionError": 3.552713678800501e-15,
+      "easingChecks": 210,
+      "maxEasingError": 1.1102230246251565e-16,
+      "cleanupChecks": 3
+    }
+  ],
+  "webgl": "synthetic renderer ready",
+  "originalRuntimeComparisons": 0,
+  "originalPixelComparisons": 0,
+  "networkJob": "skipped"
+}
