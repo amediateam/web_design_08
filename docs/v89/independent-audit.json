@@ -1,0 +1,59 @@
+{
+  "historicalExperimentalPNG": 491,
+  "newPNG": 62,
+  "regionalRGBChecks": 255,
+  "frameDifferenceCounters": 60,
+  "maxMAEDifference": 5.551115123125783e-17,
+  "maxChangedFractionDifference": 0,
+  "maxForegroundRecallDifference": 0,
+  "frameCounterMismatches": 0,
+  "acceptedDesktopRGBFrames": 24,
+  "acceptedDesktopRGBChangedPixels": 0,
+  "frozenRGBFrames": 18,
+  "frozenRGBChangedPixels": 0,
+  "chain": {
+    "geometry": [
+      24,
+      377,
+      342,
+      342
+    ],
+    "ssim": 0.9148159654280944,
+    "mae": 0.030999330052171526,
+    "changed": 0.8519854721549637,
+    "bboxError": 6,
+    "fgRecall": 0.8593053569926835,
+    "fgPrecision": 0.7999686839426916
+  },
+  "context": {
+    "missingForegroundOutsideJoin": {
+      "v88": 1899,
+      "v89": 2256
+    },
+    "insideJoin": 138,
+    "joinSSIM": 0.9377590989716603,
+    "joinMAE": 0.016626262626262628,
+    "joinBBoxError": 24,
+    "joinFgPrecision": 0.6125301204819277,
+    "headerFgPrecision": 0.15091946734305645,
+    "headerEdgePrecision": 0.5557251908396946,
+    "benefits": {
+      "ssim": 0.7290581251226425,
+      "mae": 0.07642572283150548,
+      "changed": 0.18319209039548023,
+      "bboxError": 2
+    },
+    "chainCopy": {
+      "ssim": 0.5543082137746111,
+      "mae": 0.18199909276587498,
+      "changed": 0.3452547556108433
+    }
+  },
+  "intro": {
+    "ssim": 0.8171992843750321,
+    "mae": 0.04852761904761905,
+    "changed": 0.11988571428571429,
+    "bboxError": 2
+  },
+  "note": "Independent Pillow/NumPy decoded and verified all 491 historical and 62 new PNG hashes/dimensions, remeasured MAE, exact RGB mismatch and modal-bin foreground recall across 255 ROI; 60 evaluation frame difference counts matched. Foreground proxy is sensitive to modal background bin, not semantic segmentation. V89 context increases missing foreground outside Join despite similar SSIM and improved MAE; rejected. No independent original assets/typography/motion recovery. No claim of preservation of mobile V85 improvements in chain-only mode; these remain archived and are separately checked in context/copy modes."
+}
