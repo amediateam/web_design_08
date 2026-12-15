@@ -1,4 +1,4 @@
-name: TARA V7 visual baseline and V6 preservation
+name: TARA V7 mobile and offline desktop comparison
 on:
   push:
     branches: [recovery/production-audit]
@@ -18,14 +18,11 @@ jobs:
           node-version: '22'
       - uses: actions/download-artifact@v4
         with:
-          name: tara-v6-runtime-evidence
-          run-id: 49496699293
+          name: tara-v7-visual-evidence
+          run-id: 49498574119
           github-token: ${{ github.token }}
-          path: preserved-v6
-      - name: Verify and export complete historical evidence
-        run: |
-          echo '3b63b7a864affe5bba5df49f671b1d247d8b3f6ebd889711ca2fe7ba85ee039b  preserved-v6/v6.json' | sha256sum -c -
-          node -e 'const s=require("fs").readFileSync("preserved-v6/v6.json","utf8");for(let i=0;i<s.length;i+=2000)console.log("V6_PRESERVE "+i+" "+JSON.stringify(s.slice(i,i+2000)))'
+          path: first
+      - run: echo '3b63b7a864affe5bba5df49f671b1d247d8b3f6ebd889711ca2fe7ba85ee039b  docs/v6/full-evidence.json' | sha256sum -c -
       - run: npm ci --no-audit --no-fund
       - run: node --test tests/v7/*.test.mjs
       - run: npm run build
@@ -37,8 +34,6 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: tara-v7-visual-evidence
-          path: |
-            recovery-output/v7/
-            preserved-v6/v6.json
+          name: tara-v7-complete-evidence
+          path: recovery-output/v7/
           retention-days: 14

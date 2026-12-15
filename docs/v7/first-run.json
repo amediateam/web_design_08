@@ -1,0 +1,21 @@
+{
+  "run": 49498574119,
+  "artifact": 16860025516,
+  "commit": "a84a45e7f475ee4ecf7d4cf5b2b77858616d64b3",
+  "conclusion": "failure",
+  "failure": "local screenshot decoder execution context destroyed",
+  "preserved": {
+    "v6Bytes": 124880,
+    "v6Sha256": "3b63b7a864affe5bba5df49f671b1d247d8b3f6ebd889711ca2fe7ba85ee039b",
+    "desktopOriginalPNG": 6,
+    "desktopLocalPNG": 1
+  },
+  "firstPair": {
+    "width": 1440,
+    "height": 900,
+    "ssim": 0.7668435538110207,
+    "mae": 0.13148997014443636,
+    "changedPixelFraction": 0.9999992283950617
+  },
+  "next": "No repeated desktop original navigation. Mobile first attempt and offline comparison of archived desktop images."
+}

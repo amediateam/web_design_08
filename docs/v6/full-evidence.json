@@ -1,0 +1,5428 @@
+{
+  "status": "HOLD",
+  "samples": [
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "fraction": 0,
+      "scrollY": 0,
+      "innerWidth": 1440,
+      "innerHeight": 900,
+      "scrollHeight": 18070,
+      "sections": [
+        {
+          "id": "hero-story",
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 900,
+          "position": "fixed",
+          "opacity": "1"
+        },
+        {
+          "id": "hold",
+          "x": 0,
+          "y": 2745,
+          "w": 1440,
+          "h": 1035,
+          "position": "relative",
+          "opacity": "1"
+        },
+        {
+          "id": "spend",
+          "x": 0,
+          "y": 7668,
+          "w": 1440,
+          "h": 1035,
+          "position": "relative",
+          "opacity": "1"
+        },
+        {
+          "id": "why",
+          "x": 360,
+          "y": 12591,
+          "w": 720,
+          "h": 2936.4375,
+          "position": "static",
+          "opacity": "1"
+        },
+        {
+          "id": "how",
+          "x": 0,
+          "y": 15527.4375,
+          "w": 1440,
+          "h": 652.59375,
+          "position": "static",
+          "opacity": "1"
+        },
+        {
+          "id": "partners",
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "position": "static",
+          "opacity": "1"
+        },
+        {
+          "id": "join",
+          "x": 0,
+          "y": 17383.4375,
+          "w": 1440,
+          "h": 61,
+          "position": "static",
+          "opacity": "1"
+        }
+      ],
+      "canvases": [
+        {
+          "id": "scene-canvas",
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 900,
+          "width": 1440,
+          "height": 900,
+          "visibility": "visible"
+        },
+        {
+          "id": "",
+          "x": 388.8125,
+          "y": 3942.609375,
+          "w": 720,
+          "h": 738.734375,
+          "width": 720,
+          "height": 739,
+          "visibility": "visible"
+        },
+        {
+          "id": "",
+          "x": 388.8125,
+          "y": 8865.609375,
+          "w": 720,
+          "h": 738.734375,
+          "width": 720,
+          "height": 739,
+          "visibility": "visible"
+        },
+        {
+          "id": "",
+          "x": 626,
+          "y": 13626.25,
+          "w": 420,
+          "h": 420,
+          "width": 420,
+          "height": 420,
+          "visibility": "visible"
+        }
+      ],
+      "videos": [
+        {
+          "readyState": 4,
+          "paused": true,
+          "currentTime": 0,
+          "duration": 5.041667
+        },
+        {
+          "readyState": 4,
+          "paused": true,
+          "currentTime": 0,
+          "duration": 2.5
+        },
+        {
+          "readyState": 4,
+          "paused": true,
+          "currentTime": 0,
+          "duration": 2.55
+        },
+        {
+          "readyState": 4,
+          "paused": true,
+          "currentTime": 0,
+          "duration": 0.75
+        },
+        {
+          "readyState": 4,
+          "paused": true,
+          "currentTime": 0,
+          "duration": 0.75
+        }
+      ],
+      "animationCount": 1
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "fraction": 0.1,
+      "scrollY": 1717,
+      "innerWidth": 1440,
+      "innerHeight": 900,
+      "scrollHeight": 18070,
+      "sections": [
+        {
+          "id": "hero-story",
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 900,
+          "position": "fixed",
+          "opacity": "1"
+        },
+        {
+          "id": "hold",
+          "x": 0,
+          "y": 1028,
+          "w": 1440,
+          "h": 1035,
+          "position": "relative",
+          "opacity": "1"
+        },
+        {
+          "id": "spend",
+          "x": 0,
+          "y": 5951,
+          "w": 1440,
+          "h": 1035,
+          "position": "relative",
+          "opacity": "1"
+        },
+        {
+          "id": "why",
+          "x": 360,
+          "y": 10874,
+          "w": 720,
+          "h": 2936.4375,
+          "position": "static",
+          "opacity": "1"
+        },
+        {
+          "id": "how",
+          "x": 0,
+          "y": 13810.4375,
+          "w": 1440,
+          "h": 652.59375,
+          "position": "static",
+          "opacity": "1"
+        },
+        {
+          "id": "partners",
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "position": "static",
+          "opacity": "1"
+        },
+        {
+          "id": "join",
+          "x": 0,
+          "y": 15666.4375,
+          "w": 1440,
+          "h": 61,
+          "position": "static",
+          "opacity": "1"
+        }
+      ],
+      "canvases": [
+        {
+          "id": "scene-canvas",
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 900,
+          "width": 1440,
+          "height": 900,
+          "visibility": "visible"
+        },
+        {
+          "id": "",
+          "x": 388.8125,
+          "y": 2225.609375,
+          "w": 720,
+          "h": 738.734375,
+          "width": 720,
+          "height": 739,
+          "visibility": "visible"
+        },
+        {
+          "id": "",
+          "x": 388.8125,
+          "y": 7148.609375,
+          "w": 720,
+          "h": 738.734375,
+          "width": 720,
+          "height": 739,
+          "visibility": "visible"
+        },
+        {
+          "id": "",
+          "x": 626,
+          "y": 11909.25,
+          "w": 420,
+          "h": 420,
+          "width": 420,
+          "height": 420,
+          "visibility": "visible"
+        }
+      ],
+      "videos": [
+        {
+          "readyState": 4,
+          "paused": true,
+          "currentTime": 0,
+          "duration": 5.041667
+        },
+        {
+          "readyState": 4,
+          "paused": true,
+          "currentTime": 0,
+          "duration": 2.5
+        },
+        {
+          "readyState": 4,
+          "paused": true,
+          "currentTime": 0,
+          "duration": 2.55
+        },
+        {
+          "readyState": 4,
+          "paused": true,
+          "currentTime": 0,
+          "duration": 0.75
+        },
+        {
+          "readyState": 4,
+          "paused": true,
+          "currentTime": 0,
+          "duration": 0.75
+        }
+      ],
+      "animationCount": 1
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "fraction": 0.25,
+      "scrollY": 4293,
+      "innerWidth": 1440,
+      "innerHeight": 900,
+      "scrollHeight": 18070,
+      "sections": [
+        {
+          "id": "hero-story",
+          "x": 0,
+          "y": -2447.9990234375,
+          "w": 1440,
+          "h": 900,
+          "position": "relative",
+          "opacity": "1"
+        },
+        {
+          "id": "hold",
+          "x": 0,
+          "y": -135,
+          "w": 1440,
+          "h": 1035,
+          "position": "fixed",
+          "opacity": "1"
+        },
+        {
+          "id": "spend",
+          "x": 0,
+          "y": 3375,
+          "w": 1440,
+          "h": 1035,
+          "position": "relative",
+          "opacity": "1"
+        },
+        {
+          "id": "why",
+          "x": 360,
+          "y": 8298,
+          "w": 720,
+          "h": 2936.4375,
+          "position": "static",
+          "opacity": "1"
+        },
+        {
+          "id": "how",
+          "x": 0,
+          "y": 11234.4375,
+          "w": 1440,
+          "h": 652.59375,
+          "position": "static",
+          "opacity": "1"
+        },
+        {
+          "id": "partners",
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "position": "static",
+          "opacity": "1"
+        },
+        {
+          "id": "join",
+          "x": 0,
+          "y": 13090.4375,
+          "w": 1440,
+          "h": 61,
+          "position": "static",
+          "opacity": "1"
+        }
+      ],
+      "canvases": [
+        {
+          "id": "scene-canvas",
+          "x": 0,
+          "y": -2447.9990234375,
+          "w": 1440,
+          "h": 900,
+          "width": 1440,
+          "height": 900,
+          "visibility": "visible"
+        },
+        {
+          "id": "",
+          "x": 128.41250610351562,
+          "y": 383.19287109375,
+          "w": 720,
+          "h": 738.734375,
+          "width": 720,
+          "height": 739,
+          "visibility": "visible"
+        },
+        {
+          "id": "",
+          "x": 388.8125,
+          "y": 4572.609375,
+          "w": 720,
+          "h": 738.734375,
+          "width": 720,
+          "height": 739,
+          "visibility": "visible"
+        },
+        {
+          "id": "",
+          "x": 626,
+          "y": 9333.25,
+          "w": 420,
+          "h": 420,
+          "width": 420,
+          "height": 420,
+          "visibility": "visible"
+        }
+      ],
+      "videos": [
+        {
+          "readyState": 4,
+          "paused": true,
+          "currentTime": 0,
+          "duration": 5.041667
+        },
+        {
+          "readyState": 4,
+          "paused": true,
+          "currentTime": 0,
+          "duration": 2.5
+        },
+        {
+          "readyState": 4,
+          "paused": true,
+          "currentTime": 0,
+          "duration": 2.55
+        },
+        {
+          "readyState": 4,
+          "paused": true,
+          "currentTime": 0,
+          "duration": 0.75
+        },
+        {
+          "readyState": 4,
+          "paused": true,
+          "currentTime": 0,
+          "duration": 0.75
+        }
+      ],
+      "animationCount": 1
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "fraction": 0.5,
+      "scrollY": 8585,
+      "innerWidth": 1440,
+      "innerHeight": 900,
+      "scrollHeight": 18070,
+      "sections": [
+        {
+          "id": "hero-story",
+          "x": 0,
+          "y": -6739.9990234375,
+          "w": 1440,
+          "h": 900,
+          "position": "relative",
+          "opacity": "1"
+        },
+        {
+          "id": "hold",
+          "x": 0,
+          "y": -1952,
+          "w": 1440,
+          "h": 1035,
+          "position": "relative",
+          "opacity": "1"
+        },
+        {
+          "id": "spend",
+          "x": 0,
+          "y": -135,
+          "w": 1440,
+          "h": 1035,
+          "position": "fixed",
+          "opacity": "1"
+        },
+        {
+          "id": "why",
+          "x": 360,
+          "y": 4006,
+          "w": 720,
+          "h": 2936.4375,
+          "position": "static",
+          "opacity": "1"
+        },
+        {
+          "id": "how",
+          "x": 0,
+          "y": 6942.4375,
+          "w": 1440,
+          "h": 652.59375,
+          "position": "static",
+          "opacity": "1"
+        },
+        {
+          "id": "partners",
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "position": "static",
+          "opacity": "1"
+        },
+        {
+          "id": "join",
+          "x": 0,
+          "y": 8798.4375,
+          "w": 1440,
+          "h": 61,
+          "position": "static",
+          "opacity": "1"
+        }
+      ],
+      "canvases": [
+        {
+          "id": "scene-canvas",
+          "x": 0,
+          "y": -6739.9990234375,
+          "w": 1440,
+          "h": 900,
+          "width": 1440,
+          "height": 900,
+          "visibility": "visible"
+        },
+        {
+          "id": "",
+          "x": 128.41250610351562,
+          "y": -1654.390625,
+          "w": 720,
+          "h": 738.734375,
+          "width": 720,
+          "height": 739,
+          "visibility": "visible"
+        },
+        {
+          "id": "",
+          "x": 39.13250732421875,
+          "y": 373.81158447265625,
+          "w": 720,
+          "h": 738.7343139648438,
+          "width": 720,
+          "height": 739,
+          "visibility": "visible"
+        },
+        {
+          "id": "",
+          "x": 626,
+          "y": 5041.25,
+          "w": 420,
+          "h": 420,
+          "width": 420,
+          "height": 420,
+          "visibility": "visible"
+        }
+      ],
+      "videos": [
+        {
+          "readyState": 4,
+          "paused": true,
+          "currentTime": 0,
+          "duration": 5.041667
+        },
+        {
+          "readyState": 4,
+          "paused": true,
+          "currentTime": 0,
+          "duration": 2.5
+        },
+        {
+          "readyState": 4,
+          "paused": true,
+          "currentTime": 0,
+          "duration": 2.55
+        },
+        {
+          "readyState": 4,
+          "paused": true,
+          "currentTime": 0,
+          "duration": 0.75
+        },
+        {
+          "readyState": 4,
+          "paused": true,
+          "currentTime": 0,
+          "duration": 0.75
+        }
+      ],
+      "animationCount": 1
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "fraction": 0.75,
+      "scrollY": 12878,
+      "innerWidth": 1440,
+      "innerHeight": 900,
+      "scrollHeight": 18070,
+      "sections": [
+        {
+          "id": "hero-story",
+          "x": 0,
+          "y": -11032.9990234375,
+          "w": 1440,
+          "h": 900,
+          "position": "relative",
+          "opacity": "1"
+        },
+        {
+          "id": "hold",
+          "x": 0,
+          "y": -6245,
+          "w": 1440,
+          "h": 1035,
+          "position": "relative",
+          "opacity": "1"
+        },
+        {
+          "id": "spend",
+          "x": 0,
+          "y": -1322,
+          "w": 1440,
+          "h": 1035,
+          "position": "relative",
+          "opacity": "1"
+        },
+        {
+          "id": "why",
+          "x": 360,
+          "y": -287,
+          "w": 720,
+          "h": 2936.4375,
+          "position": "static",
+          "opacity": "1"
+        },
+        {
+          "id": "how",
+          "x": 0,
+          "y": 2649.4375,
+          "w": 1440,
+          "h": 652.59375,
+          "position": "static",
+          "opacity": "1"
+        },
+        {
+          "id": "partners",
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "position": "static",
+          "opacity": "1"
+        },
+        {
+          "id": "join",
+          "x": 0,
+          "y": 4505.4375,
+          "w": 1440,
+          "h": 61,
+          "position": "static",
+          "opacity": "1"
+        }
+      ],
+      "canvases": [
+        {
+          "id": "scene-canvas",
+          "x": 0,
+          "y": -11032.9990234375,
+          "w": 1440,
+          "h": 900,
+          "width": 1440,
+          "height": 900,
+          "visibility": "visible"
+        },
+        {
+          "id": "",
+          "x": 128.41250610351562,
+          "y": -5947.390625,
+          "w": 720,
+          "h": 738.734375,
+          "width": 720,
+          "height": 739,
+          "visibility": "visible"
+        },
+        {
+          "id": "",
+          "x": 519.5927124023438,
+          "y": -1024.390625,
+          "w": 720.0000610351562,
+          "h": 738.734375,
+          "width": 720,
+          "height": 739,
+          "visibility": "visible"
+        },
+        {
+          "id": "",
+          "x": 626,
+          "y": 748.25,
+          "w": 420,
+          "h": 420,
+          "width": 420,
+          "height": 420,
+          "visibility": "visible"
+        }
+      ],
+      "videos": [
+        {
+          "readyState": 0,
+          "paused": true,
+          "currentTime": 0,
+          "duration": null
+        },
+        {
+          "readyState": 4,
+          "paused": true,
+          "currentTime": 0,
+          "duration": 2.5
+        },
+        {
+          "readyState": 4,
+          "paused": true,
+          "currentTime": 0,
+          "duration": 2.55
+        },
+        {
+          "readyState": 4,
+          "paused": true,
+          "currentTime": 0,
+          "duration": 0.75
+        },
+        {
+          "readyState": 4,
+          "paused": true,
+          "currentTime": 0,
+          "duration": 0.75
+        }
+      ],
+      "animationCount": 1
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "fraction": 1,
+      "scrollY": 17170,
+      "innerWidth": 1440,
+      "innerHeight": 900,
+      "scrollHeight": 18070,
+      "sections": [
+        {
+          "id": "hero-story",
+          "x": 0,
+          "y": -15324.9990234375,
+          "w": 1440,
+          "h": 900,
+          "position": "relative",
+          "opacity": "1"
+        },
+        {
+          "id": "hold",
+          "x": 0,
+          "y": -10537,
+          "w": 1440,
+          "h": 1035,
+          "position": "relative",
+          "opacity": "1"
+        },
+        {
+          "id": "spend",
+          "x": 0,
+          "y": -5614,
+          "w": 1440,
+          "h": 1035,
+          "position": "relative",
+          "opacity": "1"
+        },
+        {
+          "id": "why",
+          "x": 360,
+          "y": -4579,
+          "w": 720,
+          "h": 2936.4375,
+          "position": "static",
+          "opacity": "1"
+        },
+        {
+          "id": "how",
+          "x": 0,
+          "y": -463.5625,
+          "w": 1440,
+          "h": 652.59375,
+          "position": "static",
+          "opacity": "1"
+        },
+        {
+          "id": "partners",
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "position": "static",
+          "opacity": "1"
+        },
+        {
+          "id": "join",
+          "x": 0,
+          "y": 213.4375,
+          "w": 1440,
+          "h": 61,
+          "position": "static",
+          "opacity": "1"
+        }
+      ],
+      "canvases": [
+        {
+          "id": "scene-canvas",
+          "x": 0,
+          "y": -15324.9990234375,
+          "w": 1440,
+          "h": 900,
+          "width": 1440,
+          "height": 900,
+          "visibility": "visible"
+        },
+        {
+          "id": "",
+          "x": 128.41250610351562,
+          "y": -10239.390625,
+          "w": 720,
+          "h": 738.734375,
+          "width": 720,
+          "height": 739,
+          "visibility": "visible"
+        },
+        {
+          "id": "",
+          "x": 128.41250610351562,
+          "y": -5316.390625,
+          "w": 720,
+          "h": 738.734375,
+          "width": 720,
+          "height": 739,
+          "visibility": "visible"
+        },
+        {
+          "id": "",
+          "x": 626,
+          "y": -3567.75,
+          "w": 420,
+          "h": 420,
+          "width": 420,
+          "height": 420,
+          "visibility": "visible"
+        }
+      ],
+      "videos": [
+        {
+          "readyState": 4,
+          "paused": true,
+          "currentTime": 5.041667,
+          "duration": 5.041667
+        },
+        {
+          "readyState": 4,
+          "paused": true,
+          "currentTime": 2.5,
+          "duration": 2.5
+        },
+        {
+          "readyState": 4,
+          "paused": true,
+          "currentTime": 0,
+          "duration": 2.55
+        },
+        {
+          "readyState": 4,
+          "paused": true,
+          "currentTime": 0,
+          "duration": 0.75
+        },
+        {
+          "readyState": 4,
+          "paused": true,
+          "currentTime": 0,
+          "duration": 0.75
+        }
+      ],
+      "animationCount": 1
+    }
+  ],
+  "network": [
+    {
+      "host": "tara.com",
+      "path": "/",
+      "status": 200,
+      "type": "document"
+    },
+    {
+      "host": "tara.com",
+      "path": "/fonts/Herokid-SemiBoldWide.woff2",
+      "status": 200,
+      "type": "font"
+    },
+    {
+      "host": "tara.com",
+      "path": "/fonts/Herokid-RegularWide.woff2",
+      "status": 200,
+      "type": "font"
+    },
+    {
+      "host": "tara.com",
+      "path": "/desktop.css",
+      "status": 200,
+      "type": "stylesheet"
+    },
+    {
+      "host": "tara.com",
+      "path": "/landscape.css",
+      "status": 200,
+      "type": "stylesheet"
+    },
+    {
+      "host": "tara.com",
+      "path": "/logo.svg",
+      "status": 200,
+      "type": "image"
+    },
+    {
+      "host": "tara.com",
+      "path": "/icons/reddot.svg",
+      "status": 200,
+      "type": "image"
+    },
+    {
+      "host": "tara.com",
+      "path": "/icons/reddot-m.svg",
+      "status": 200,
+      "type": "image"
+    },
+    {
+      "host": "tara.com",
+      "path": "/icons/vault.svg",
+      "status": 200,
+      "type": "image"
+    },
+    {
+      "host": "tara.com",
+      "path": "/phone-scene/smart.webp",
+      "status": 200,
+      "type": "image"
+    },
+    {
+      "host": "tara.com",
+      "path": "/phone-scene/vault-info.webp",
+      "status": 200,
+      "type": "image"
+    },
+    {
+      "host": "tara.com",
+      "path": "/icons/card.svg",
+      "status": 200,
+      "type": "image"
+    },
+    {
+      "host": "tara.com",
+      "path": "/phone-scene/card-front.webp",
+      "status": 200,
+      "type": "image"
+    },
+    {
+      "host": "tara.com",
+      "path": "/iphone.png",
+      "status": 200,
+      "type": "image"
+    },
+    {
+      "host": "tara.com",
+      "path": "/phone-scene/home.webp",
+      "status": 200,
+      "type": "image"
+    },
+    {
+      "host": "tara.com",
+      "path": "/icons/ux-design-awards.webp",
+      "status": 200,
+      "type": "image"
+    },
+    {
+      "host": "tara.com",
+      "path": "/phone-scene/vaults.webp",
+      "status": 200,
+      "type": "image"
+    },
+    {
+      "host": "tara.com",
+      "path": "/media/why-vault.mp4",
+      "status": 206,
+      "type": "media"
+    },
+    {
+      "host": "tara.com",
+      "path": "/media/why-piggy.mp4",
+      "status": 206,
+      "type": "media"
+    },
+    {
+      "host": "tara.com",
+      "path": "/fonts/Herokid-Regular.woff2",
+      "status": 200,
+      "type": "font"
+    },
+    {
+      "host": "unpkg.com",
+      "path": "/gsap@3.12.5/dist/ScrollTrigger.min.js",
+      "status": 200,
+      "type": "script"
+    },
+    {
+      "host": "tara.com",
+      "path": "/phone-scene/card-screen.webp",
+      "status": 200,
+      "type": "image"
+    },
+    {
+      "host": "unpkg.com",
+      "path": "/gsap@3.12.5/dist/gsap.min.js",
+      "status": 200,
+      "type": "script"
+    },
+    {
+      "host": "tara.com",
+      "path": "/phone-scene/scene-core.js",
+      "status": 200,
+      "type": "script"
+    },
+    {
+      "host": "unpkg.com",
+      "path": "/three@0.165.0/examples/jsm/loaders/DRACOLoader.js",
+      "status": 200,
+      "type": "script"
+    },
+    {
+      "host": "unpkg.com",
+      "path": "/three@0.165.0/examples/jsm/loaders/GLTFLoader.js",
+      "status": 200,
+      "type": "script"
+    },
+    {
+      "host": "unpkg.com",
+      "path": "/three@0.165.0/examples/jsm/loaders/RGBELoader.js",
+      "status": 200,
+      "type": "script"
+    },
+    {
+      "host": "unpkg.com",
+      "path": "/three@0.165.0/build/three.module.min.js",
+      "status": 200,
+      "type": "script"
+    },
+    {
+      "host": "unpkg.com",
+      "path": "/three@0.165.0/examples/jsm/utils/BufferGeometryUtils.js",
+      "status": 200,
+      "type": "script"
+    },
+    {
+      "host": "tara.com",
+      "path": "/phone-scene/card-front.webp",
+      "status": 200,
+      "type": "image"
+    },
+    {
+      "host": "tara.com",
+      "path": "/phone-scene/studio-256.hdr",
+      "status": 200,
+      "type": "fetch"
+    },
+    {
+      "host": "tara.com",
+      "path": "/phone-scene/home.webp",
+      "status": 200,
+      "type": "image"
+    },
+    {
+      "host": "tara.com",
+      "path": "/phone-scene/add-modal.webp",
+      "status": 200,
+      "type": "image"
+    },
+    {
+      "host": "tara.com",
+      "path": "/phone-scene/balance-hidden.webp",
+      "status": 200,
+      "type": "image"
+    },
+    {
+      "host": "tara.com",
+      "path": "/phone-scene/vaults-modal.webp",
+      "status": 200,
+      "type": "image"
+    },
+    {
+      "host": "tara.com",
+      "path": "/phone-scene/passkey-modal.webp",
+      "status": 200,
+      "type": "image"
+    },
+    {
+      "host": "tara.com",
+      "path": "/phone-scene/card-back.webp",
+      "status": 200,
+      "type": "image"
+    },
+    {
+      "host": "tara.com",
+      "path": "/phone-scene/acct-smart.webp",
+      "status": 200,
+      "type": "image"
+    },
+    {
+      "host": "tara.com",
+      "path": "/phone-scene/smart.webp",
+      "status": 200,
+      "type": "image"
+    },
+    {
+      "host": "tara.com",
+      "path": "/phone-scene/acct-vault.webp",
+      "status": 200,
+      "type": "image"
+    },
+    {
+      "host": "tara.com",
+      "path": "/phone-scene/add-smart-modal.webp",
+      "status": 200,
+      "type": "image"
+    },
+    {
+      "host": "tara.com",
+      "path": "/phone-scene/card-flip.mp4",
+      "status": 206,
+      "type": "media"
+    },
+    {
+      "host": "tara.com",
+      "path": "/phone-scene/uber-tx.webp",
+      "status": 200,
+      "type": "image"
+    },
+    {
+      "host": "tara.com",
+      "path": "/phone-scene/iphone15pro.glb",
+      "status": 200,
+      "type": "fetch"
+    },
+    {
+      "host": "unpkg.com",
+      "path": "/three@0.165.0/examples/jsm/libs/draco/draco_wasm_wrapper.js",
+      "status": 200,
+      "type": "fetch"
+    },
+    {
+      "host": "unpkg.com",
+      "path": "/three@0.165.0/examples/jsm/libs/draco/draco_decoder.wasm",
+      "status": 200,
+      "type": "fetch"
+    },
+    {
+      "host": "tara.com",
+      "path": "/phone-scene/acct-ab.mp4",
+      "status": 206,
+      "type": "media"
+    },
+    {
+      "host": "tara.com",
+      "path": "/phone-scene/acct-ba.mp4",
+      "status": 206,
+      "type": "media"
+    },
+    {
+      "host": "tara.com",
+      "path": "/media/tokens/network=Ethereum.png",
+      "status": 200,
+      "type": "image"
+    },
+    {
+      "host": "tara.com",
+      "path": "/media/why-cards.jpg",
+      "status": 200,
+      "type": "image"
+    },
+    {
+      "host": "tara.com",
+      "path": "/media/tokens/network=arbitrum-one.png",
+      "status": 200,
+      "type": "image"
+    },
+    {
+      "host": "tara.com",
+      "path": "/media/tokens/network=Solana.png",
+      "status": 200,
+      "type": "image"
+    },
+    {
+      "host": "tara.com",
+      "path": "/media/why-vault.mp4",
+      "status": 206,
+      "type": "media"
+    },
+    {
+      "host": "tara.com",
+      "path": "/media/tokens/network=Optimism.png",
+      "status": 200,
+      "type": "image"
+    },
+    {
+      "host": "tara.com",
+      "path": "/media/tokens/network=binance-smart-chain.png",
+      "status": 200,
+      "type": "image"
+    },
+    {
+      "host": "tara.com",
+      "path": "/media/tokens/network=polygon.png",
+      "status": 200,
+      "type": "image"
+    },
+    {
+      "host": "tara.com",
+      "path": "/media/tokens/network=Tron.png",
+      "status": 200,
+      "type": "image"
+    },
+    {
+      "host": "tara.com",
+      "path": "/media/tokens/network=Bitcoin.png",
+      "status": 200,
+      "type": "image"
+    },
+    {
+      "host": "tara.com",
+      "path": "/media/tokens/network=base.png",
+      "status": 200,
+      "type": "image"
+    },
+    {
+      "host": "tara.com",
+      "path": "/media/why-piggy.mp4",
+      "status": 206,
+      "type": "media"
+    },
+    {
+      "host": "tara.com",
+      "path": "/",
+      "status": 200,
+      "type": "document"
+    }
+  ],
+  "errors": [],
+  "static": {
+    "diagnostics": 0,
+    "positions": [
+      {
+        "id": 0,
+        "line": 842,
+        "owner": "applyPoses",
+        "method": "set",
+        "receiver": "unknown",
+        "candidateCount": 1,
+        "value": null
+      },
+      {
+        "id": 1,
+        "line": 847,
+        "owner": "applyPoses",
+        "method": "set",
+        "receiver": "unknown",
+        "candidateCount": 1,
+        "value": null
+      },
+      {
+        "id": 2,
+        "line": 852,
+        "owner": "applyPoses",
+        "method": "set",
+        "receiver": "unknown",
+        "candidateCount": 1,
+        "value": null
+      },
+      {
+        "id": 3,
+        "line": 857,
+        "owner": "applyPoses",
+        "method": "set",
+        "receiver": "unknown",
+        "candidateCount": 1,
+        "value": null
+      },
+      {
+        "id": 4,
+        "line": 2181,
+        "owner": "render",
+        "method": "set",
+        "receiver": "unknown",
+        "candidateCount": 1,
+        "value": null
+      },
+      {
+        "id": 5,
+        "line": 2514,
+        "owner": "buildRevealBlock",
+        "method": "fromTo",
+        "receiver": "timeline",
+        "candidateCount": 3,
+        "value": null
+      },
+      {
+        "id": 6,
+        "line": 2514,
+        "owner": "buildRevealBlock",
+        "method": "fromTo",
+        "receiver": "timeline",
+        "candidateCount": 3,
+        "value": null
+      },
+      {
+        "id": 7,
+        "line": 2514,
+        "owner": "buildRevealBlock",
+        "method": "fromTo",
+        "receiver": "timeline",
+        "candidateCount": 3,
+        "value": null
+      },
+      {
+        "id": 8,
+        "line": 2514,
+        "owner": "buildRevealBlock",
+        "method": "to",
+        "receiver": "timeline",
+        "candidateCount": 2,
+        "value": 0.03999999999999998
+      },
+      {
+        "id": 9,
+        "line": 2514,
+        "owner": "buildRevealBlock",
+        "method": "to",
+        "receiver": "timeline",
+        "candidateCount": 2,
+        "value": 0.03999999999999998
+      },
+      {
+        "id": 10,
+        "line": 2588,
+        "owner": "buildRevealBlock",
+        "method": "fromTo",
+        "receiver": "timeline",
+        "candidateCount": 1,
+        "value": 0.28
+      },
+      {
+        "id": 11,
+        "line": 2599,
+        "owner": "buildRevealBlock",
+        "method": "addLabel",
+        "receiver": "timeline",
+        "candidateCount": 1,
+        "value": 0.36000000000000004
+      },
+      {
+        "id": 12,
+        "line": 2606,
+        "owner": "buildRevealBlock",
+        "method": "set",
+        "receiver": "unknown",
+        "candidateCount": 0,
+        "value": null
+      },
+      {
+        "id": 13,
+        "line": 2606,
+        "owner": "buildRevealBlock",
+        "method": "fromTo",
+        "receiver": "unknown",
+        "candidateCount": 0,
+        "value": null
+      },
+      {
+        "id": 14,
+        "line": 2606,
+        "owner": "buildRevealBlock",
+        "method": "fromTo",
+        "receiver": "unknown",
+        "candidateCount": 0,
+        "value": null
+      },
+      {
+        "id": 15,
+        "line": 2606,
+        "owner": "buildRevealBlock",
+        "method": "to",
+        "receiver": "unknown",
+        "candidateCount": 0,
+        "value": null
+      },
+      {
+        "id": 16,
+        "line": 2606,
+        "owner": "buildRevealBlock",
+        "method": "to",
+        "receiver": "unknown",
+        "candidateCount": 0,
+        "value": null
+      },
+      {
+        "id": 17,
+        "line": 2653,
+        "owner": "buildRevealBlock",
+        "method": "to",
+        "receiver": "unknown",
+        "candidateCount": 0,
+        "value": null
+      },
+      {
+        "id": 18,
+        "line": 2666,
+        "owner": "buildRevealBlock",
+        "method": "to",
+        "receiver": "unknown",
+        "candidateCount": 0,
+        "value": null
+      },
+      {
+        "id": 19,
+        "line": 2675,
+        "owner": "buildRevealBlock",
+        "method": "addLabel",
+        "receiver": "unknown",
+        "candidateCount": 0,
+        "value": null
+      },
+      {
+        "id": 20,
+        "line": 2677,
+        "owner": "buildRevealBlock",
+        "method": "addLabel",
+        "receiver": "unknown",
+        "candidateCount": 0,
+        "value": null
+      }
+    ],
+    "functions": [
+      {
+        "name": "restBounds",
+        "line": 161,
+        "calls": [
+          {
+            "line": 169,
+            "callee": {
+              "prop": "compose",
+              "of": {
+                "id": "_m",
+                "line": 154
+              }
+            },
+            "args": [
+              {
+                "call": {
+                  "prop": "set",
+                  "of": {
+                    "id": "_pv",
+                    "line": 157
+                  }
+                },
+                "args": [
+                  {
+                    "prop": "x",
+                    "of": {
+                      "id": "P",
+                      "line": 168
+                    }
+                  },
+                  {
+                    "prop": "y",
+                    "of": {
+                      "id": "P",
+                      "line": 168
+                    }
+                  },
+                  {
+                    "prop": "z",
+                    "of": {
+                      "id": "P",
+                      "line": 168
+                    }
+                  }
+                ]
+              },
+              {
+                "call": {
+                  "prop": "setFromEuler",
+                  "of": {
+                    "id": "_pq",
+                    "line": 156
+                  }
+                },
+                "args": [
+                  {
+                    "call": {
+                      "prop": "set",
+                      "of": {
+                        "id": "_e",
+                        "line": 155
+                      }
+                    },
+                    "args": [
+                      {
+                        "prop": "rx",
+                        "of": {
+                          "id": "P",
+                          "line": 168
+                        }
+                      },
+                      {
+                        "prop": "ry",
+                        "of": {
+                          "id": "P",
+                          "line": 168
+                        }
+                      },
+                      {
+                        "prop": "rz",
+                        "of": {
+                          "id": "P",
+                          "line": 168
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "prop": "scale",
+                "of": {
+                  "prop": "root",
+                  "of": {
+                    "id": "t",
+                    "line": 167
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "line": 170,
+            "callee": {
+              "prop": "set",
+              "of": {
+                "id": "_pv",
+                "line": 157
+              }
+            },
+            "args": [
+              {
+                "prop": "x",
+                "of": {
+                  "id": "P",
+                  "line": 168
+                }
+              },
+              {
+                "prop": "y",
+                "of": {
+                  "id": "P",
+                  "line": 168
+                }
+              },
+              {
+                "prop": "z",
+                "of": {
+                  "id": "P",
+                  "line": 168
+                }
+              }
+            ]
+          },
+          {
+            "line": 171,
+            "callee": {
+              "prop": "setFromEuler",
+              "of": {
+                "id": "_pq",
+                "line": 156
+              }
+            },
+            "args": [
+              {
+                "call": {
+                  "prop": "set",
+                  "of": {
+                    "id": "_e",
+                    "line": 155
+                  }
+                },
+                "args": [
+                  {
+                    "prop": "rx",
+                    "of": {
+                      "id": "P",
+                      "line": 168
+                    }
+                  },
+                  {
+                    "prop": "ry",
+                    "of": {
+                      "id": "P",
+                      "line": 168
+                    }
+                  },
+                  {
+                    "prop": "rz",
+                    "of": {
+                      "id": "P",
+                      "line": 168
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "line": 171,
+            "callee": {
+              "prop": "set",
+              "of": {
+                "id": "_e",
+                "line": 155
+              }
+            },
+            "args": [
+              {
+                "prop": "rx",
+                "of": {
+                  "id": "P",
+                  "line": 168
+                }
+              },
+              {
+                "prop": "ry",
+                "of": {
+                  "id": "P",
+                  "line": 168
+                }
+              },
+              {
+                "prop": "rz",
+                "of": {
+                  "id": "P",
+                  "line": 168
+                }
+              }
+            ]
+          },
+          {
+            "line": 176,
+            "callee": {
+              "prop": "updateMatrix",
+              "of": {
+                "prop": "hitObj",
+                "of": {
+                  "id": "t",
+                  "line": 167
+                }
+              }
+            },
+            "args": []
+          },
+          {
+            "line": 177,
+            "callee": {
+              "prop": "multiply",
+              "of": {
+                "id": "_m",
+                "line": 154
+              }
+            },
+            "args": [
+              {
+                "prop": "matrix",
+                "of": {
+                  "prop": "hitObj",
+                  "of": {
+                    "id": "t",
+                    "line": 167
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "line": 180,
+            "callee": {
+              "prop": "computeBoundingBox",
+              "of": {
+                "id": "g",
+                "line": 179
+              }
+            },
+            "args": []
+          },
+          {
+            "line": 183,
+            "callee": {
+              "prop": "project",
+              "of": {
+                "call": {
+                  "prop": "applyMatrix4",
+                  "of": {
+                    "call": {
+                      "prop": "set",
+                      "of": {
+                        "id": "_pv",
+                        "line": 157
+                      }
+                    },
+                    "args": [
+                      {
+                        "kind": "ConditionalExpression"
+                      },
+                      {
+                        "kind": "ConditionalExpression"
+                      },
+                      {
+                        "kind": "ConditionalExpression"
+                      }
+                    ]
+                  }
+                },
+                "args": [
+                  {
+                    "id": "_m",
+                    "line": 154
+                  }
+                ]
+              }
+            },
+            "args": [
+              {
+                "id": "camera",
+                "line": 127
+              }
+            ]
+          },
+          {
+            "line": 183,
+            "callee": {
+              "prop": "applyMatrix4",
+              "of": {
+                "call": {
+                  "prop": "set",
+                  "of": {
+                    "id": "_pv",
+                    "line": 157
+                  }
+                },
+                "args": [
+                  {
+                    "kind": "ConditionalExpression"
+                  },
+                  {
+                    "kind": "ConditionalExpression"
+                  },
+                  {
+                    "kind": "ConditionalExpression"
+                  }
+                ]
+              }
+            },
+            "args": [
+              {
+                "id": "_m",
+                "line": 154
+              }
+            ]
+          },
+          {
+            "line": 183,
+            "callee": {
+              "prop": "set",
+              "of": {
+                "id": "_pv",
+                "line": 157
+              }
+            },
+            "args": [
+              {
+                "kind": "ConditionalExpression"
+              },
+              {
+                "kind": "ConditionalExpression"
+              },
+              {
+                "kind": "ConditionalExpression"
+              }
+            ]
+          },
+          {
+            "line": 191,
+            "callee": {
+              "prop": "min",
+              "of": {
+                "id": "Math",
+                "line": null
+              }
+            },
+            "args": [
+              {
+                "id": "minx",
+                "line": 163
+              },
+              {
+                "prop": "x",
+                "of": {
+                  "id": "_pv",
+                  "line": 157
+                }
+              }
+            ]
+          },
+          {
+            "line": 192,
+            "callee": {
+              "prop": "max",
+              "of": {
+                "id": "Math",
+                "line": null
+              }
+            },
+            "args": [
+              {
+                "id": "maxx",
+                "line": 164
+              },
+              {
+                "prop": "x",
+                "of": {
+                  "id": "_pv",
+                  "line": 157
+                }
+              }
+            ]
+          },
+          {
+            "line": 193,
+            "callee": {
+              "prop": "min",
+              "of": {
+                "id": "Math",
+                "line": null
+              }
+            },
+            "args": [
+              {
+                "id": "miny",
+                "line": 165
+              },
+              {
+                "prop": "y",
+                "of": {
+                  "id": "_pv",
+                  "line": 157
+                }
+              }
+            ]
+          },
+          {
+            "line": 194,
+            "callee": {
+              "prop": "max",
+              "of": {
+                "id": "Math",
+                "line": null
+              }
+            },
+            "args": [
+              {
+                "id": "maxy",
+                "line": 166
+              },
+              {
+                "prop": "y",
+                "of": {
+                  "id": "_pv",
+                  "line": 157
+                }
+              }
+            ]
+          }
+        ],
+        "guards": [
+          {
+            "line": 162,
+            "condition": {
+              "op": "||",
+              "a": {
+                "unary": "!",
+                "arg": {
+                  "id": "phone",
+                  "line": 107
+                }
+              },
+              "b": {
+                "unary": "!",
+                "arg": {
+                  "id": "card",
+                  "line": 108
+                }
+              }
+            }
+          },
+          {
+            "line": 174,
+            "condition": {
+              "op": "!==",
+              "a": {
+                "prop": "hitObj",
+                "of": {
+                  "id": "t",
+                  "line": 167
+                }
+              },
+              "b": {
+                "prop": "root",
+                "of": {
+                  "id": "t",
+                  "line": 167
+                }
+              }
+            }
+          },
+          {
+            "line": 180,
+            "condition": {
+              "unary": "!",
+              "arg": {
+                "prop": "boundingBox",
+                "of": {
+                  "id": "g",
+                  "line": 179
+                }
+              }
+            }
+          }
+        ],
+        "writes": [
+          {
+            "line": 191,
+            "target": {
+              "id": "minx",
+              "line": 163
+            },
+            "value": {
+              "call": {
+                "prop": "min",
+                "of": {
+                  "id": "Math",
+                  "line": null
+                }
+              },
+              "args": [
+                {
+                  "id": "minx",
+                  "line": 163
+                },
+                {
+                  "prop": "x",
+                  "of": {
+                    "id": "_pv",
+                    "line": 157
+                  }
+                }
+              ]
+            },
+            "op": "="
+          },
+          {
+            "line": 192,
+            "target": {
+              "id": "maxx",
+              "line": 164
+            },
+            "value": {
+              "call": {
+                "prop": "max",
+                "of": {
+                  "id": "Math",
+                  "line": null
+                }
+              },
+              "args": [
+                {
+                  "id": "maxx",
+                  "line": 164
+                },
+                {
+                  "prop": "x",
+                  "of": {
+                    "id": "_pv",
+                    "line": 157
+                  }
+                }
+              ]
+            },
+            "op": "="
+          },
+          {
+            "line": 193,
+            "target": {
+              "id": "miny",
+              "line": 165
+            },
+            "value": {
+              "call": {
+                "prop": "min",
+                "of": {
+                  "id": "Math",
+                  "line": null
+                }
+              },
+              "args": [
+                {
+                  "id": "miny",
+                  "line": 165
+                },
+                {
+                  "prop": "y",
+                  "of": {
+                    "id": "_pv",
+                    "line": 157
+                  }
+                }
+              ]
+            },
+            "op": "="
+          },
+          {
+            "line": 194,
+            "target": {
+              "id": "maxy",
+              "line": 166
+            },
+            "value": {
+              "call": {
+                "prop": "max",
+                "of": {
+                  "id": "Math",
+                  "line": null
+                }
+              },
+              "args": [
+                {
+                  "id": "maxy",
+                  "line": 166
+                },
+                {
+                  "prop": "y",
+                  "of": {
+                    "id": "_pv",
+                    "line": 157
+                  }
+                }
+              ]
+            },
+            "op": "="
+          }
+        ],
+        "loops": [
+          {
+            "line": 167,
+            "kind": "ForOfStatement"
+          },
+          {
+            "line": 182,
+            "kind": "ForStatement"
+          }
+        ],
+        "nested": []
+      },
+      {
+        "name": "reframe",
+        "line": 200,
+        "calls": [
+          {
+            "line": 207,
+            "callee": {
+              "prop": "setSize",
+              "of": {
+                "id": "renderer",
+                "line": 118
+              }
+            },
+            "args": [
+              {
+                "id": "w",
+                "line": 204
+              },
+              {
+                "id": "h",
+                "line": 205
+              },
+              {
+                "kind": "FalseKeyword"
+              }
+            ]
+          },
+          {
+            "line": 208,
+            "callee": {
+              "prop": "multiplyScalar",
+              "of": {
+                "call": {
+                  "prop": "copy",
+                  "of": {
+                    "prop": "position",
+                    "of": {
+                      "id": "camera",
+                      "line": 127
+                    }
+                  }
+                },
+                "args": [
+                  {
+                    "id": "CAM_BASE",
+                    "line": 128
+                  }
+                ]
+              }
+            },
+            "args": [
+              {
+                "kind": "ConditionalExpression"
+              }
+            ]
+          },
+          {
+            "line": 208,
+            "callee": {
+              "prop": "copy",
+              "of": {
+                "prop": "position",
+                "of": {
+                  "id": "camera",
+                  "line": 127
+                }
+              }
+            },
+            "args": [
+              {
+                "id": "CAM_BASE",
+                "line": 128
+              }
+            ]
+          },
+          {
+            "line": 227,
+            "callee": {
+              "prop": "contains",
+              "of": {
+                "prop": "classList",
+                "of": {
+                  "prop": "documentElement",
+                  "of": {
+                    "id": "document",
+                    "line": null
+                  }
+                }
+              }
+            },
+            "args": [
+              {
+                "kind": "string",
+                "value": "story"
+              }
+            ]
+          },
+          {
+            "line": 229,
+            "callee": {
+              "prop": "getBoundingClientRect",
+              "of": {
+                "call": {
+                  "prop": "querySelector",
+                  "of": {
+                    "id": "document",
+                    "line": null
+                  }
+                },
+                "args": [
+                  {
+                    "kind": "string"
+                  }
+                ]
+              }
+            },
+            "args": []
+          },
+          {
+            "line": 229,
+            "callee": {
+              "prop": "querySelector",
+              "of": {
+                "id": "document",
+                "line": null
+              }
+            },
+            "args": [
+              {
+                "kind": "string"
+              }
+            ]
+          },
+          {
+            "line": 230,
+            "callee": {
+              "prop": "getBoundingClientRect",
+              "of": {
+                "id": "canvas",
+                "line": 14
+              }
+            },
+            "args": []
+          },
+          {
+            "line": 236,
+            "callee": {
+              "id": "parseFloat",
+              "line": null
+            },
+            "args": [
+              {
+                "prop": "paddingRight",
+                "of": {
+                  "call": {
+                    "id": "getComputedStyle",
+                    "line": null
+                  },
+                  "args": [
+                    {
+                      "id": "section",
+                      "line": 13
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "line": 236,
+            "callee": {
+              "id": "getComputedStyle",
+              "line": null
+            },
+            "args": [
+              {
+                "id": "section",
+                "line": 13
+              }
+            ]
+          },
+          {
+            "line": 248,
+            "callee": {
+              "id": "apply",
+              "line": 240
+            },
+            "args": []
+          },
+          {
+            "line": 256,
+            "callee": {
+              "id": "restBounds",
+              "line": 161
+            },
+            "args": []
+          },
+          {
+            "line": 258,
+            "callee": {
+              "prop": "max",
+              "of": {
+                "id": "Math",
+                "line": null
+              }
+            },
+            "args": [
+              {
+                "op": "/",
+                "a": {
+                  "prop": "maxx",
+                  "of": {
+                    "id": "b",
+                    "line": 256
+                  }
+                },
+                "b": {
+                  "id": "FRAME_PAD",
+                  "line": 153
+                }
+              },
+              {
+                "op": "/",
+                "a": {
+                  "unary": "-",
+                  "arg": {
+                    "prop": "minx",
+                    "of": {
+                      "id": "b",
+                      "line": 256
+                    }
+                  }
+                },
+                "b": {
+                  "id": "FRAME_PAD",
+                  "line": 153
+                }
+              },
+              {
+                "op": "/",
+                "a": {
+                  "prop": "maxy",
+                  "of": {
+                    "id": "b",
+                    "line": 256
+                  }
+                },
+                "b": {
+                  "id": "FRAME_PAD",
+                  "line": 153
+                }
+              },
+              {
+                "op": "/",
+                "a": {
+                  "unary": "-",
+                  "arg": {
+                    "prop": "miny",
+                    "of": {
+                      "id": "b",
+                      "line": 256
+                    }
+                  }
+                },
+                "b": {
+                  "id": "FRAME_PAD",
+                  "line": 153
+                }
+              }
+            ]
+          },
+          {
+            "line": 265,
+            "callee": {
+              "prop": "multiplyScalar",
+              "of": {
+                "prop": "position",
+                "of": {
+                  "id": "camera",
+                  "line": 127
+                }
+              }
+            },
+            "args": [
+              {
+                "id": "k",
+                "line": 258
+              }
+            ]
+          },
+          {
+            "line": 266,
+            "callee": {
+              "id": "apply",
+              "line": 240
+            },
+            "args": []
+          },
+          {
+            "line": 287,
+            "callee": {
+              "id": "restBounds",
+              "line": 161
+            },
+            "args": []
+          },
+          {
+            "line": 289,
+            "callee": {
+              "prop": "max",
+              "of": {
+                "id": "Math",
+                "line": null
+              }
+            },
+            "args": [
+              {
+                "op": "/",
+                "a": {
+                  "op": "-",
+                  "a": {
+                    "prop": "maxx",
+                    "of": {
+                      "id": "b",
+                      "line": 287
+                    }
+                  },
+                  "b": {
+                    "id": "cx",
+                    "line": 280
+                  }
+                },
+                "b": {
+                  "op": "-",
+                  "a": {
+                    "id": "FRAME_PAD",
+                    "line": 153
+                  },
+                  "b": {
+                    "id": "cx",
+                    "line": 280
+                  }
+                }
+              },
+              {
+                "op": "/",
+                "a": {
+                  "op": "-",
+                  "a": {
+                    "id": "cx",
+                    "line": 280
+                  },
+                  "b": {
+                    "prop": "minx",
+                    "of": {
+                      "id": "b",
+                      "line": 287
+                    }
+                  }
+                },
+                "b": {
+                  "op": "-",
+                  "a": {
+                    "id": "cx",
+                    "line": 280
+                  },
+                  "b": {
+                    "id": "colNDC",
+                    "line": 285
+                  }
+                }
+              },
+              {
+                "op": "/",
+                "a": {
+                  "prop": "maxy",
+                  "of": {
+                    "id": "b",
+                    "line": 287
+                  }
+                },
+                "b": {
+                  "id": "FRAME_PAD",
+                  "line": 153
+                }
+              },
+              {
+                "op": "/",
+                "a": {
+                  "unary": "-",
+                  "arg": {
+                    "prop": "miny",
+                    "of": {
+                      "id": "b",
+                      "line": 287
+                    }
+                  }
+                },
+                "b": {
+                  "id": "FRAME_PAD",
+                  "line": 153
+                }
+              }
+            ]
+          },
+          {
+            "line": 296,
+            "callee": {
+              "prop": "multiplyScalar",
+              "of": {
+                "prop": "position",
+                "of": {
+                  "id": "camera",
+                  "line": 127
+                }
+              }
+            },
+            "args": [
+              {
+                "id": "k",
+                "line": 289
+              }
+            ]
+          },
+          {
+            "line": 297,
+            "callee": {
+              "id": "apply",
+              "line": 240
+            },
+            "args": []
+          }
+        ],
+        "guards": [
+          {
+            "line": 206,
+            "condition": {
+              "op": "||",
+              "a": {
+                "unary": "!",
+                "arg": {
+                  "id": "w",
+                  "line": 204
+                }
+              },
+              "b": {
+                "unary": "!",
+                "arg": {
+                  "id": "h",
+                  "line": 205
+                }
+              }
+            }
+          },
+          {
+            "line": 254,
+            "condition": {
+              "id": "STATIC_TWO_COLUMN",
+              "line": 76
+            }
+          },
+          {
+            "line": 257,
+            "condition": {
+              "unary": "!",
+              "arg": {
+                "id": "b",
+                "line": 256
+              }
+            }
+          },
+          {
+            "line": 264,
+            "condition": {
+              "op": "<=",
+              "a": {
+                "id": "k",
+                "line": 258
+              },
+              "b": {
+                "n": 1.001
+              }
+            }
+          },
+          {
+            "line": 279,
+            "condition": {
+              "unary": "!",
+              "arg": {
+                "id": "col",
+                "line": 225
+              }
+            }
+          },
+          {
+            "line": 288,
+            "condition": {
+              "unary": "!",
+              "arg": {
+                "id": "b",
+                "line": 287
+              }
+            }
+          },
+          {
+            "line": 295,
+            "condition": {
+              "op": "<=",
+              "a": {
+                "id": "k",
+                "line": 289
+              },
+              "b": {
+                "n": 1.001
+              }
+            }
+          }
+        ],
+        "writes": [],
+        "loops": [
+          {
+            "line": 255,
+            "kind": "ForStatement"
+          },
+          {
+            "line": 286,
+            "kind": "ForStatement"
+          }
+        ],
+        "nested": [
+          {
+            "line": 240,
+            "name": "apply"
+          }
+        ]
+      },
+      {
+        "name": "applyPoses",
+        "line": 838,
+        "calls": [
+          {
+            "line": 842,
+            "callee": {
+              "prop": "set",
+              "of": {
+                "prop": "position",
+                "of": {
+                  "id": "phone",
+                  "line": 107
+                }
+              }
+            },
+            "args": [
+              {
+                "op": "+",
+                "a": {
+                  "prop": "x",
+                  "of": {
+                    "id": "phonePose",
+                    "line": 105
+                  }
+                },
+                "b": {
+                  "prop": "x",
+                  "of": {
+                    "id": "phoneLift",
+                    "line": 894
+                  }
+                }
+              },
+              {
+                "op": "+",
+                "a": {
+                  "prop": "y",
+                  "of": {
+                    "id": "phonePose",
+                    "line": 105
+                  }
+                },
+                "b": {
+                  "prop": "y",
+                  "of": {
+                    "id": "phoneLift",
+                    "line": 894
+                  }
+                }
+              },
+              {
+                "op": "+",
+                "a": {
+                  "prop": "z",
+                  "of": {
+                    "id": "phonePose",
+                    "line": 105
+                  }
+                },
+                "b": {
+                  "prop": "z",
+                  "of": {
+                    "id": "phoneLift",
+                    "line": 894
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "line": 847,
+            "callee": {
+              "prop": "set",
+              "of": {
+                "prop": "rotation",
+                "of": {
+                  "id": "phone",
+                  "line": 107
+                }
+              }
+            },
+            "args": [
+              {
+                "prop": "rx",
+                "of": {
+                  "id": "phonePose",
+                  "line": 105
+                }
+              },
+              {
+                "prop": "ry",
+                "of": {
+                  "id": "phonePose",
+                  "line": 105
+                }
+              },
+              {
+                "prop": "rz",
+                "of": {
+                  "id": "phonePose",
+                  "line": 105
+                }
+              }
+            ]
+          },
+          {
+            "line": 852,
+            "callee": {
+              "prop": "set",
+              "of": {
+                "prop": "position",
+                "of": {
+                  "id": "card",
+                  "line": 108
+                }
+              }
+            },
+            "args": [
+              {
+                "op": "+",
+                "a": {
+                  "prop": "x",
+                  "of": {
+                    "id": "cardPose",
+                    "line": 106
+                  }
+                },
+                "b": {
+                  "prop": "x",
+                  "of": {
+                    "id": "cardLift",
+                    "line": 893
+                  }
+                }
+              },
+              {
+                "op": "+",
+                "a": {
+                  "prop": "y",
+                  "of": {
+                    "id": "cardPose",
+                    "line": 106
+                  }
+                },
+                "b": {
+                  "prop": "y",
+                  "of": {
+                    "id": "cardLift",
+                    "line": 893
+                  }
+                }
+              },
+              {
+                "op": "+",
+                "a": {
+                  "prop": "z",
+                  "of": {
+                    "id": "cardPose",
+                    "line": 106
+                  }
+                },
+                "b": {
+                  "prop": "z",
+                  "of": {
+                    "id": "cardLift",
+                    "line": 893
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "line": 857,
+            "callee": {
+              "prop": "set",
+              "of": {
+                "prop": "rotation",
+                "of": {
+                  "id": "card",
+                  "line": 108
+                }
+              }
+            },
+            "args": [
+              {
+                "prop": "rx",
+                "of": {
+                  "id": "cardPose",
+                  "line": 106
+                }
+              },
+              {
+                "prop": "ry",
+                "of": {
+                  "id": "cardPose",
+                  "line": 106
+                }
+              },
+              {
+                "prop": "rz",
+                "of": {
+                  "id": "cardPose",
+                  "line": 106
+                }
+              }
+            ]
+          },
+          {
+            "line": 863,
+            "callee": {
+              "prop": "multiply",
+              "of": {
+                "prop": "quaternion",
+                "of": {
+                  "id": "card",
+                  "line": 108
+                }
+              }
+            },
+            "args": [
+              {
+                "call": {
+                  "prop": "setFromAxisAngle",
+                  "of": {
+                    "id": "_fq",
+                    "line": 888
+                  }
+                },
+                "args": [
+                  {
+                    "prop": "axis",
+                    "of": {
+                      "prop": "__flip",
+                      "of": {
+                        "id": "window",
+                        "line": 109
+                      }
+                    }
+                  },
+                  {
+                    "prop": "a",
+                    "of": {
+                      "id": "cardFlip",
+                      "line": 892
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "line": 864,
+            "callee": {
+              "prop": "setFromAxisAngle",
+              "of": {
+                "id": "_fq",
+                "line": 888
+              }
+            },
+            "args": [
+              {
+                "prop": "axis",
+                "of": {
+                  "prop": "__flip",
+                  "of": {
+                    "id": "window",
+                    "line": 109
+                  }
+                }
+              },
+              {
+                "prop": "a",
+                "of": {
+                  "id": "cardFlip",
+                  "line": 892
+                }
+              }
+            ]
+          }
+        ],
+        "guards": [
+          {
+            "line": 839,
+            "condition": {
+              "id": "phone",
+              "line": 107
+            }
+          },
+          {
+            "line": 849,
+            "condition": {
+              "id": "card",
+              "line": 108
+            }
+          },
+          {
+            "line": 862,
+            "condition": {
+              "prop": "a",
+              "of": {
+                "id": "cardFlip",
+                "line": 892
+              }
+            }
+          }
+        ],
+        "writes": [],
+        "loops": [],
+        "nested": []
+      },
+      {
+        "name": "flipCard",
+        "line": 950,
+        "calls": [
+          {
+            "line": 956,
+            "callee": {
+              "id": "flipLift",
+              "line": 922
+            },
+            "args": [
+              {
+                "prop": "forward",
+                "of": {
+                  "id": "FLIP",
+                  "line": 895
+                }
+              }
+            ]
+          },
+          {
+            "line": 957,
+            "callee": {
+              "id": "phonePush",
+              "line": 938
+            },
+            "args": [
+              {
+                "prop": "push",
+                "of": {
+                  "id": "FLIP",
+                  "line": 895
+                }
+              }
+            ]
+          },
+          {
+            "line": 959,
+            "callee": {
+              "prop": "to",
+              "of": {
+                "call": {
+                  "prop": "to",
+                  "of": {
+                    "call": {
+                      "prop": "to",
+                      "of": {
+                        "call": {
+                          "prop": "to",
+                          "of": {
+                            "kind": "limit"
+                          }
+                        },
+                        "args": [
+                          {
+                            "id": "phoneLift",
+                            "line": 894
+                          },
+                          {
+                            "kind": "ObjectLiteralExpression"
+                          },
+                          {
+                            "n": 0
+                          }
+                        ]
+                      }
+                    },
+                    "args": [
+                      {
+                        "id": "cardFlip",
+                        "line": 892
+                      },
+                      {
+                        "kind": "ObjectLiteralExpression"
+                      },
+                      {
+                        "id": "back",
+                        "line": 954
+                      }
+                    ]
+                  }
+                },
+                "args": [
+                  {
+                    "id": "cardLift",
+                    "line": 893
+                  },
+                  {
+                    "kind": "ObjectLiteralExpression"
+                  },
+                  {
+                    "id": "back",
+                    "line": 954
+                  }
+                ]
+              }
+            },
+            "args": [
+              {
+                "id": "phoneLift",
+                "line": 894
+              },
+              {
+                "kind": "ObjectLiteralExpression"
+              },
+              {
+                "id": "back",
+                "line": 954
+              }
+            ]
+          },
+          {
+            "line": 959,
+            "callee": {
+              "prop": "to",
+              "of": {
+                "call": {
+                  "prop": "to",
+                  "of": {
+                    "call": {
+                      "prop": "to",
+                      "of": {
+                        "call": {
+                          "prop": "to",
+                          "of": {
+                            "kind": "limit"
+                          }
+                        },
+                        "args": [
+                          {
+                            "id": "cardLift",
+                            "line": 893
+                          },
+                          {
+                            "kind": "ObjectLiteralExpression"
+                          },
+                          {
+                            "n": 0
+                          }
+                        ]
+                      }
+                    },
+                    "args": [
+                      {
+                        "id": "phoneLift",
+                        "line": 894
+                      },
+                      {
+                        "kind": "ObjectLiteralExpression"
+                      },
+                      {
+                        "n": 0
+                      }
+                    ]
+                  }
+                },
+                "args": [
+                  {
+                    "id": "cardFlip",
+                    "line": 892
+                  },
+                  {
+                    "kind": "ObjectLiteralExpression"
+                  },
+                  {
+                    "id": "back",
+                    "line": 954
+                  }
+                ]
+              }
+            },
+            "args": [
+              {
+                "id": "cardLift",
+                "line": 893
+              },
+              {
+                "kind": "ObjectLiteralExpression"
+              },
+              {
+                "id": "back",
+                "line": 954
+              }
+            ]
+          },
+          {
+            "line": 959,
+            "callee": {
+              "prop": "to",
+              "of": {
+                "call": {
+                  "prop": "to",
+                  "of": {
+                    "call": {
+                      "prop": "to",
+                      "of": {
+                        "call": {
+                          "prop": "to",
+                          "of": {
+                            "kind": "limit"
+                          }
+                        },
+                        "args": [
+                          {
+                            "id": "cardFlip",
+                            "line": 892
+                          },
+                          {
+                            "kind": "ObjectLiteralExpression"
+                          },
+                          {
+                            "n": 0
+                          }
+                        ]
+                      }
+                    },
+                    "args": [
+                      {
+                        "id": "cardLift",
+                        "line": 893
+                      },
+                      {
+                        "kind": "ObjectLiteralExpression"
+                      },
+                      {
+                        "n": 0
+                      }
+                    ]
+                  }
+                },
+                "args": [
+                  {
+                    "id": "phoneLift",
+                    "line": 894
+                  },
+                  {
+                    "kind": "ObjectLiteralExpression"
+                  },
+                  {
+                    "n": 0
+                  }
+                ]
+              }
+            },
+            "args": [
+              {
+                "id": "cardFlip",
+                "line": 892
+              },
+              {
+                "kind": "ObjectLiteralExpression"
+              },
+              {
+                "id": "back",
+                "line": 954
+              }
+            ]
+          },
+          {
+            "line": 959,
+            "callee": {
+              "prop": "to",
+              "of": {
+                "call": {
+                  "prop": "to",
+                  "of": {
+                    "call": {
+                      "prop": "to",
+                      "of": {
+                        "call": {
+                          "prop": "timeline",
+                          "of": {
+                            "kind": "limit"
+                          }
+                        },
+                        "args": [
+                          {
+                            "kind": "ObjectLiteralExpression"
+                          }
+                        ]
+                      }
+                    },
+                    "args": [
+                      {
+                        "id": "cardFlip",
+                        "line": 892
+                      },
+                      {
+                        "kind": "ObjectLiteralExpression"
+                      },
+                      {
+                        "n": 0
+                      }
+                    ]
+                  }
+                },
+                "args": [
+                  {
+                    "id": "cardLift",
+                    "line": 893
+                  },
+                  {
+                    "kind": "ObjectLiteralExpression"
+                  },
+                  {
+                    "n": 0
+                  }
+                ]
+              }
+            },
+            "args": [
+              {
+                "id": "phoneLift",
+                "line": 894
+              },
+              {
+                "kind": "ObjectLiteralExpression"
+              },
+              {
+                "n": 0
+              }
+            ]
+          },
+          {
+            "line": 959,
+            "callee": {
+              "prop": "to",
+              "of": {
+                "call": {
+                  "prop": "to",
+                  "of": {
+                    "call": {
+                      "prop": "timeline",
+                      "of": {
+                        "id": "gsap",
+                        "line": null
+                      }
+                    },
+                    "args": [
+                      {
+                        "kind": "ObjectLiteralExpression"
+                      }
+                    ]
+                  }
+                },
+                "args": [
+                  {
+                    "id": "cardFlip",
+                    "line": 892
+                  },
+                  {
+                    "kind": "ObjectLiteralExpression"
+                  },
+                  {
+                    "n": 0
+                  }
+                ]
+              }
+            },
+            "args": [
+              {
+                "id": "cardLift",
+                "line": 893
+              },
+              {
+                "kind": "ObjectLiteralExpression"
+              },
+              {
+                "n": 0
+              }
+            ]
+          },
+          {
+            "line": 959,
+            "callee": {
+              "prop": "to",
+              "of": {
+                "call": {
+                  "prop": "timeline",
+                  "of": {
+                    "id": "gsap",
+                    "line": null
+                  }
+                },
+                "args": [
+                  {
+                    "kind": "ObjectLiteralExpression"
+                  }
+                ]
+              }
+            },
+            "args": [
+              {
+                "id": "cardFlip",
+                "line": 892
+              },
+              {
+                "kind": "ObjectLiteralExpression"
+              },
+              {
+                "n": 0
+              }
+            ]
+          },
+          {
+            "line": 959,
+            "callee": {
+              "prop": "timeline",
+              "of": {
+                "id": "gsap",
+                "line": null
+              }
+            },
+            "args": [
+              {
+                "kind": "ObjectLiteralExpression"
+              }
+            ]
+          }
+        ],
+        "guards": [
+          {
+            "line": 951,
+            "condition": {
+              "op": "||",
+              "a": {
+                "id": "flipping",
+                "line": 949
+              },
+              "b": {
+                "unary": "!",
+                "arg": {
+                  "prop": "gsap",
+                  "of": {
+                    "id": "window",
+                    "line": 109
+                  }
+                }
+              }
+            }
+          }
+        ],
+        "writes": [
+          {
+            "line": 952,
+            "target": {
+              "id": "flipping",
+              "line": 949
+            },
+            "value": {
+              "kind": "TrueKeyword"
+            },
+            "op": "="
+          }
+        ],
+        "loops": [],
+        "nested": [
+          {
+            "line": 961,
+            "name": null
+          },
+          {
+            "line": 964,
+            "name": null
+          }
+        ]
+      },
+      {
+        "name": "updatePoke",
+        "line": 1026,
+        "calls": [
+          {
+            "line": 1032,
+            "callee": {
+              "prop": "getBoundingClientRect",
+              "of": {
+                "id": "canvas",
+                "line": 14
+              }
+            },
+            "args": []
+          },
+          {
+            "line": 1033,
+            "callee": {
+              "prop": "set",
+              "of": {
+                "id": "_ndc",
+                "line": 879
+              }
+            },
+            "args": [
+              {
+                "op": "-",
+                "a": {
+                  "op": "*",
+                  "a": {
+                    "op": "/",
+                    "a": {
+                      "op": "-",
+                      "a": {
+                        "prop": "x",
+                        "of": {
+                          "kind": "limit"
+                        }
+                      },
+                      "b": {
+                        "prop": "left",
+                        "of": {
+                          "kind": "limit"
+                        }
+                      }
+                    },
+                    "b": {
+                      "prop": "width",
+                      "of": {
+                        "id": "r",
+                        "line": 1032
+                      }
+                    }
+                  },
+                  "b": {
+                    "n": 2
+                  }
+                },
+                "b": {
+                  "n": 1
+                }
+              },
+              {
+                "op": "+",
+                "a": {
+                  "op": "*",
+                  "a": {
+                    "op": "/",
+                    "a": {
+                      "op": "-",
+                      "a": {
+                        "prop": "top",
+                        "of": {
+                          "kind": "limit"
+                        }
+                      },
+                      "b": {
+                        "prop": "y",
+                        "of": {
+                          "kind": "limit"
+                        }
+                      }
+                    },
+                    "b": {
+                      "prop": "height",
+                      "of": {
+                        "id": "r",
+                        "line": 1032
+                      }
+                    }
+                  },
+                  "b": {
+                    "n": 2
+                  }
+                },
+                "b": {
+                  "n": 1
+                }
+              }
+            ]
+          },
+          {
+            "line": 1037,
+            "callee": {
+              "prop": "setFromCamera",
+              "of": {
+                "id": "raycaster",
+                "line": 870
+              }
+            },
+            "args": [
+              {
+                "id": "_ndc",
+                "line": 879
+              },
+              {
+                "id": "camera",
+                "line": 127
+              }
+            ]
+          },
+          {
+            "line": 1039,
+            "callee": {
+              "prop": "intersectObjects",
+              "of": {
+                "id": "raycaster",
+                "line": 870
+              }
+            },
+            "args": [
+              {
+                "call": {
+                  "prop": "map",
+                  "of": {
+                    "id": "pokeTargets",
+                    "line": 391
+                  }
+                },
+                "args": [
+                  {
+                    "kind": "ArrowFunction"
+                  }
+                ]
+              },
+              {
+                "kind": "FalseKeyword"
+              }
+            ]
+          },
+          {
+            "line": 1040,
+            "callee": {
+              "prop": "map",
+              "of": {
+                "id": "pokeTargets",
+                "line": 391
+              }
+            },
+            "args": [
+              {
+                "kind": "ArrowFunction"
+              }
+            ]
+          },
+          {
+            "line": 1047,
+            "callee": {
+              "prop": "getWorldPosition",
+              "of": {
+                "prop": "hitObj",
+                "of": {
+                  "id": "t",
+                  "line": 1044
+                }
+              }
+            },
+            "args": [
+              {
+                "id": "_c",
+                "line": 880
+              }
+            ]
+          },
+          {
+            "line": 1050,
+            "callee": {
+              "prop": "cross",
+              "of": {
+                "call": {
+                  "prop": "sub",
+                  "of": {
+                    "call": {
+                      "prop": "copy",
+                      "of": {
+                        "id": "_v",
+                        "line": 881
+                      }
+                    },
+                    "args": [
+                      {
+                        "prop": "point",
+                        "of": {
+                          "id": "hit",
+                          "line": 1028
+                        }
+                      }
+                    ]
+                  }
+                },
+                "args": [
+                  {
+                    "id": "_c",
+                    "line": 880
+                  }
+                ]
+              }
+            },
+            "args": [
+              {
+                "prop": "direction",
+                "of": {
+                  "prop": "ray",
+                  "of": {
+                    "id": "raycaster",
+                    "line": 870
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "line": 1050,
+            "callee": {
+              "prop": "sub",
+              "of": {
+                "call": {
+                  "prop": "copy",
+                  "of": {
+                    "id": "_v",
+                    "line": 881
+                  }
+                },
+                "args": [
+                  {
+                    "prop": "point",
+                    "of": {
+                      "id": "hit",
+                      "line": 1028
+                    }
+                  }
+                ]
+              }
+            },
+            "args": [
+              {
+                "id": "_c",
+                "line": 880
+              }
+            ]
+          },
+          {
+            "line": 1050,
+            "callee": {
+              "prop": "copy",
+              "of": {
+                "id": "_v",
+                "line": 881
+              }
+            },
+            "args": [
+              {
+                "prop": "point",
+                "of": {
+                  "id": "hit",
+                  "line": 1028
+                }
+              }
+            ]
+          },
+          {
+            "line": 1051,
+            "callee": {
+              "prop": "min",
+              "of": {
+                "id": "Math",
+                "line": null
+              }
+            },
+            "args": [
+              {
+                "op": "/",
+                "a": {
+                  "call": {
+                    "prop": "length",
+                    "of": {
+                      "id": "_v",
+                      "line": 881
+                    }
+                  },
+                  "args": []
+                },
+                "b": {
+                  "prop": "R",
+                  "of": {
+                    "id": "t",
+                    "line": 1044
+                  }
+                }
+              },
+              {
+                "n": 1
+              }
+            ]
+          },
+          {
+            "line": 1051,
+            "callee": {
+              "prop": "length",
+              "of": {
+                "id": "_v",
+                "line": 881
+              }
+            },
+            "args": []
+          },
+          {
+            "line": 1054,
+            "callee": {
+              "prop": "multiplyScalar",
+              "of": {
+                "call": {
+                  "prop": "copy",
+                  "of": {
+                    "prop": "tRot",
+                    "of": {
+                      "id": "t",
+                      "line": 1044
+                    }
+                  }
+                },
+                "args": [
+                  {
+                    "call": {
+                      "prop": "normalize",
+                      "of": {
+                        "id": "_v",
+                        "line": 881
+                      }
+                    },
+                    "args": []
+                  }
+                ]
+              }
+            },
+            "args": [
+              {
+                "op": "*",
+                "a": {
+                  "op": "/",
+                  "a": {
+                    "prop": "push",
+                    "of": {
+                      "id": "POKE",
+                      "line": 373
+                    }
+                  },
+                  "b": {
+                    "prop": "R",
+                    "of": {
+                      "id": "t",
+                      "line": 1044
+                    }
+                  }
+                },
+                "b": {
+                  "id": "leverRatio",
+                  "line": 1051
+                }
+              }
+            ]
+          },
+          {
+            "line": 1054,
+            "callee": {
+              "prop": "copy",
+              "of": {
+                "prop": "tRot",
+                "of": {
+                  "id": "t",
+                  "line": 1044
+                }
+              }
+            },
+            "args": [
+              {
+                "call": {
+                  "prop": "normalize",
+                  "of": {
+                    "id": "_v",
+                    "line": 881
+                  }
+                },
+                "args": []
+              }
+            ]
+          },
+          {
+            "line": 1055,
+            "callee": {
+              "prop": "normalize",
+              "of": {
+                "id": "_v",
+                "line": 881
+              }
+            },
+            "args": []
+          },
+          {
+            "line": 1061,
+            "callee": {
+              "prop": "addScaledVector",
+              "of": {
+                "prop": "rotV",
+                "of": {
+                  "id": "t",
+                  "line": 1044
+                }
+              }
+            },
+            "args": [
+              {
+                "prop": "tRot",
+                "of": {
+                  "id": "t",
+                  "line": 1044
+                }
+              },
+              {
+                "prop": "tap",
+                "of": {
+                  "id": "POKE",
+                  "line": 373
+                }
+              }
+            ]
+          },
+          {
+            "line": 1062,
+            "callee": {
+              "prop": "set",
+              "of": {
+                "prop": "tRot",
+                "of": {
+                  "id": "t",
+                  "line": 1044
+                }
+              }
+            },
+            "args": [
+              {
+                "n": 0
+              },
+              {
+                "n": 0
+              },
+              {
+                "n": 0
+              }
+            ]
+          },
+          {
+            "line": 1064,
+            "callee": {
+              "prop": "set",
+              "of": {
+                "prop": "tRot",
+                "of": {
+                  "id": "t",
+                  "line": 1044
+                }
+              }
+            },
+            "args": [
+              {
+                "n": 0
+              },
+              {
+                "n": 0
+              },
+              {
+                "n": 0
+              }
+            ]
+          },
+          {
+            "line": 1065,
+            "callee": {
+              "id": "spring",
+              "line": 1017
+            },
+            "args": [
+              {
+                "prop": "rot",
+                "of": {
+                  "id": "t",
+                  "line": 1044
+                }
+              },
+              {
+                "prop": "rotV",
+                "of": {
+                  "id": "t",
+                  "line": 1044
+                }
+              },
+              {
+                "prop": "tRot",
+                "of": {
+                  "id": "t",
+                  "line": 1044
+                }
+              },
+              {
+                "id": "dt",
+                "line": 1026
+              }
+            ]
+          },
+          {
+            "line": 1066,
+            "callee": {
+              "prop": "length",
+              "of": {
+                "prop": "rot",
+                "of": {
+                  "id": "t",
+                  "line": 1044
+                }
+              }
+            },
+            "args": []
+          },
+          {
+            "line": 1068,
+            "callee": {
+              "prop": "getWorldPosition",
+              "of": {
+                "prop": "hitObj",
+                "of": {
+                  "id": "t",
+                  "line": 1044
+                }
+              }
+            },
+            "args": [
+              {
+                "id": "_c",
+                "line": 880
+              }
+            ]
+          },
+          {
+            "line": 1069,
+            "callee": {
+              "prop": "setFromAxisAngle",
+              "of": {
+                "id": "_q",
+                "line": 882
+              }
+            },
+            "args": [
+              {
+                "call": {
+                  "prop": "divideScalar",
+                  "of": {
+                    "call": {
+                      "prop": "copy",
+                      "of": {
+                        "id": "_v",
+                        "line": 881
+                      }
+                    },
+                    "args": [
+                      {
+                        "prop": "rot",
+                        "of": {
+                          "id": "t",
+                          "line": 1044
+                        }
+                      }
+                    ]
+                  }
+                },
+                "args": [
+                  {
+                    "id": "ang",
+                    "line": 1066
+                  }
+                ]
+              },
+              {
+                "id": "ang",
+                "line": 1066
+              }
+            ]
+          },
+          {
+            "line": 1069,
+            "callee": {
+              "prop": "divideScalar",
+              "of": {
+                "call": {
+                  "prop": "copy",
+                  "of": {
+                    "id": "_v",
+                    "line": 881
+                  }
+                },
+                "args": [
+                  {
+                    "prop": "rot",
+                    "of": {
+                      "id": "t",
+                      "line": 1044
+                    }
+                  }
+                ]
+              }
+            },
+            "args": [
+              {
+                "id": "ang",
+                "line": 1066
+              }
+            ]
+          },
+          {
+            "line": 1069,
+            "callee": {
+              "prop": "copy",
+              "of": {
+                "id": "_v",
+                "line": 881
+              }
+            },
+            "args": [
+              {
+                "prop": "rot",
+                "of": {
+                  "id": "t",
+                  "line": 1044
+                }
+              }
+            ]
+          },
+          {
+            "line": 1070,
+            "callee": {
+              "prop": "premultiply",
+              "of": {
+                "prop": "quaternion",
+                "of": {
+                  "prop": "root",
+                  "of": {
+                    "id": "t",
+                    "line": 1044
+                  }
+                }
+              }
+            },
+            "args": [
+              {
+                "id": "_q",
+                "line": 882
+              }
+            ]
+          },
+          {
+            "line": 1071,
+            "callee": {
+              "prop": "add",
+              "of": {
+                "call": {
+                  "prop": "applyQuaternion",
+                  "of": {
+                    "call": {
+                      "prop": "sub",
+                      "of": {
+                        "prop": "position",
+                        "of": {
+                          "prop": "root",
+                          "of": {
+                            "kind": "limit"
+                          }
+                        }
+                      }
+                    },
+                    "args": [
+                      {
+                        "id": "_c",
+                        "line": 880
+                      }
+                    ]
+                  }
+                },
+                "args": [
+                  {
+                    "id": "_q",
+                    "line": 882
+                  }
+                ]
+              }
+            },
+            "args": [
+              {
+                "id": "_c",
+                "line": 880
+              }
+            ]
+          },
+          {
+            "line": 1071,
+            "callee": {
+              "prop": "applyQuaternion",
+              "of": {
+                "call": {
+                  "prop": "sub",
+                  "of": {
+                    "prop": "position",
+                    "of": {
+                      "prop": "root",
+                      "of": {
+                        "id": "t",
+                        "line": 1044
+                      }
+                    }
+                  }
+                },
+                "args": [
+                  {
+                    "id": "_c",
+                    "line": 880
+                  }
+                ]
+              }
+            },
+            "args": [
+              {
+                "id": "_q",
+                "line": 882
+              }
+            ]
+          },
+          {
+            "line": 1071,
+            "callee": {
+              "prop": "sub",
+              "of": {
+                "prop": "position",
+                "of": {
+                  "prop": "root",
+                  "of": {
+                    "id": "t",
+                    "line": 1044
+                  }
+                }
+              }
+            },
+            "args": [
+              {
+                "id": "_c",
+                "line": 880
+              }
+            ]
+          }
+        ],
+        "guards": [
+          {
+            "line": 1027,
+            "condition": {
+              "unary": "!",
+              "arg": {
+                "prop": "length",
+                "of": {
+                  "id": "pokeTargets",
+                  "line": 391
+                }
+              }
+            }
+          },
+          {
+            "line": 1031,
+            "condition": {
+              "op": "||",
+              "a": {
+                "prop": "active",
+                "of": {
+                  "id": "pointer",
+                  "line": 406
+                }
+              },
+              "b": {
+                "prop": "tap",
+                "of": {
+                  "id": "pointer",
+                  "line": 406
+                }
+              }
+            }
+          },
+          {
+            "line": 1046,
+            "condition": {
+              "id": "isHit",
+              "line": 1045
+            }
+          },
+          {
+            "line": 1060,
+            "condition": {
+              "prop": "tap",
+              "of": {
+                "id": "pointer",
+                "line": 406
+              }
+            }
+          },
+          {
+            "line": 1062,
+            "condition": {
+              "unary": "!",
+              "arg": {
+                "prop": "active",
+                "of": {
+                  "id": "pointer",
+                  "line": 406
+                }
+              }
+            }
+          },
+          {
+            "line": 1067,
+            "condition": {
+              "op": ">",
+              "a": {
+                "id": "ang",
+                "line": 1066
+              },
+              "b": {
+                "n": 0.00001
+              }
+            }
+          },
+          {
+            "line": 1068,
+            "condition": {
+              "unary": "!",
+              "arg": {
+                "id": "isHit",
+                "line": 1045
+              }
+            }
+          }
+        ],
+        "writes": [
+          {
+            "line": 1038,
+            "target": {
+              "id": "hit",
+              "line": 1028
+            },
+            "value": {
+              "op": "||",
+              "a": {
+                "kind": "ElementAccessExpression"
+              },
+              "b": {
+                "kind": "NullKeyword"
+              }
+            },
+            "op": "="
+          },
+          {
+            "line": 1074,
+            "target": {
+              "prop": "tap",
+              "of": {
+                "id": "pointer",
+                "line": 406
+              }
+            },
+            "value": {
+              "kind": "FalseKeyword"
+            },
+            "op": "="
+          }
+        ],
+        "loops": [
+          {
+            "line": 1044,
+            "kind": "ForOfStatement"
+          }
+        ],
+        "nested": [
+          {
+            "line": 1040,
+            "name": null
+          }
+        ]
+      },
+      {
+        "name": "slotShiftPct",
+        "line": 1580,
+        "calls": [],
+        "guards": [],
+        "writes": [
+          {
+            "line": 1582,
+            "target": {
+              "id": "el",
+              "line": 1582
+            },
+            "value": {
+              "prop": "offsetParent",
+              "of": {
+                "id": "el",
+                "line": 1582
+              }
+            },
+            "op": "="
+          },
+          {
+            "line": 1583,
+            "target": {
+              "id": "l",
+              "line": 1581
+            },
+            "value": {
+              "prop": "offsetLeft",
+              "of": {
+                "id": "el",
+                "line": 1582
+              }
+            },
+            "op": "+="
+          }
+        ],
+        "loops": [
+          {
+            "line": 1582,
+            "kind": "ForStatement"
+          }
+        ],
+        "nested": []
+      },
+      {
+        "name": "paintClipFrame",
+        "line": 1820,
+        "calls": [
+          {
+            "line": 1822,
+            "callee": {
+              "id": "ready",
+              "line": 1780
+            },
+            "args": [
+              {
+                "kind": "ElementAccessExpression"
+              }
+            ]
+          },
+          {
+            "line": 1823,
+            "callee": {
+              "prop": "clearRect",
+              "of": {
+                "id": "cx",
+                "line": 1755
+              }
+            },
+            "args": [
+              {
+                "n": 0
+              },
+              {
+                "n": 0
+              },
+              {
+                "id": "SW",
+                "line": 1316
+              },
+              {
+                "id": "SH",
+                "line": 1317
+              }
+            ]
+          },
+          {
+            "line": 1824,
+            "callee": {
+              "prop": "drawImage",
+              "of": {
+                "id": "cx",
+                "line": 1755
+              }
+            },
+            "args": [
+              {
+                "kind": "ElementAccessExpression"
+              },
+              {
+                "n": 0
+              },
+              {
+                "n": 0
+              },
+              {
+                "id": "SW",
+                "line": 1316
+              },
+              {
+                "id": "SH",
+                "line": 1317
+              }
+            ]
+          },
+          {
+            "line": 1826,
+            "callee": {
+              "prop": "drawImage",
+              "of": {
+                "id": "cx",
+                "line": 1755
+              }
+            },
+            "args": [
+              {
+                "id": "v",
+                "line": 1821
+              },
+              {
+                "id": "bx",
+                "line": 1825
+              },
+              {
+                "id": "by",
+                "line": 1825
+              },
+              {
+                "id": "bw",
+                "line": 1825
+              },
+              {
+                "id": "bh",
+                "line": 1825
+              }
+            ]
+          }
+        ],
+        "guards": [
+          {
+            "line": 1822,
+            "condition": {
+              "op": "||",
+              "a": {
+                "op": "||",
+                "a": {
+                  "unary": "!",
+                  "arg": {
+                    "id": "v",
+                    "line": 1821
+                  }
+                },
+                "b": {
+                  "op": "<",
+                  "a": {
+                    "prop": "readyState",
+                    "of": {
+                      "id": "v",
+                      "line": 1821
+                    }
+                  },
+                  "b": {
+                    "n": 2
+                  }
+                }
+              },
+              "b": {
+                "unary": "!",
+                "arg": {
+                  "call": {
+                    "id": "ready",
+                    "line": 1780
+                  },
+                  "args": [
+                    {
+                      "kind": "ElementAccessExpression"
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        ],
+        "writes": [
+          {
+            "line": 1827,
+            "target": {
+              "prop": "needsUpdate",
+              "of": {
+                "id": "canvasTex",
+                "line": 1759
+              }
+            },
+            "value": {
+              "kind": "TrueKeyword"
+            },
+            "op": "="
+          }
+        ],
+        "loops": [],
+        "nested": []
+      },
+      {
+        "name": "playClip",
+        "line": 1891,
+        "calls": [
+          {
+            "line": 1922,
+            "callee": {
+              "prop": "catch",
+              "of": {
+                "call": {
+                  "prop": "then",
+                  "of": {
+                    "call": {
+                      "prop": "play",
+                      "of": {
+                        "id": "v",
+                        "line": 1892
+                      }
+                    },
+                    "args": []
+                  }
+                },
+                "args": [
+                  {
+                    "kind": "ArrowFunction"
+                  }
+                ]
+              }
+            },
+            "args": [
+              {
+                "id": "finish",
+                "line": 1895
+              }
+            ]
+          },
+          {
+            "line": 1922,
+            "callee": {
+              "prop": "then",
+              "of": {
+                "call": {
+                  "prop": "play",
+                  "of": {
+                    "id": "v",
+                    "line": 1892
+                  }
+                },
+                "args": []
+              }
+            },
+            "args": [
+              {
+                "kind": "ArrowFunction"
+              }
+            ]
+          },
+          {
+            "line": 1922,
+            "callee": {
+              "prop": "play",
+              "of": {
+                "id": "v",
+                "line": 1892
+              }
+            },
+            "args": []
+          }
+        ],
+        "guards": [
+          {
+            "line": 1893,
+            "condition": {
+              "unary": "!",
+              "arg": {
+                "id": "v",
+                "line": 1892
+              }
+            }
+          }
+        ],
+        "writes": [
+          {
+            "line": 1907,
+            "target": {
+              "id": "clipRun",
+              "line": 1874
+            },
+            "value": {
+              "kind": "ObjectLiteralExpression"
+            },
+            "op": "="
+          },
+          {
+            "line": 1921,
+            "target": {
+              "prop": "currentTime",
+              "of": {
+                "id": "v",
+                "line": 1892
+              }
+            },
+            "value": {
+              "n": 0
+            },
+            "op": "="
+          }
+        ],
+        "loops": [],
+        "nested": [
+          {
+            "line": 1895,
+            "name": "finish"
+          },
+          {
+            "line": 1901,
+            "name": "frame"
+          },
+          {
+            "line": 1908,
+            "name": null
+          },
+          {
+            "line": 1915,
+            "name": null
+          },
+          {
+            "line": 1923,
+            "name": null
+          }
+        ]
+      },
+      {
+        "name": "tapScreen",
+        "line": 1953,
+        "calls": [
+          {
+            "line": 1955,
+            "callee": {
+              "prop": "dismiss",
+              "of": {
+                "id": "clipRun",
+                "line": 1874
+              }
+            },
+            "args": []
+          },
+          {
+            "line": 1956,
+            "callee": {
+              "id": "closeTap",
+              "line": 1931
+            },
+            "args": []
+          },
+          {
+            "line": 1959,
+            "callee": {
+              "id": "playClip",
+              "line": 1891
+            },
+            "args": [
+              {
+                "id": "step",
+                "line": 1958
+              },
+              {
+                "id": "at",
+                "line": 1957
+              }
+            ]
+          },
+          {
+            "line": 1962,
+            "callee": {
+              "id": "nextOver",
+              "line": 1443
+            },
+            "args": [
+              {
+                "kind": "ElementAccessExpression"
+              },
+              {
+                "id": "ready",
+                "line": 1780
+              },
+              {
+                "id": "img",
+                "line": 1766
+              }
+            ]
+          },
+          {
+            "line": 1963,
+            "callee": {
+              "id": "ready",
+              "line": 1780
+            },
+            "args": [
+              {
+                "prop": "over",
+                "of": {
+                  "id": "step",
+                  "line": 1958
+                }
+              }
+            ]
+          },
+          {
+            "line": 1969,
+            "callee": {
+              "prop": "to",
+              "of": {
+                "call": {
+                  "prop": "to",
+                  "of": {
+                    "call": {
+                      "prop": "timeline",
+                      "of": {
+                        "id": "gsap",
+                        "line": null
+                      }
+                    },
+                    "args": [
+                      {
+                        "kind": "ObjectLiteralExpression"
+                      }
+                    ]
+                  }
+                },
+                "args": [
+                  {
+                    "id": "tapProg",
+                    "line": 1868
+                  },
+                  {
+                    "kind": "ObjectLiteralExpression"
+                  }
+                ]
+              }
+            },
+            "args": [
+              {
+                "id": "tapProg",
+                "line": 1868
+              },
+              {
+                "kind": "ObjectLiteralExpression"
+              }
+            ]
+          },
+          {
+            "line": 1969,
+            "callee": {
+              "prop": "to",
+              "of": {
+                "call": {
+                  "prop": "timeline",
+                  "of": {
+                    "id": "gsap",
+                    "line": null
+                  }
+                },
+                "args": [
+                  {
+                    "kind": "ObjectLiteralExpression"
+                  }
+                ]
+              }
+            },
+            "args": [
+              {
+                "id": "tapProg",
+                "line": 1868
+              },
+              {
+                "kind": "ObjectLiteralExpression"
+              }
+            ]
+          },
+          {
+            "line": 1969,
+            "callee": {
+              "prop": "timeline",
+              "of": {
+                "id": "gsap",
+                "line": null
+              }
+            },
+            "args": [
+              {
+                "kind": "ObjectLiteralExpression"
+              }
+            ]
+          }
+        ],
+        "guards": [
+          {
+            "line": 1954,
+            "condition": {
+              "op": "||",
+              "a": {
+                "unary": "!",
+                "arg": {
+                  "id": "screen",
+                  "line": 1743
+                }
+              },
+              "b": {
+                "unary": "!",
+                "arg": {
+                  "kind": "ElementAccessExpression"
+                }
+              }
+            }
+          },
+          {
+            "line": 1955,
+            "condition": {
+              "id": "clipRun",
+              "line": 1874
+            }
+          },
+          {
+            "line": 1956,
+            "condition": {
+              "id": "tapTl",
+              "line": 1867
+            }
+          },
+          {
+            "line": 1959,
+            "condition": {
+              "prop": "clip",
+              "of": {
+                "id": "step",
+                "line": 1958
+              }
+            }
+          },
+          {
+            "line": 1963,
+            "condition": {
+              "unary": "!",
+              "arg": {
+                "call": {
+                  "id": "ready",
+                  "line": 1780
+                },
+                "args": [
+                  {
+                    "prop": "over",
+                    "of": {
+                      "id": "step",
+                      "line": 1958
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        ],
+        "writes": [
+          {
+            "line": 1962,
+            "target": {
+              "prop": "over",
+              "of": {
+                "id": "step",
+                "line": 1958
+              }
+            },
+            "value": {
+              "call": {
+                "id": "nextOver",
+                "line": 1443
+              },
+              "args": [
+                {
+                  "kind": "ElementAccessExpression"
+                },
+                {
+                  "id": "ready",
+                  "line": 1780
+                },
+                {
+                  "id": "img",
+                  "line": 1766
+                }
+              ]
+            },
+            "op": "="
+          },
+          {
+            "line": 1967,
+            "target": {
+              "prop": "p",
+              "of": {
+                "id": "tapProg",
+                "line": 1868
+              }
+            },
+            "value": {
+              "n": 0
+            },
+            "op": "="
+          },
+          {
+            "line": 1968,
+            "target": {
+              "id": "tapOpen",
+              "line": 1871
+            },
+            "value": {
+              "kind": "ObjectLiteralExpression"
+            },
+            "op": "="
+          },
+          {
+            "line": 1969,
+            "target": {
+              "id": "tapTl",
+              "line": 1867
+            },
+            "value": {
+              "call": {
+                "prop": "to",
+                "of": {
+                  "call": {
+                    "prop": "to",
+                    "of": {
+                      "call": {
+                        "prop": "timeline",
+                        "of": {
+                          "id": "gsap",
+                          "line": null
+                        }
+                      },
+                      "args": [
+                        {
+                          "kind": "ObjectLiteralExpression"
+                        }
+                      ]
+                    }
+                  },
+                  "args": [
+                    {
+                      "id": "tapProg",
+                      "line": 1868
+                    },
+                    {
+                      "kind": "ObjectLiteralExpression"
+                    }
+                  ]
+                }
+              },
+              "args": [
+                {
+                  "id": "tapProg",
+                  "line": 1868
+                },
+                {
+                  "kind": "ObjectLiteralExpression"
+                }
+              ]
+            },
+            "op": "="
+          }
+        ],
+        "loops": [],
+        "nested": [
+          {
+            "line": 1964,
+            "name": "paint"
+          },
+          {
+            "line": 1971,
+            "name": null
+          }
+        ]
+      },
+      {
+        "name": "showScreen",
+        "line": 1994,
+        "calls": [
+          {
+            "line": 1996,
+            "callee": {
+              "id": "cancelTap",
+              "line": 1875
+            },
+            "args": []
+          },
+          {
+            "line": 2000,
+            "callee": {
+              "prop": "killTweensOf",
+              "of": {
+                "id": "gsap",
+                "line": null
+              }
+            },
+            "args": [
+              {
+                "id": "prog",
+                "line": 1864
+              }
+            ]
+          },
+          {
+            "line": 2005,
+            "callee": {
+              "prop": "abs",
+              "of": {
+                "id": "Math",
+                "line": null
+              }
+            },
+            "args": [
+              {
+                "op": "-",
+                "a": {
+                  "id": "i",
+                  "line": 1994
+                },
+                "b": {
+                  "id": "previousIdx",
+                  "line": 1997
+                }
+              }
+            ]
+          },
+          {
+            "line": 2006,
+            "callee": {
+              "id": "paintSettled",
+              "line": 1855
+            },
+            "args": [
+              {
+                "id": "i",
+                "line": 1994
+              }
+            ]
+          },
+          {
+            "line": 2012,
+            "callee": {
+              "id": "paintSettled",
+              "line": 1855
+            },
+            "args": [
+              {
+                "id": "i",
+                "line": 1994
+              }
+            ]
+          },
+          {
+            "line": 2016,
+            "callee": {
+              "prop": "to",
+              "of": {
+                "id": "gsap",
+                "line": null
+              }
+            },
+            "args": [
+              {
+                "id": "prog",
+                "line": 1864
+              },
+              {
+                "kind": "ObjectLiteralExpression"
+              }
+            ]
+          }
+        ],
+        "guards": [
+          {
+            "line": 1995,
+            "condition": {
+              "op": "||",
+              "a": {
+                "unary": "!",
+                "arg": {
+                  "id": "screen",
+                  "line": 1743
+                }
+              },
+              "b": {
+                "op": "===",
+                "a": {
+                  "id": "i",
+                  "line": 1994
+                },
+                "b": {
+                  "id": "shownIdx",
+                  "line": 1863
+                }
+              }
+            }
+          },
+          {
+            "line": 2005,
+            "condition": {
+              "op": ">",
+              "a": {
+                "call": {
+                  "prop": "abs",
+                  "of": {
+                    "id": "Math",
+                    "line": null
+                  }
+                },
+                "args": [
+                  {
+                    "op": "-",
+                    "a": {
+                      "id": "i",
+                      "line": 1994
+                    },
+                    "b": {
+                      "id": "previousIdx",
+                      "line": 1997
+                    }
+                  }
+                ]
+              },
+              "b": {
+                "n": 1
+              }
+            }
+          },
+          {
+            "line": 2011,
+            "condition": {
+              "unary": "!",
+              "arg": {
+                "id": "step",
+                "line": 1999
+              }
+            }
+          }
+        ],
+        "writes": [
+          {
+            "line": 2001,
+            "target": {
+              "id": "shownIdx",
+              "line": 1863
+            },
+            "value": {
+              "id": "i",
+              "line": 1994
+            },
+            "op": "="
+          },
+          {
+            "line": 2015,
+            "target": {
+              "prop": "p",
+              "of": {
+                "id": "prog",
+                "line": 1864
+              }
+            },
+            "value": {
+              "kind": "ConditionalExpression"
+            },
+            "op": "="
+          }
+        ],
+        "loops": [],
+        "nested": [
+          {
+            "line": 2020,
+            "name": null
+          },
+          {
+            "line": 2023,
+            "name": null
+          }
+        ]
+      },
+      {
+        "name": "cardRoom",
+        "line": 2367,
+        "calls": [
+          {
+            "line": 2369,
+            "callee": {
+              "prop": "getBoundingClientRect",
+              "of": {
+                "id": "maskPhone",
+                "line": 2266
+              }
+            },
+            "args": []
+          }
+        ],
+        "guards": [],
+        "writes": [],
+        "loops": [],
+        "nested": []
+      },
+      {
+        "name": "wireScrub",
+        "line": 3213,
+        "calls": [
+          {
+            "line": 3222,
+            "callee": {
+              "prop": "create",
+              "of": {
+                "id": "ScrollTrigger",
+                "line": null
+              }
+            },
+            "args": [
+              {
+                "kind": "ObjectLiteralExpression"
+              }
+            ]
+          },
+          {
+            "line": 3234,
+            "callee": {
+              "id": "seat",
+              "line": 3231
+            },
+            "args": []
+          },
+          {
+            "line": 3243,
+            "callee": {
+              "prop": "play",
+              "of": {
+                "id": "v",
+                "line": 3209
+              }
+            },
+            "args": []
+          },
+          {
+            "line": 3245,
+            "callee": {
+              "prop": "catch",
+              "of": {
+                "call": {
+                  "prop": "then",
+                  "of": {
+                    "id": "p",
+                    "line": 3243
+                  }
+                },
+                "args": [
+                  {
+                    "kind": "ArrowFunction"
+                  }
+                ]
+              }
+            },
+            "args": [
+              {
+                "id": "seat",
+                "line": 3231
+              }
+            ]
+          },
+          {
+            "line": 3245,
+            "callee": {
+              "prop": "then",
+              "of": {
+                "id": "p",
+                "line": 3243
+              }
+            },
+            "args": [
+              {
+                "kind": "ArrowFunction"
+              }
+            ]
+          }
+        ],
+        "guards": [
+          {
+            "line": 3218,
+            "condition": {
+              "unary": "!",
+              "arg": {
+                "id": "st",
+                "line": 3211
+              }
+            }
+          },
+          {
+            "line": 3242,
+            "condition": {
+              "unary": "!",
+              "arg": {
+                "id": "upgraded",
+                "line": 3212
+              }
+            }
+          },
+          {
+            "line": 3244,
+            "condition": {
+              "op": "&&",
+              "a": {
+                "id": "p",
+                "line": 3243
+              },
+              "b": {
+                "prop": "then",
+                "of": {
+                  "id": "p",
+                  "line": 3243
+                }
+              }
+            }
+          }
+        ],
+        "writes": [
+          {
+            "line": 3222,
+            "target": {
+              "id": "st",
+              "line": 3211
+            },
+            "value": {
+              "call": {
+                "prop": "create",
+                "of": {
+                  "id": "ScrollTrigger",
+                  "line": null
+                }
+              },
+              "args": [
+                {
+                  "kind": "ObjectLiteralExpression"
+                }
+              ]
+            },
+            "op": "="
+          }
+        ],
+        "loops": [],
+        "nested": [
+          {
+            "line": 3217,
+            "name": "at"
+          },
+          {
+            "line": 3226,
+            "name": null
+          },
+          {
+            "line": 3231,
+            "name": "seat"
+          },
+          {
+            "line": 3245,
+            "name": null
+          }
+        ]
+      }
+    ]
+  },
+  "policy": "One ordinary navigation; no retries; read-only GET; external analytics, forms, maps and challenge traffic blocked; stop on any observed HTTP 403/429.",
+  "homeStatus": 200,
+  "html": {
+    "bytes": 304061,
+    "sha256": "e8fac4f7814c5d3389610390b0d3a4691176776683aba78fdc5bccde672d100a"
+  },
+  "reason": "page.evaluate: Execution context was destroyed, most likely because of a navigation",
+  "stop": null,
+  "requests": 61
+}
