@@ -1,0 +1,103 @@
+{
+  "historicalV81ThroughV86PNG": 359,
+  "initialV87PNG": 44,
+  "closingV87PNG": 38,
+  "totalExperimentalPNG": 441,
+  "independentROIChecks": 306,
+  "independentFrameDifferenceCounters": 72,
+  "maxMAEDifference": 5.551115123125783e-17,
+  "maxChangedFractionDifference": 0,
+  "maxForegroundRecallDifference": 0,
+  "frameCounterMismatches": 0,
+  "controlRGBEqualFrames": 24,
+  "missingForegroundMobile4Join": {
+    "reference": 4936,
+    "v85": {
+      "inside": 183,
+      "outside": 3464
+    },
+    "initial": {
+      "inside": 156,
+      "outside": 3192
+    },
+    "closing": {
+      "inside": 126,
+      "outside": 2193
+    },
+    "method": "Independent modal RGB bin centroid, distance >=24, classify missing reference foreground pixels by measured Join rectangle; unchanged whole ROI"
+  },
+  "alignedCentralCrop": {
+    "size": [
+      38,
+      20
+    ],
+    "chromium": {
+      "desktop": {
+        "mae": 0.10404196766425869,
+        "inkIoU": 0.5660377358490566
+      },
+      "mobile": {
+        "mae": 0.10400584795321638,
+        "inkIoU": 0.5632911392405063
+      }
+    },
+    "firefox": {
+      "desktop": {
+        "mae": 0.10319401444788441,
+        "inkIoU": 0.5526315789473685
+      },
+      "mobile": {
+        "mae": 0.10295837633298933,
+        "inkIoU": 0.5562913907284768
+      }
+    },
+    "webkit": {
+      "desktop": {
+        "mae": 0.10319401444788441,
+        "inkIoU": 0.5526315789473685
+      },
+      "mobile": {
+        "mae": 0.10295837633298933,
+        "inkIoU": 0.5562913907284768
+      }
+    },
+    "note": "Relative button-centered crops using rounded local DOM x; three Linux headless browser engines, not independent OS samples. All chromatic counts zero versus original199; light core counts closer does not imply matching glyphs."
+  },
+  "mobileCopy": {
+    "frozenMAE": 0.047122240896358546,
+    "closingMAE": 0.04762274509803922,
+    "frozenChanged": 0.0904,
+    "closingChanged": 0.11997142857142858,
+    "closingSSIM": 0.8314961475930156,
+    "iconsEdgeRecall": 0.6576855123674912,
+    "iconsBBoxError": 0
+  },
+  "contextGeometry": {
+    "card": [
+      24,
+      -179.703125,
+      342,
+      342
+    ],
+    "chain": [
+      24,
+      372.296875,
+      342,
+      342
+    ],
+    "originalChainVisualTop": 377,
+    "heading": [
+      24,
+      182.296875,
+      342,
+      28
+    ],
+    "copy": [
+      24,
+      218.296875,
+      290,
+      66
+    ]
+  },
+  "note": "Pillow/NumPy independently verified PNG SHA-256 and decoded dimensions, RGB MAE, exact changed fraction and foreground recall over both V87 reports; exact RGB frame-difference counts matched all 72 evaluation rows. No independent original continuous motion or AA implementation established."
+}

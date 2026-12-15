@@ -1,0 +1,23 @@
+{
+  "historicalEvidence": "PASS_359_PNG",
+  "initialEvidence": "PASS_44_PNG",
+  "closingEvidence": "PASS_38_PNG",
+  "independentRGB": "PASS_306_ROI_72_COUNTERS",
+  "controlFrozenRGB": "PASS_12_OF_12_BOTH_RUNS",
+  "controlROI": "PASS_51_OF_51_BOTH_RUNS",
+  "geometry": "PASS_192_OF_192",
+  "protectedGeometry": "PASS_168_OF_168",
+  "rasterDiagnostics": "PASS_6_OBSERVATIONS_3_HEADLESS_ENGINES",
+  "originalAntialiasing": "HOLD_199_ORIGINAL_VS_0_LOCAL",
+  "desktopJoinRecall": "PASS_NONREGRESSION_3_OF_3_EXPERIMENT_ONLY",
+  "mobile4Context": "PARTIAL_2193_MISSING_FOREGROUND_OUTSIDE_BUTTON",
+  "contextJoin": "REJECT_5_FROZEN_ROI_1_V85_HEADER",
+  "headerPreservation": "FAIL_1_OF_12_V85_HEADER",
+  "mobileCopy": "REJECT_MAE_AND_EXACT_RGB",
+  "mobilePreservation": "PASS_3_OF_3_V85_EXPERIMENT_ONLY",
+  "introIconsBBox": "PASS_0PX_EXPERIMENT_ONLY",
+  "inkSpillCause": "PASS_LOCAL_18_OF_18_NO_GATE_RELAXATION",
+  "continuousMotion": "HOLD",
+  "absoluteParity": "NOT_ACCEPTED_50_FAIL_1_HOLD_CONTROL",
+  "deployment": "NOT_RUN"
+}
