@@ -1,8 +1,8 @@
 {
   "baselineV4": "PASS",
-  "flipLift": "PASS_AST_FIXTURES",
+  "flipLift": "PASS_AST_SAMPLED_AND_LOCAL_DIFFERENTIAL",
   "cardPose": "PARTIAL_LEXICAL_NOT_RUNTIME",
-  "restBounds": "PARTIAL_EIGHT_CORNER_SUBPROBLEM",
+  "restBounds": "PARTIAL_LOCAL_EIGHT_CORNER_PROJECTION_PASS",
   "reframe": "HOLD",
   "applyPoses": "HOLD",
   "flipCard": "PARTIAL_STATIC",
@@ -12,12 +12,15 @@
   "tapScreen": "PARTIAL_STATIC_GUARD",
   "showScreen": "PARTIAL_STATIC_GUARD",
   "phoneStateMachine": "HOLD",
-  "dynamicTimeline": "PARTIAL_10_EXPRESSIONS_21_RECEIVERS_HOLD",
+  "dynamicTimeline": "PARTIAL_10_PARAMETERIZED_EXPRESSIONS_PASS_21_RECEIVERS_HOLD",
   "cardRoom": "HOLD_V4_METADATA_ONLY",
   "slotShiftPct": "HOLD",
   "wireScrub": "HOLD_V4_METADATA_ONLY",
   "runtime": "HOLD",
   "pixelParity": "NOT_TESTED",
   "sourceMaps": "HOLD",
-  "deployment": "NOT_RUN"
+  "deployment": "NOT_RUN",
+  "phoneGuardSubset": "PASS_STATIC_LOCAL_134_CASES_PER_VIEWPORT",
+  "frozenFixtures": "PASS_SHA256",
+  "localCI": "PASS"
 }

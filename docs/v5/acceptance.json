@@ -1,0 +1,65 @@
+{
+  "run": 49495566663,
+  "job": 152372575613,
+  "codeCommit": "81c4476440ad317df350ef2c9af2612a1c624899",
+  "tests": {
+    "nodeV1": 3,
+    "nodeV2": 7,
+    "nodeV3": 6,
+    "nodeV4": 11,
+    "nodeV5": 4,
+    "python": 4,
+    "browser": 11,
+    "total": 46,
+    "failed": 0
+  },
+  "buildSeconds": 2.25,
+  "browserSeconds": 7.3,
+  "comparisons": [
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "report": {
+        "flipChecks": 678,
+        "flipMax": 5.850875339774575e-14,
+        "phoneChecks": 134,
+        "phoneMismatch": 0,
+        "timelineChecks": 180,
+        "timelineMismatch": 0,
+        "timingMax": 4.440892098500626e-16,
+        "boundsChecks": 108,
+        "boundsMax": 8.881784197001252e-16
+      }
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "report": {
+        "flipChecks": 678,
+        "flipMax": 5.850875339774575e-14,
+        "phoneChecks": 134,
+        "phoneMismatch": 0,
+        "timelineChecks": 180,
+        "timelineMismatch": 0,
+        "timingMax": 4.440892098500626e-16,
+        "boundsChecks": 108,
+        "boundsMax": 8.881784197001252e-16
+      }
+    }
+  ],
+  "totals": {
+    "flip": 1356,
+    "phoneGuard": 268,
+    "timeline": 360,
+    "bounds": 216,
+    "all": 2200
+  },
+  "historicalV3V4": 5958,
+  "combined": 8158,
+  "originalLiveRuntimeComparisons": 0,
+  "originalPixelComparisons": 0
+}
