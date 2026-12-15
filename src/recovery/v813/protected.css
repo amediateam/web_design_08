@@ -1,0 +1,9 @@
+/* Exact reproduction of archived Text812, only in explicit measured mobile recovery mode.
+   These are independent CSS approximations. Absolute visual parity is not accepted. */
+.v813-protected.v89-context .v87-card-art{background:linear-gradient(160deg,#f2f3f6,#fbd5d6)}
+.v813-protected.v89-context .v87-card-art div{transform:skewY(10deg);left:60.5px;width:226.5px;top:116px;background:linear-gradient(102deg,#add3b3 0%,#e7bfbf 64%,#e8b6ba 100%)}
+.v813-protected.v89-context .v87-benefits article:nth-child(2) h3{letter-spacing:-1.2px}
+.v813-protected.v89-context .v87-benefits article:nth-child(2) p{font-size:15.8px;letter-spacing:-.04px;color:#353535;transform:scaleX(.982);transform-origin:left center}
+.v813-protected.v89-context .v87-benefits article:nth-child(1) h3{position:relative;left:-1px}
+.v813-protected.v89-context .v87-benefits article:nth-child(1) p{left:2px}
+.v813-protected.v89-context .v84-intro p span{letter-spacing:.15px;color:transparent;background-image:linear-gradient(90deg,#707070,#f8f8f8 94%);position:relative;left:1px}

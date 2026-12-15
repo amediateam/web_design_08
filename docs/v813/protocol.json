@@ -1,0 +1,70 @@
+{
+  "baseline": "9bd21d095f503c6dffb424a6890eeddc724ab4a0",
+  "priorRun": 49563462195,
+  "artifact": 16893046748,
+  "reportSHA256": "26984cdf2a70087ad04016c107de7f61f32c9fef31be495fec670a0b80ef0c4d",
+  "text812": {
+    "roi": "49/51",
+    "header": "12/12",
+    "mobile": "3/3"
+  },
+  "lineDiagnostics": {
+    "benefits": {
+      "originalInkBounds": [
+        [
+          25,
+          335
+        ],
+        [
+          24,
+          300
+        ],
+        [
+          24,
+          244
+        ],
+        [
+          24,
+          199
+        ]
+      ],
+      "text812": [
+        [
+          24,
+          335
+        ],
+        [
+          26,
+          309
+        ],
+        [
+          26,
+          242
+        ],
+        [
+          26,
+          194
+        ]
+      ],
+      "threshold": "max RGB <220, inclusive"
+    },
+    "intro": {
+      "firstChanged": 3175,
+      "secondChanged": 1021,
+      "firstOriginalInk": [
+        31,
+        424,
+        358,
+        446
+      ],
+      "firstCandidateInk": [
+        30,
+        423,
+        356,
+        446
+      ],
+      "threshold": "max RGB <220, inclusive"
+    }
+  },
+  "experiment": "Six fixed tracking/placement presets per copy, select fewest protected metric failures then target failures then exact changed fraction then MAE. One archived original frame per copy, independent holdout unavailable. Full 51 ROI and 49 successful Text812 metrics protected; reproduce all 12 base frames exactly; notice rows exact. No removal, no original requests."
+}

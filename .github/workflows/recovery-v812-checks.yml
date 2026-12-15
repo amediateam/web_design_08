@@ -1,7 +1,5 @@
 name: TARA V8 optical edge and text isolation
 on:
-  push:
-    branches: [recovery/production-audit]
   workflow_dispatch:
 permissions:
   contents: read

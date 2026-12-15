@@ -19,6 +19,7 @@ import '../v88/integration.css'
 import {isolationV89,profileV89} from '../v89/profile'
 import {ChainMedia,MeasuredBenefits} from '../v89/Components'
 import '../v89/mobile.css'
+import '../v813/protected.css'
 // A bounded interpolation between observed endpoints, not reconstructed source animation.
 export const benefitsShift=(scroll:number,mobile:boolean)=>{const [a,b]=mobile?[7051,10576]:[12878,17170];return -24*Math.max(0,Math.min(1,(scroll-a)/(b-a)))}
 const size=()=>({width:window.innerWidth,height:window.innerHeight})
@@ -37,7 +38,7 @@ export default function VisualLab(){
  const semanticTech=semantic==='join'||semantic==='join-white'||flags.join
  const semanticMobile=semantic==='mobile-colors'||semantic==='mobile-copy'||flags.story
  const d=p.sections,y=(n:number)=>n*sy,rect=(r:{x:number;y:number;w:number;h:number})=>({left:r.x*sx,top:y(r.y),width:r.w*sx,height:y(r.h)})
- return <main className={'v7-layout '+(mobile?'v7-mobile':'v7-desktop')+(semantic==='control'?'':' v85-'+semantic)+(flags.join?' v88-join':'')+(flags.story?' v85-mobile-copy':'')+(flags.context||isolated.context?' v88-context':'')+(isolated.chain?' v89-chain':'')+(isolated.context?' v89-context':'')+(isolated.copy?' v89-copy':'')} style={{height:y(p.scrollHeight),background:TOKENS.background,color:TOKENS.ink}} data-profile={exact?'measured':'extrapolated'}>
+ return <main className={'v7-layout '+(mobile?'v7-mobile':'v7-desktop')+(semantic==='control'?'':' v85-'+semantic)+(flags.join?' v88-join':'')+(flags.story?' v85-mobile-copy':'')+(flags.context||isolated.context?' v88-context':'')+(isolated.chain?' v89-chain':'')+(isolated.context?' v89-context':'')+(isolated.copy?' v89-copy':'')+(trial==='protected813'&&exact&&mobile?' v813-protected':'')} style={{height:y(p.scrollHeight),background:TOKENS.background,color:TOKENS.ink}} data-profile={exact?'measured':'extrapolated'}>
  {mode==='header'?<HeaderExperiment scroll={scroll} mobile={mobile}/>:<header className="v7-header">{content==='tech-mark'||semanticTech?<OpticalMark/>:<IsolationWordmark mode={isolation}/>}{semanticTech?<SemanticJoin scroll={scroll/sy} mobile={mobile}/>:<button type="button" onClick={()=>setWire(!wire)}>{wire?'Stop fixture':'Motion fixture'}</button>}</header>}
  <div className="v7-hero-stage" style={{height:y(p.heroRelease+p.height)}}>
   <section id="hero-story" className="v7-hero" style={{height:viewport.height}}>
