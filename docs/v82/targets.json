@@ -1,0 +1,51 @@
+{
+  "sourceArtifact": 16870729469,
+  "sourceExperimentsSHA256": "635698e619d20c5bf5079aba8bdcf35ce5e0a98c7b320c32ad3cadfe9af4386f",
+  "targets": [
+    {
+      "id": "desktop-0-header",
+      "source": "header"
+    },
+    {
+      "id": "desktop-1-header",
+      "source": "header"
+    },
+    {
+      "id": "desktop-2-header",
+      "source": "header"
+    },
+    {
+      "id": "desktop-3-header",
+      "source": "header"
+    },
+    {
+      "id": "desktop-4-header",
+      "source": "header"
+    },
+    {
+      "id": "mobile-0-header",
+      "source": "header"
+    },
+    {
+      "id": "mobile-1-header",
+      "source": "header"
+    },
+    {
+      "id": "mobile-2-header",
+      "source": "header"
+    },
+    {
+      "id": "mobile-3-header",
+      "source": "header"
+    },
+    {
+      "id": "mobile-5-header",
+      "source": "header"
+    },
+    {
+      "id": "mobile-0-hero-typography",
+      "source": "hero"
+    }
+  ],
+  "protocol": "Fixed original ROI coordinates; no checkpoint-specific selection. Isolate only wordmark or mobile heading, keep CTA, paragraph, other DOM geometry unchanged; compare all 51 to frozen V8. Strict component parity remains separate."
+}

@@ -204,5 +204,24 @@
   "independentAudit": "docs/v81/independent-audit.json",
   "status": "PASS_CONTROL_AND_SAMPLED_GEOMETRY_ONLY",
   "fullVisualAcceptance": "NOT_ACCEPTED",
-  "finalGate": "PENDING_REPEAT_CI"
+  "finalGate": "PASS_REPEAT_CI",
+  "closing": {
+    "run": 49527937199,
+    "job": 152484301294,
+    "commit": "f3fd6f04085292e32d1635d9266cba729f4b2801",
+    "artifact": 16870729469,
+    "archiveSHA256": "bc8ea9ea72b8b0dc213e97ac20271c31068beaa2c73f213b1081c18616aa657e",
+    "screenshots": 60,
+    "comparisons": 255,
+    "reveal": 12,
+    "revealMax": 0.01470947265625,
+    "geometry": 192,
+    "geometryMax": 0.625,
+    "protected": 168,
+    "intermediate": 6,
+    "acceptedMode": "control",
+    "semanticComponentsAccepted": 0,
+    "buildSeconds": 1.82,
+    "browserSeconds": 10.2
+  }
 }

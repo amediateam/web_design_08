@@ -11,6 +11,6 @@
   "phoneCard": "REJECT_REGRESSION_6",
   "accounts": "REJECT_REGRESSION_4",
   "absoluteParity": "NOT_ACCEPTED_50_FAIL_1_HOLD",
-  "finalGate": "PENDING_REPEAT_CI",
+  "finalGate": "PASS_REPEAT_CI",
   "deployment": "NOT_RUN"
 }

@@ -1,0 +1,7 @@
+/* Single-element experiments, no screenshot pixels, no scroll-phase-specific rules. */
+.v7-header .v82-mark{display:block;font-size:30px;line-height:30px;letter-spacing:-1.8px;font-weight:800;color:#0a0a0a;transform-origin:left center}
+.v7-header .v82-mark.mark-wide{transform:scaleX(1.12)}
+/* Preserve the three-line control's 162px block height and therefore its following paragraph. */
+.v7-mobile .v7-copy h1.v82-title{min-height:3em;text-align:center}
+.v82-title-ink{display:block;font-size:1em;font-weight:700;line-height:1;letter-spacing:inherit;color:#0a0a0a;transform-origin:center top}
+.v82-title-ink.title-wide{transform:scaleX(1.13)}
