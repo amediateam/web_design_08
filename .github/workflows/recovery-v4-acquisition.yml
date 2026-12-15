@@ -1,0 +1,30 @@
+name: TARA V4 bounded oracle acquisition
+on:
+  push:
+    branches: [recovery/production-audit]
+    paths:
+      - '.github/workflows/recovery-v4-acquisition.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  oracle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-audit --no-fund
+      - run: npm run test:v4
+      - run: npm run audit:v4
+      - name: Lockfile export
+        run: node -e 'const s=require("fs").readFileSync("package-lock.json","utf8"); for(let i=0;i<s.length;i+=2000)console.log("LOCK_CHUNK "+i+" "+JSON.stringify(s.slice(i,i+2000))); console.log("LOCK_SHA "+require("crypto").createHash("sha256").update(s).digest("hex")+" "+s.length)'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tara-v4-oracle
+          path: |
+            recovery-output/v4-oracle.json
+            package-lock.json
+          retention-days: 14

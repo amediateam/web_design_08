@@ -1,7 +1,5 @@
 name: TARA V2 Architecture Evidence
 on:
-  push:
-    branches: [recovery/production-audit]
   workflow_dispatch:
 permissions:
   contents: read

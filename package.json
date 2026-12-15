@@ -13,7 +13,9 @@
     "test:v2": "node --test tests/v2/*.test.mjs",
     "test:browser": "playwright test",
     "audit:v3": "node scripts/v3/acquire.mjs",
-    "test:v3": "node --test tests/v3/*.test.mjs"
+    "test:v3": "node --test tests/v3/*.test.mjs",
+    "test:v4": "node --test tests/v4/*.test.mjs",
+    "audit:v4": "node scripts/v4/acquire.mjs"
   },
   "dependencies": {
     "react": "^19.1.1",
