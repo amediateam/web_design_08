@@ -1,0 +1,553 @@
+{
+  "run": 49553504955,
+  "commit": "0ce864f4a33e6f0eac2b30c5d3f30158c621cf51",
+  "artifact": 16886710026,
+  "archiveSHA256": "25e01ccf952f50cd0dbd971d16e8ad469c2f9a5c93cc2d55adec579b48c88e69",
+  "content": {
+    "sha256": "97c6cad7674366a348c3275b99513429ac2b69249499294ff8c702945fc3dfe4",
+    "summary": {
+      "screenshots": 38,
+      "regionalComparisons": 153,
+      "semanticComponentsAccepted": 0
+    },
+    "diagnostics": [],
+    "selected": {
+      "join": {
+        "id": "j7",
+        "css": ".v7-header .v85-join-action{font-size:13.5px;letter-spacing:.25px;line-height:26px;color:#f0f0f0}",
+        "failures": 1,
+        "mae": 0.010015375982042649,
+        "changed": 0.03161111111111111
+      },
+      "copy": {
+        "id": "copy-isolated",
+        "css": ".v85-mobile-copy .v84-intro p{top:418px;letter-spacing:0px}.v85-mobile-copy .v84-intro p span{background-image:linear-gradient(90deg,#777,#f8f8f8 75%)}"
+      }
+    },
+    "calibration": [],
+    "ink": {
+      "geometrySame": true,
+      "controlRGB": 0,
+      "changedPriorSpill": 18,
+      "count": 11948,
+      "outside": 18,
+      "bbox": [
+        25,
+        210,
+        277,
+        368
+      ]
+    },
+    "reports": [
+      {
+        "mode": "control",
+        "summary": {
+          "regressions": 0,
+          "improved": 0,
+          "boundaryFailures": 0,
+          "v84HeaderRegressions": 0,
+          "headerImprovements": 0,
+          "v85MobileRegressions": 0,
+          "pixelProxyPass": 0
+        },
+        "decision": "PASS_CONTROL",
+        "headerPreservation": [],
+        "mobilePreservation": [],
+        "regressed": [],
+        "improved": [],
+        "boundaryFailures": [],
+        "targetMetrics": [
+          {
+            "id": "desktop-5-header",
+            "ssim": 0.5765679149482076,
+            "bbox": 31,
+            "recall": 0.1543172075933864
+          },
+          {
+            "id": "desktop-5-join",
+            "ssim": 0.8986744500614746,
+            "bbox": 22,
+            "recall": 0.9652366863905325
+          },
+          {
+            "id": "mobile-0-hero-typography",
+            "ssim": 0.4523284819005061,
+            "bbox": 97,
+            "recall": 0.2382035247299602
+          },
+          {
+            "id": "mobile-0-hero-cta",
+            "ssim": 0.47009603363722,
+            "bbox": 89,
+            "recall": 0.0878594249201278
+          },
+          {
+            "id": "mobile-1-intro-icons",
+            "ssim": 0.5715118663257277,
+            "bbox": 28,
+            "recall": 0.2273627031257193
+          },
+          {
+            "id": "mobile-1-intro-copy",
+            "ssim": 0.7394038687208718,
+            "bbox": null,
+            "recall": 0
+          }
+        ]
+      },
+      {
+        "mode": "join",
+        "summary": {
+          "regressions": 7,
+          "improved": 17,
+          "boundaryFailures": 0,
+          "v84HeaderRegressions": 1,
+          "headerImprovements": 11,
+          "v85MobileRegressions": 0,
+          "pixelProxyPass": 0
+        },
+        "decision": "REJECT",
+        "headerPreservation": [
+          {
+            "id": "desktop-0-header",
+            "againstV84": [],
+            "againstV8": [],
+            "improved": true
+          },
+          {
+            "id": "desktop-1-header",
+            "againstV84": [],
+            "againstV8": [],
+            "improved": true
+          },
+          {
+            "id": "desktop-2-header",
+            "againstV84": [],
+            "againstV8": [],
+            "improved": true
+          },
+          {
+            "id": "desktop-3-header",
+            "againstV84": [],
+            "againstV8": [],
+            "improved": true
+          },
+          {
+            "id": "desktop-4-header",
+            "againstV84": [],
+            "againstV8": [],
+            "improved": true
+          },
+          {
+            "id": "desktop-5-header",
+            "againstV84": [],
+            "againstV8": [],
+            "improved": true
+          },
+          {
+            "id": "mobile-0-header",
+            "againstV84": [],
+            "againstV8": [],
+            "improved": true
+          },
+          {
+            "id": "mobile-1-header",
+            "againstV84": [],
+            "againstV8": [],
+            "improved": true
+          },
+          {
+            "id": "mobile-2-header",
+            "againstV84": [],
+            "againstV8": [],
+            "improved": true
+          },
+          {
+            "id": "mobile-3-header",
+            "againstV84": [],
+            "againstV8": [],
+            "improved": true
+          },
+          {
+            "id": "mobile-4-header",
+            "againstV84": [
+              "ssim",
+              "mae",
+              "foregroundMAE",
+              "fg.precision",
+              "edge.precision"
+            ],
+            "againstV8": [
+              "ssim",
+              "mae",
+              "fg.precision",
+              "edge.precision"
+            ],
+            "improved": false
+          },
+          {
+            "id": "mobile-5-header",
+            "againstV84": [],
+            "againstV8": [],
+            "improved": true
+          }
+        ],
+        "mobilePreservation": [],
+        "regressed": [
+          {
+            "id": "desktop-1-join",
+            "metrics": [
+              "fg.recall"
+            ]
+          },
+          {
+            "id": "desktop-4-join",
+            "metrics": [
+              "fg.recall"
+            ]
+          },
+          {
+            "id": "desktop-5-join",
+            "metrics": [
+              "fg.recall"
+            ]
+          },
+          {
+            "id": "mobile-4-header",
+            "metrics": [
+              "ssim",
+              "mae",
+              "fg.precision",
+              "edge.precision"
+            ]
+          },
+          {
+            "id": "mobile-4-join",
+            "metrics": [
+              "fg.recall",
+              "edge.precision"
+            ]
+          },
+          {
+            "id": "mobile-4-benefits-copy",
+            "metrics": [
+              "ssim",
+              "mae",
+              "changedPixelFraction"
+            ]
+          },
+          {
+            "id": "mobile-4-chain-media",
+            "metrics": [
+              "ssim",
+              "mae",
+              "changedPixelFraction"
+            ]
+          }
+        ],
+        "improved": [
+          "desktop-0-header",
+          "desktop-1-header",
+          "desktop-2-header",
+          "desktop-2-join",
+          "desktop-3-header",
+          "desktop-3-join",
+          "desktop-4-header",
+          "desktop-5-header",
+          "mobile-0-header",
+          "mobile-1-header",
+          "mobile-1-join",
+          "mobile-2-header",
+          "mobile-2-join",
+          "mobile-3-header",
+          "mobile-3-join",
+          "mobile-5-header",
+          "mobile-5-join"
+        ],
+        "boundaryFailures": [],
+        "targetMetrics": [
+          {
+            "id": "desktop-5-header",
+            "ssim": 0.8148651522887129,
+            "bbox": 1,
+            "recall": 0.6197183098591549
+          },
+          {
+            "id": "desktop-5-join",
+            "ssim": 0.9328095630749568,
+            "bbox": 20,
+            "recall": 0.9526627218934911
+          },
+          {
+            "id": "mobile-0-hero-typography",
+            "ssim": 0.4523284819005061,
+            "bbox": 97,
+            "recall": 0.2382035247299602
+          },
+          {
+            "id": "mobile-0-hero-cta",
+            "ssim": 0.47009603363722,
+            "bbox": 89,
+            "recall": 0.0878594249201278
+          },
+          {
+            "id": "mobile-1-intro-icons",
+            "ssim": 0.5715118663257277,
+            "bbox": 28,
+            "recall": 0.2273627031257193
+          },
+          {
+            "id": "mobile-1-intro-copy",
+            "ssim": 0.7394038687208718,
+            "bbox": null,
+            "recall": 0
+          }
+        ]
+      },
+      {
+        "mode": "mobile-copy",
+        "summary": {
+          "regressions": 1,
+          "improved": 3,
+          "boundaryFailures": 0,
+          "v84HeaderRegressions": 0,
+          "headerImprovements": 0,
+          "v85MobileRegressions": 1,
+          "pixelProxyPass": 0
+        },
+        "decision": "REJECT",
+        "headerPreservation": [],
+        "mobilePreservation": [
+          {
+            "id": "mobile-0-hero-typography",
+            "againstV85": [],
+            "againstV8": []
+          },
+          {
+            "id": "mobile-0-hero-cta",
+            "againstV85": [],
+            "againstV8": []
+          },
+          {
+            "id": "mobile-1-intro-icons",
+            "againstV85": [
+              "edge.recall"
+            ],
+            "againstV8": []
+          }
+        ],
+        "regressed": [
+          {
+            "id": "mobile-1-intro-copy",
+            "metrics": [
+              "changedPixelFraction"
+            ]
+          }
+        ],
+        "improved": [
+          "mobile-0-hero-typography",
+          "mobile-0-hero-cta",
+          "mobile-1-intro-icons"
+        ],
+        "boundaryFailures": [],
+        "targetMetrics": [
+          {
+            "id": "desktop-5-header",
+            "ssim": 0.5765679149482076,
+            "bbox": 31,
+            "recall": 0.1543172075933864
+          },
+          {
+            "id": "desktop-5-join",
+            "ssim": 0.8986744500614746,
+            "bbox": 22,
+            "recall": 0.9652366863905325
+          },
+          {
+            "id": "mobile-0-hero-typography",
+            "ssim": 0.5855821013212553,
+            "bbox": 5,
+            "recall": 0.631771298627467
+          },
+          {
+            "id": "mobile-0-hero-cta",
+            "ssim": 0.8064491452395348,
+            "bbox": 0,
+            "recall": 0.8889776357827476
+          },
+          {
+            "id": "mobile-1-intro-icons",
+            "ssim": 0.9493460182194827,
+            "bbox": 0,
+            "recall": 0.9947521060626985
+          },
+          {
+            "id": "mobile-1-intro-copy",
+            "ssim": 0.8674210253771364,
+            "bbox": 3,
+            "recall": 0.6674041297935103
+          }
+        ]
+      }
+    ]
+  },
+  "raster": [
+    {
+      "engine": "chromium",
+      "version": "160.0.8195.19",
+      "label": "desktop",
+      "rect": {
+        "x": 1281.203125,
+        "y": 20,
+        "width": 58,
+        "height": 26
+      },
+      "ink": {
+        "count": 132,
+        "bbox": [
+          15,
+          7,
+          43,
+          18
+        ],
+        "dark": 1157,
+        "chromatic": 0,
+        "maxSpread": 0
+      },
+      "sha256": "1a1a034ff455609b715295782ab7d364c1c02134f0790880c155511f0dd42e47",
+      "path": "recovery-output/v87/raster-chromium-desktop.png"
+    },
+    {
+      "engine": "chromium",
+      "version": "160.0.8195.19",
+      "label": "mobile",
+      "rect": {
+        "x": 308,
+        "y": 20,
+        "width": 58,
+        "height": 26
+      },
+      "ink": {
+        "count": 130,
+        "bbox": [
+          15,
+          7,
+          43,
+          18
+        ],
+        "dark": 1160,
+        "chromatic": 0,
+        "maxSpread": 0
+      },
+      "sha256": "60d68fb84522f091908c701ec6cae64aca8f54f3d5a8de017b9d1ab0847947b3",
+      "path": "recovery-output/v87/raster-chromium-mobile.png"
+    },
+    {
+      "engine": "firefox",
+      "version": "162.0",
+      "label": "desktop",
+      "rect": {
+        "x": 1281.199951171875,
+        "y": 20,
+        "width": 58,
+        "height": 26
+      },
+      "ink": {
+        "count": 119,
+        "bbox": [
+          15,
+          7,
+          43,
+          18
+        ],
+        "dark": 1159,
+        "chromatic": 0,
+        "maxSpread": 0
+      },
+      "sha256": "332340d7b6c350008f615d3c284ad6393e40f6f9e57759dc9cb6008f1025b0fd",
+      "path": "recovery-output/v87/raster-firefox-desktop.png"
+    },
+    {
+      "engine": "firefox",
+      "version": "162.0",
+      "label": "mobile",
+      "rect": {
+        "x": 308,
+        "y": 20,
+        "width": 58,
+        "height": 26
+      },
+      "ink": {
+        "count": 118,
+        "bbox": [
+          15,
+          7,
+          42,
+          18
+        ],
+        "dark": 1161,
+        "chromatic": 0,
+        "maxSpread": 0
+      },
+      "sha256": "db29465491e329e79dc08249ac96addbe4a2184040a7dd7bfd3edddce18629fe",
+      "path": "recovery-output/v87/raster-firefox-mobile.png"
+    },
+    {
+      "engine": "webkit",
+      "version": "27.2",
+      "label": "desktop",
+      "rect": {
+        "x": 1281.203125,
+        "y": 20,
+        "width": 58,
+        "height": 26
+      },
+      "ink": {
+        "count": 119,
+        "bbox": [
+          15,
+          7,
+          43,
+          18
+        ],
+        "dark": 1160,
+        "chromatic": 0,
+        "maxSpread": 0
+      },
+      "sha256": "0c09babdf6040c91b8c8d60947c0a8400aad89d5e2de0b9d644497081445d415",
+      "path": "recovery-output/v87/raster-webkit-desktop.png"
+    },
+    {
+      "engine": "webkit",
+      "version": "27.2",
+      "label": "mobile",
+      "rect": {
+        "x": 308,
+        "y": 20,
+        "width": 58,
+        "height": 26
+      },
+      "ink": {
+        "count": 118,
+        "bbox": [
+          15,
+          7,
+          42,
+          18
+        ],
+        "dark": 1162,
+        "chromatic": 0,
+        "maxSpread": 0
+      },
+      "sha256": "7f70deec98655f9eeb3adef995fbb774b10714fc879fdb5e3245a9c6f5655e1f",
+      "path": "recovery-output/v87/raster-webkit-mobile.png"
+    }
+  ],
+  "decision": "REJECT_BOTH_INITIAL_CANDIDATES",
+  "observedDefects": {
+    "cardContext": "Section y=-1046, local content top690; original visible card-art top matches fourth canvas y=-179.703125, proposed corrected offset866.296875. Initial candidate displayed heading at top instead of card.",
+    "joinDesktop": "Original observed dark button left1282, local DOM1281.203125; proposed right inset100px.",
+    "intro": "V87 first-line displacement causes V85 edge recall regression; proposed second-line-only experiment starting from V85."
+  },
+  "verifiedScreens": 44
+}

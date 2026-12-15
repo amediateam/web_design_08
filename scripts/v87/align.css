@@ -1,0 +1,10 @@
+/* Archived frame: Benefits section y=-1046, visible card art y=-179.703125.
+   Correct document offset = 866.296875. Content remains document-anchored. */
+.v87-benefits{top:866.296875px}
+.v87-benefits p{max-width:290px}
+.v87-benefits h3{letter-spacing:0}
+.v87-card-art{background:linear-gradient(155deg,#f5e8ea,#fbd4d5)}
+.v87-card-art div{top:116px;left:61px;background:linear-gradient(110deg,#b6d2b7,#e4adb6)}
+.v87-chain-art{background:linear-gradient(#eef1f5,#e6f3e9)}
+/* Correct measured desktop inset 100px instead of 7vw (=100.8px). */
+.v7-desktop .v7-header .v85-join-action{position:absolute;right:100px;top:20px}

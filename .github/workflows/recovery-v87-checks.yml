@@ -40,7 +40,7 @@ jobs:
       - run: node --test tests/v86/*.test.mjs
       - run: python3 -m unittest discover -s scripts -p 'test_*.py'
       - run: npm run build
-      - run: npx playwright install --with-deps chromium firefox webkit
+      - run: npx playwright install chromium
       - run: npm run test:browser
       - uses: actions/download-artifact@v4
         with:
@@ -96,20 +96,25 @@ jobs:
           run-id: 49539303365
           github-token: ${{ github.token }}
           path: glyph-v86
+      - uses: actions/download-artifact@v4
+        with:
+          name: tara-v87-context-evidence
+          run-id: 49553504955
+          github-token: ${{ github.token }}
+          path: context-v87
       - run: |
           npm run preview -- --port 4173 --strictPort > /tmp/preview.log 2>&1 &
           for i in $(seq 1 20); do curl -fsS http://127.0.0.1:4173/ > /dev/null && break; sleep 1; done
           node scripts/v7/candidate.mjs
           node scripts/v8/run.mjs
           node scripts/v8/geometry.mjs
-          node scripts/v87/check.mjs
-          node scripts/v87/raster.mjs
+          node scripts/v87/final.mjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: tara-v87-context-evidence
+          name: tara-v87-final-evidence
           path: |
             recovery-output/candidate/
             recovery-output/v8/
-            recovery-output/v87/
+            recovery-output/v87-final/
           retention-days: 14
