@@ -1,0 +1,7 @@
+import test from 'node:test'
+import assert from 'node:assert/strict'
+import {prepare,vectorSamples} from '../../scripts/v4/vector-oracle.mjs'
+test('vector operations restricted to explicit fixtures',()=>{const p=prepare('const tmp=new THREE.Vector3(); const P={omega:4,zeta:0.5}; function spring(x,v,target,dt){v.addScaledVector(tmp.copy(target).sub(x),P.omega*P.omega*dt);v.multiplyScalar(Math.max(0,1-2*P.zeta*P.omega*dt));x.addScaledVector(v,dt)}');const r=p.execute('spring',{args:[[0,0,0],[0,0,0],[1,0,0],0.1]});assert.ok(Math.abs(r.args[0][0]-0.096)<1e-12);assert.deepEqual(r.captures,['tmp','P'])})
+test('camera fixture direction and null branch',()=>{const p=prepare('const tmp=new THREE.Vector3();function phonePush(distance){if(!camera)return {x:0,y:0,z:0};camera.getWorldDirection(tmp);return {x:tmp.x*distance,y:tmp.y*distance,z:tmp.z*distance}}');assert.equal(p.execute('phonePush',{args:[2],camera:{position:[0,0,5]}}).result.z,-2);assert.equal(p.execute('phonePush',{args:[2],camera:null}).result.z,0)})
+test('unsupported vector method rejected',()=>{const p=prepare('function spring(x,v,target,dt){x.constructor()}');assert.throws(()=>p.execute('spring',{args:[[0,0,0],[0,0,0],[1,0,0],0.1]}),/unsupported method/)})
+test('unsupported ambient external dependency rejected',()=>{const p=prepare('function spring(x,v,target,dt){v.addScaledVector(target,window.secret)}');assert.throws(()=>p.execute('spring',{args:[[0,0,0],[0,0,0],[1,0,0],0.1]}),/unsupported external/)})

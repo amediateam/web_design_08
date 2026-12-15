@@ -16,11 +16,11 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: npm install --no-audit --no-fund
+      - run: npm ci --no-audit --no-fund
       - run: npm run test:v4
       - run: npm run audit:v4
-      - name: Lockfile export
-        run: node -e 'const s=require("fs").readFileSync("package-lock.json","utf8"); for(let i=0;i<s.length;i+=2000)console.log("LOCK_CHUNK "+i+" "+JSON.stringify(s.slice(i,i+2000))); console.log("LOCK_SHA "+require("crypto").createHash("sha256").update(s).digest("hex")+" "+s.length)'
+      - name: Lockfile integrity
+        run: echo 'a805ecec0b972a4ffecec2001a17ef2a897279f0b6ffae2c0fc31e1fecace6e2  package-lock.json' | sha256sum -c -
       - uses: actions/upload-artifact@v4
         with:
           name: tara-v4-oracle

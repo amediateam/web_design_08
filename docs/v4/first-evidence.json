@@ -1,0 +1,39 @@
+{
+  "run": 49490698297,
+  "artifact": 16855352614,
+  "commit": "90c12f28ac6fc1d59a6425bde9a872c135d6c831",
+  "archiveSha256": "8c01b5dfceef20e59b0dd5523a4bbcb78c2a62e21e26268e7c35a342fb51fc33",
+  "html": {
+    "status": 200,
+    "bytes": 304061,
+    "sha256": "e8fac4f7814c5d3389610390b0d3a4691176776683aba78fdc5bccde672d100a"
+  },
+  "module": {
+    "bytes": 165259,
+    "sha256": "dcb96b5b456c56518040caeef2d214276137eb1b71dfca40a27744ce3e5b05f6"
+  },
+  "functions": 18,
+  "radSamples": 81,
+  "scalarRejected": [
+    "spring",
+    "flipLift",
+    "phonePush",
+    "cardRoom",
+    "slotShiftPct"
+  ],
+  "timeline": {
+    "sites": 146,
+    "numericPosition": 41,
+    "stringPosition": 1,
+    "dynamicPosition": 39,
+    "absentPosition": 65,
+    "scrollTriggerCreateSites": 5
+  },
+  "phoneAndScrubCalls": 20,
+  "geometryCalls": 72,
+  "lock": {
+    "sha256": "a805ecec0b972a4ffecec2001a17ef2a897279f0b6ffae2c0fc31e1fecace6e2",
+    "bytes": 68556
+  },
+  "notes": "146 member-call candidates include non-GSAP set/add; not 146 proven tweens. Static source, not runtime."
+}
