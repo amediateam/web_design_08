@@ -1,0 +1,796 @@
+{
+  "run": 49523901361,
+  "job": 152470314640,
+  "codeCommit": "5b4b837110705bada3356d58a243db424469623a",
+  "conclusion": "success",
+  "artifact": 16869882455,
+  "archiveSHA256": "3d382b0e7e458450be051d1a26a7a89c442a2291bfd508ee73aa3fb18df647eb",
+  "tests": {
+    "node": 43,
+    "python": 4,
+    "browser": 15,
+    "total": 62
+  },
+  "buildSeconds": 1.68,
+  "browserSeconds": 8.8,
+  "roi": {
+    "summary": {
+      "regions": 51,
+      "historicalImages": 36,
+      "newImages": 12,
+      "historicalAndCurrentRegionComparisons": 153,
+      "failedParity": 50,
+      "holdNoForeground": 1,
+      "pixelProxyPass": 0,
+      "regressedRegions": 0,
+      "acceptedComponents": 0
+    },
+    "sha256": "193d1d93e3def4ec03fd8e3eb433b6ed1e369ea006b9ef8484968207522edde2",
+    "records": [
+      {
+        "id": "mobile-0-header",
+        "component": "Header",
+        "ssim": 0.7129584955537352,
+        "mae": 0.10058288770053476,
+        "changed": 0.15757575757575756,
+        "fgRecall": 0.3257676902536716,
+        "edgeRecall": 0.39107142857142857,
+        "bboxError": 22,
+        "status": "FAIL_VISUAL",
+        "regressions": []
+      },
+      {
+        "id": "mobile-0-hero-typography",
+        "component": "Hero typography",
+        "ssim": 0.4523284819005061,
+        "mae": 0.2758089302484419,
+        "changed": 0.3452830188679245,
+        "fgRecall": 0.2382035247299602,
+        "edgeRecall": 0.13129678332996156,
+        "bboxError": 97,
+        "status": "FAIL_VISUAL",
+        "regressions": []
+      },
+      {
+        "id": "mobile-0-hero-cta",
+        "component": "Hero CTA",
+        "ssim": 0.47009603363722,
+        "mae": 0.22070588235294117,
+        "changed": 0.683504761904762,
+        "fgRecall": 0.0878594249201278,
+        "edgeRecall": 0.23236265385770039,
+        "bboxError": 89,
+        "status": "FAIL_VISUAL",
+        "regressions": []
+      },
+      {
+        "id": "mobile-0-card",
+        "component": "Card",
+        "ssim": 0.7665326197794237,
+        "mae": 0.13298762629028812,
+        "changed": 0.6417470797359065,
+        "fgRecall": 0,
+        "edgeRecall": 0,
+        "bboxError": 148,
+        "status": "FAIL_VISUAL",
+        "regressions": []
+      },
+      {
+        "id": "mobile-0-phone",
+        "component": "Phone",
+        "ssim": 0.5251701671272799,
+        "mae": 0.25585588193343234,
+        "changed": 0.8016046213093709,
+        "fgRecall": 0.004809155658367322,
+        "edgeRecall": 0.0007012622720897616,
+        "bboxError": 138,
+        "status": "FAIL_VISUAL",
+        "regressions": []
+      },
+      {
+        "id": "mobile-1-header",
+        "component": "Header",
+        "ssim": 0.7129584955537352,
+        "mae": 0.10058288770053476,
+        "changed": 0.15757575757575756,
+        "fgRecall": 0.3257676902536716,
+        "edgeRecall": 0.39107142857142857,
+        "bboxError": 22,
+        "status": "FAIL_VISUAL",
+        "regressions": []
+      },
+      {
+        "id": "mobile-1-join",
+        "component": "Header CTA",
+        "ssim": 0.8236324163476609,
+        "mae": 0.09698138245197069,
+        "changed": 0.2909090909090909,
+        "fgRecall": 0.9704360679970436,
+        "edgeRecall": 0.764344262295082,
+        "bboxError": 18,
+        "status": "FAIL_VISUAL",
+        "regressions": []
+      },
+      {
+        "id": "mobile-1-intro-icons",
+        "component": "Intro icons",
+        "ssim": 0.5715118663257277,
+        "mae": 0.1769197966594045,
+        "changed": 0.5448666666666667,
+        "fgRecall": 0.2273627031257193,
+        "edgeRecall": 0.11793286219081273,
+        "bboxError": 28,
+        "status": "FAIL_VISUAL",
+        "regressions": []
+      },
+      {
+        "id": "mobile-1-intro-copy",
+        "component": "Intro copy",
+        "ssim": 0.7394038687208718,
+        "mae": 0.047122240896358546,
+        "changed": 0.0904,
+        "fgRecall": 0,
+        "edgeRecall": 0,
+        "bboxError": null,
+        "status": "FAIL_VISUAL",
+        "regressions": []
+      },
+      {
+        "id": "mobile-2-header",
+        "component": "Header",
+        "ssim": 0.7134150753774854,
+        "mae": 0.08616636957813428,
+        "changed": 0.15757575757575756,
+        "fgRecall": 0.32262382864792505,
+        "edgeRecall": 0.3877917414721723,
+        "bboxError": 22,
+        "status": "FAIL_VISUAL",
+        "regressions": []
+      },
+      {
+        "id": "mobile-2-join",
+        "component": "Header CTA",
+        "ssim": 0.823010570638767,
+        "mae": 0.09224796989502872,
+        "changed": 0.33106060606060606,
+        "fgRecall": 0.8336358136721113,
+        "edgeRecall": 0.6732851985559567,
+        "bboxError": 24,
+        "status": "FAIL_VISUAL",
+        "regressions": []
+      },
+      {
+        "id": "mobile-2-vault-field",
+        "component": "Vault field",
+        "ssim": 0.9593442830631564,
+        "mae": 0.009230665804783452,
+        "changed": 0.02052307692307692,
+        "fgRecall": null,
+        "edgeRecall": null,
+        "bboxError": null,
+        "status": "HOLD_NO_FOREGROUND",
+        "regressions": []
+      },
+      {
+        "id": "mobile-3-header",
+        "component": "Header",
+        "ssim": 0.7138252102192227,
+        "mae": 0.08753139235492177,
+        "changed": 0.15757575757575756,
+        "fgRecall": 0.3257676902536716,
+        "edgeRecall": 0.39107142857142857,
+        "bboxError": 22,
+        "status": "FAIL_VISUAL",
+        "regressions": []
+      },
+      {
+        "id": "mobile-3-join",
+        "component": "Header CTA",
+        "ssim": 0.7607453048215046,
+        "mae": 0.09120598138245196,
+        "changed": 0.32106060606060605,
+        "fgRecall": 0.8752362948960303,
+        "edgeRecall": 0.6732851985559567,
+        "bboxError": 24,
+        "status": "FAIL_VISUAL",
+        "regressions": []
+      },
+      {
+        "id": "mobile-3-smart-title",
+        "component": "Smart title",
+        "ssim": 0.6031814347308003,
+        "mae": 0.07387947999712706,
+        "changed": 0.2793956043956044,
+        "fgRecall": 0.023392718822618126,
+        "edgeRecall": 0.0569164265129683,
+        "bboxError": 104,
+        "status": "FAIL_VISUAL",
+        "regressions": []
+      },
+      {
+        "id": "mobile-4-header",
+        "component": "Header",
+        "ssim": 0.6487067046418432,
+        "mae": 0.16630837789661318,
+        "changed": 0.84,
+        "fgRecall": 0.16613272311212815,
+        "edgeRecall": 0.33384146341463417,
+        "bboxError": 26,
+        "status": "FAIL_VISUAL",
+        "regressions": []
+      },
+      {
+        "id": "mobile-4-join",
+        "component": "Header CTA",
+        "ssim": 0.7549461060587946,
+        "mae": 0.13105565458506635,
+        "changed": 0.76,
+        "fgRecall": 0.3673014586709887,
+        "edgeRecall": 0.648695652173913,
+        "bboxError": 20,
+        "status": "FAIL_VISUAL",
+        "regressions": []
+      },
+      {
+        "id": "mobile-4-benefits-copy",
+        "component": "Benefits copy",
+        "ssim": 0.5853858275975771,
+        "mae": 0.08999196853882796,
+        "changed": 0.15322504708097928,
+        "fgRecall": 0,
+        "edgeRecall": 0,
+        "bboxError": null,
+        "status": "FAIL_VISUAL",
+        "regressions": []
+      },
+      {
+        "id": "mobile-4-chain-media",
+        "component": "Chain media",
+        "ssim": 0.8760991073781791,
+        "mae": 0.08163623415467883,
+        "changed": 0.9434866828087167,
+        "fgRecall": 0,
+        "edgeRecall": 0,
+        "bboxError": null,
+        "status": "FAIL_VISUAL",
+        "regressions": []
+      },
+      {
+        "id": "mobile-4-chain-copy",
+        "component": "Chain copy",
+        "ssim": 0.4362344418765174,
+        "mae": 0.18838662402191997,
+        "changed": 0.3263878090499145,
+        "fgRecall": 0.14953140299342566,
+        "edgeRecall": 0.09285221788094691,
+        "bboxError": 81,
+        "status": "FAIL_VISUAL",
+        "regressions": []
+      },
+      {
+        "id": "mobile-5-header",
+        "component": "Header",
+        "ssim": 0.7083548402769424,
+        "mae": 0.12200356506238859,
+        "changed": 0.9998484848484849,
+        "fgRecall": 0.3253012048192771,
+        "edgeRecall": 0.39107142857142857,
+        "bboxError": 22,
+        "status": "FAIL_VISUAL",
+        "regressions": []
+      },
+      {
+        "id": "mobile-5-join",
+        "component": "Header CTA",
+        "ssim": 0.8070143711191083,
+        "mae": 0.11416320063378887,
+        "changed": 0.9986363636363637,
+        "fgRecall": 0.9704360679970436,
+        "edgeRecall": 0.7627811860940695,
+        "bboxError": 18,
+        "status": "FAIL_VISUAL",
+        "regressions": []
+      },
+      {
+        "id": "mobile-5-technology-card",
+        "component": "Technology card",
+        "ssim": 0.8725409054918758,
+        "mae": 0.04481633662424623,
+        "changed": 0.9974918678308509,
+        "fgRecall": 0,
+        "edgeRecall": 0,
+        "bboxError": null,
+        "status": "FAIL_VISUAL",
+        "regressions": []
+      },
+      {
+        "id": "mobile-5-footer-cta",
+        "component": "Footer CTA",
+        "ssim": 0.5897476217507533,
+        "mae": 0.16312111812710017,
+        "changed": 0.4801694915254237,
+        "fgRecall": 0.1678604796013703,
+        "edgeRecall": 0.051733626857457346,
+        "bboxError": 29,
+        "status": "FAIL_VISUAL",
+        "regressions": []
+      },
+      {
+        "id": "mobile-5-footer-artwork",
+        "component": "Footer artwork",
+        "ssim": 0.8229659463418487,
+        "mae": 0.09688553276788571,
+        "changed": 0.6504495504495504,
+        "fgRecall": 0.3212934296525628,
+        "edgeRecall": 0.08396946564885496,
+        "bboxError": 47,
+        "status": "FAIL_VISUAL",
+        "regressions": []
+      },
+      {
+        "id": "desktop-0-header",
+        "component": "Header",
+        "ssim": 0.7481595878523848,
+        "mae": 0.07566911764705882,
+        "changed": 0.12071428571428572,
+        "fgRecall": 0.3324432576769025,
+        "edgeRecall": 0.4125,
+        "bboxError": 68,
+        "status": "FAIL_VISUAL",
+        "regressions": []
+      },
+      {
+        "id": "desktop-0-hero-typography",
+        "component": "Hero typography",
+        "ssim": 0.43285622737011004,
+        "mae": 0.264474883286648,
+        "changed": 0.3252761904761905,
+        "fgRecall": 0.4335915233209268,
+        "edgeRecall": 0.1631842071529291,
+        "bboxError": 32,
+        "status": "FAIL_VISUAL",
+        "regressions": []
+      },
+      {
+        "id": "desktop-0-hero-cta",
+        "component": "Hero CTA",
+        "ssim": 0.6598934757783914,
+        "mae": 0.14167385620915032,
+        "changed": 0.573,
+        "fgRecall": 0,
+        "edgeRecall": 0,
+        "bboxError": null,
+        "status": "FAIL_VISUAL",
+        "regressions": []
+      },
+      {
+        "id": "desktop-0-card",
+        "component": "Card",
+        "ssim": 0.8802400714815456,
+        "mae": 0.06053484094853764,
+        "changed": 0.48254827529295263,
+        "fgRecall": 0,
+        "edgeRecall": 0,
+        "bboxError": 358,
+        "status": "FAIL_VISUAL",
+        "regressions": []
+      },
+      {
+        "id": "desktop-0-phone",
+        "component": "Phone",
+        "ssim": 0.6670385203624607,
+        "mae": 0.1373931899641577,
+        "changed": 0.6468709677419355,
+        "fgRecall": 0,
+        "edgeRecall": 0,
+        "bboxError": null,
+        "status": "FAIL_VISUAL",
+        "regressions": []
+      },
+      {
+        "id": "desktop-1-header",
+        "component": "Header",
+        "ssim": 0.7481595878523848,
+        "mae": 0.07566911764705882,
+        "changed": 0.12071428571428572,
+        "fgRecall": 0.3324432576769025,
+        "edgeRecall": 0.4125,
+        "bboxError": 68,
+        "status": "FAIL_VISUAL",
+        "regressions": []
+      },
+      {
+        "id": "desktop-1-join",
+        "component": "Header CTA",
+        "ssim": 0.8993363978517185,
+        "mae": 0.054609731299927376,
+        "changed": 0.15014814814814814,
+        "fgRecall": 0.9652623798965262,
+        "edgeRecall": 0.6967213114754098,
+        "bboxError": 22,
+        "status": "FAIL_VISUAL",
+        "regressions": []
+      },
+      {
+        "id": "desktop-1-intro-icons",
+        "component": "Intro icons",
+        "ssim": 0.7602542739787599,
+        "mae": 0.13347439446366782,
+        "changed": 0.5235735294117647,
+        "fgRecall": 0.109178288174072,
+        "edgeRecall": 0.04030780505679736,
+        "bboxError": 141,
+        "status": "FAIL_VISUAL",
+        "regressions": []
+      },
+      {
+        "id": "desktop-1-intro-copy",
+        "component": "Intro copy",
+        "ssim": 0.6826136347124512,
+        "mae": 0.07432992919389979,
+        "changed": 0.11764756944444445,
+        "fgRecall": 0,
+        "edgeRecall": 0,
+        "bboxError": 678,
+        "status": "FAIL_VISUAL",
+        "regressions": []
+      },
+      {
+        "id": "desktop-2-header",
+        "component": "Header",
+        "ssim": 0.7487759581510662,
+        "mae": 0.06475676937441643,
+        "changed": 0.12071428571428572,
+        "fgRecall": 0.3279785809906292,
+        "edgeRecall": 0.40574506283662476,
+        "bboxError": 68,
+        "status": "FAIL_VISUAL",
+        "regressions": []
+      },
+      {
+        "id": "desktop-2-join",
+        "component": "Header CTA",
+        "ssim": 0.8991736332865853,
+        "mae": 0.048269087388041636,
+        "changed": 0.15014814814814814,
+        "fgRecall": 0.9776817854571634,
+        "edgeRecall": 0.6967213114754098,
+        "bboxError": 22,
+        "status": "FAIL_VISUAL",
+        "regressions": []
+      },
+      {
+        "id": "desktop-2-vault-title",
+        "component": "Vault title",
+        "ssim": 0.8118197525698972,
+        "mae": 0.06306017033075857,
+        "changed": 0.1102121212121212,
+        "fgRecall": 0,
+        "edgeRecall": 0,
+        "bboxError": null,
+        "status": "FAIL_VISUAL",
+        "regressions": []
+      },
+      {
+        "id": "desktop-2-vault-phone",
+        "component": "Vault phone",
+        "ssim": 0.6400045969335768,
+        "mae": 0.16072423471952885,
+        "changed": 0.7671252747252747,
+        "fgRecall": 0,
+        "edgeRecall": 0,
+        "bboxError": null,
+        "status": "FAIL_VISUAL",
+        "regressions": []
+      },
+      {
+        "id": "desktop-2-vault-copy",
+        "component": "Vault copy",
+        "ssim": 0.7830531400728162,
+        "mae": 0.049796429140761996,
+        "changed": 0.09693766937669376,
+        "fgRecall": 0,
+        "edgeRecall": 0,
+        "bboxError": null,
+        "status": "FAIL_VISUAL",
+        "regressions": []
+      },
+      {
+        "id": "desktop-3-header",
+        "component": "Header",
+        "ssim": 0.7493133033626417,
+        "mae": 0.06578629785247432,
+        "changed": 0.12071428571428572,
+        "fgRecall": 0.3324432576769025,
+        "edgeRecall": 0.4125,
+        "bboxError": 68,
+        "status": "FAIL_VISUAL",
+        "regressions": []
+      },
+      {
+        "id": "desktop-3-join",
+        "component": "Header CTA",
+        "ssim": 0.8990376169701394,
+        "mae": 0.04889508593560881,
+        "changed": 0.15014814814814814,
+        "fgRecall": 0.9812814974802015,
+        "edgeRecall": 0.6967213114754098,
+        "bboxError": 22,
+        "status": "FAIL_VISUAL",
+        "regressions": []
+      },
+      {
+        "id": "desktop-3-smart-title",
+        "component": "Smart title",
+        "ssim": 0.746234063226467,
+        "mae": 0.05421876571141277,
+        "changed": 0.12108974358974359,
+        "fgRecall": 0,
+        "edgeRecall": 0,
+        "bboxError": null,
+        "status": "FAIL_VISUAL",
+        "regressions": []
+      },
+      {
+        "id": "desktop-3-smart-phone",
+        "component": "Smart phone",
+        "ssim": 0.6359150437798664,
+        "mae": 0.18070624470624472,
+        "changed": 0.7195703395703396,
+        "fgRecall": 0.035490997459405725,
+        "edgeRecall": 0.005668276972624798,
+        "bboxError": 373,
+        "status": "FAIL_VISUAL",
+        "regressions": []
+      },
+      {
+        "id": "desktop-4-header",
+        "component": "Header",
+        "ssim": 0.7481595878523848,
+        "mae": 0.07566911764705882,
+        "changed": 0.12071428571428572,
+        "fgRecall": 0.3324432576769025,
+        "edgeRecall": 0.4125,
+        "bboxError": 68,
+        "status": "FAIL_VISUAL",
+        "regressions": []
+      },
+      {
+        "id": "desktop-4-join",
+        "component": "Header CTA",
+        "ssim": 0.8993363978517185,
+        "mae": 0.054609731299927376,
+        "changed": 0.15014814814814814,
+        "fgRecall": 0.9652623798965262,
+        "edgeRecall": 0.6967213114754098,
+        "bboxError": 22,
+        "status": "FAIL_VISUAL",
+        "regressions": []
+      },
+      {
+        "id": "desktop-4-benefits-media",
+        "component": "Benefits media",
+        "ssim": 0.737162756295862,
+        "mae": 0.1331653066613851,
+        "changed": 0.8905757575757576,
+        "fgRecall": 0,
+        "edgeRecall": 0,
+        "bboxError": null,
+        "status": "FAIL_VISUAL",
+        "regressions": []
+      },
+      {
+        "id": "desktop-4-benefits-copy",
+        "component": "Benefits copy",
+        "ssim": 0.7754838213960394,
+        "mae": 0.036524782135076254,
+        "changed": 0.07605555555555556,
+        "fgRecall": 0,
+        "edgeRecall": 0,
+        "bboxError": null,
+        "status": "FAIL_VISUAL",
+        "regressions": []
+      },
+      {
+        "id": "desktop-5-header",
+        "component": "Header",
+        "ssim": 0.5765679149482076,
+        "mae": 0.12953571428571428,
+        "changed": 0.9999107142857143,
+        "fgRecall": 0.1543172075933864,
+        "edgeRecall": 0.1278814489571899,
+        "bboxError": 31,
+        "status": "FAIL_VISUAL",
+        "regressions": []
+      },
+      {
+        "id": "desktop-5-join",
+        "component": "Header CTA",
+        "ssim": 0.8986744500614746,
+        "mae": 0.06523950617283951,
+        "changed": 0.5888148148148148,
+        "fgRecall": 0.9652366863905325,
+        "edgeRecall": 0.6973415132924335,
+        "bboxError": 22,
+        "status": "FAIL_VISUAL",
+        "regressions": []
+      },
+      {
+        "id": "desktop-5-footer-cta",
+        "component": "Footer CTA",
+        "ssim": 0.5816460077865129,
+        "mae": 0.20754839022028565,
+        "changed": 0.5671604938271605,
+        "fgRecall": 0.07724074640562863,
+        "edgeRecall": 0.06545924967658473,
+        "bboxError": 35,
+        "status": "FAIL_VISUAL",
+        "regressions": []
+      },
+      {
+        "id": "desktop-5-footer-artwork",
+        "component": "Footer artwork",
+        "ssim": 0.920695255568024,
+        "mae": 0.06143001997095134,
+        "changed": 0.82328125,
+        "fgRecall": 0.0683823366002178,
+        "edgeRecall": 0.019801980198019802,
+        "bboxError": 234,
+        "status": "FAIL_VISUAL",
+        "regressions": []
+      }
+    ]
+  },
+  "geometry": {
+    "summary": {
+      "frames": 12,
+      "geometryChecks": 192,
+      "protectedChecks": 156,
+      "protectedFailures": 0,
+      "unprotectedFailures": 12,
+      "intermediateLocalChecks": 6,
+      "intermediateFailures": 0
+    },
+    "failures": [
+      {
+        "frame": "desktop-0",
+        "id": "canvas-1-position",
+        "error": 897.46875,
+        "protected": false
+      },
+      {
+        "frame": "desktop-0",
+        "id": "canvas-2-position",
+        "error": 897.46875,
+        "protected": false
+      },
+      {
+        "frame": "desktop-1",
+        "id": "canvas-1-position",
+        "error": 897.46875,
+        "protected": false
+      },
+      {
+        "frame": "desktop-1",
+        "id": "canvas-2-position",
+        "error": 897.46875,
+        "protected": false
+      },
+      {
+        "frame": "desktop-2",
+        "id": "canvas-1-position",
+        "error": 260.3843688964844,
+        "protected": false
+      },
+      {
+        "frame": "desktop-2",
+        "id": "canvas-2-position",
+        "error": 897.46875,
+        "protected": false
+      },
+      {
+        "frame": "desktop-3",
+        "id": "canvas-1-position",
+        "error": 260.3843688964844,
+        "protected": false
+      },
+      {
+        "frame": "desktop-3",
+        "id": "canvas-2-position",
+        "error": 349.66436767578125,
+        "protected": false
+      },
+      {
+        "frame": "desktop-4",
+        "id": "canvas-1-position",
+        "error": 260.3843688964844,
+        "protected": false
+      },
+      {
+        "frame": "desktop-4",
+        "id": "canvas-2-position",
+        "error": 130.79583740234375,
+        "protected": false
+      },
+      {
+        "frame": "desktop-5",
+        "id": "canvas-1-position",
+        "error": 260.3843688964844,
+        "protected": false
+      },
+      {
+        "frame": "desktop-5",
+        "id": "canvas-2-position",
+        "error": 260.3843688964844,
+        "protected": false
+      }
+    ],
+    "intermediate": [
+      {
+        "viewport": [
+          320,
+          640
+        ],
+        "profile": "extrapolated",
+        "canvasCount": 4,
+        "overflow": 0,
+        "pass": true
+      },
+      {
+        "viewport": [
+          768,
+          1024
+        ],
+        "profile": "extrapolated",
+        "canvasCount": 4,
+        "overflow": 0,
+        "pass": true
+      },
+      {
+        "viewport": [
+          860,
+          800
+        ],
+        "profile": "extrapolated",
+        "canvasCount": 4,
+        "overflow": 0,
+        "pass": true
+      },
+      {
+        "viewport": [
+          861,
+          800
+        ],
+        "profile": "extrapolated",
+        "canvasCount": 4,
+        "overflow": 0,
+        "pass": true
+      },
+      {
+        "viewport": [
+          1024,
+          768
+        ],
+        "profile": "extrapolated",
+        "canvasCount": 4,
+        "overflow": 0,
+        "pass": true
+      },
+      {
+        "viewport": [
+          1280,
+          720
+        ],
+        "profile": "extrapolated",
+        "canvasCount": 4,
+        "overflow": 0,
+        "pass": true
+      }
+    ]
+  },
+  "absoluteVisualParity": "FAIL_50_HOLD_1",
+  "regression": "PASS_51_OF_51",
+  "semanticComponentAcceptance": 0,
+  "sourceRequests": 0,
+  "deployment": "NOT_RUN"
+}

@@ -1,0 +1,17 @@
+{
+  "historicalIntegrity": "PASS",
+  "roiRegistry": "PASS_51",
+  "foregroundProxy": "PASS_TOOL_TESTS_NOT_SEMANTIC",
+  "regionalRegression": "PASS_51_OF_51",
+  "absoluteVisualParity": "HOLD_50_FAIL_1_NO_FOREGROUND",
+  "geometryProtected": "PASS_156_OF_156",
+  "geometryUnprotected": "PARTIAL_24_OF_36",
+  "intermediateLocal": "PASS_6_OF_6_ORIGINAL_HOLD",
+  "canvasStructure": "PASS_SAMPLED",
+  "originalPhoneCard": "HOLD",
+  "originalTypography": "HOLD",
+  "originalRevealMotion": "HOLD_12_POSITION_FAILURES",
+  "originalScrollStory": "HOLD",
+  "fullV8VisualAcceptance": "NOT_ACCEPTED",
+  "deployment": "NOT_RUN"
+}
