@@ -1,8 +1,5 @@
 name: TARA V7 mobile and offline desktop comparison
 on:
-  push:
-    branches: [recovery/production-audit]
-    paths: ['.github/workflows/recovery-v7-visual.yml']
   workflow_dispatch:
 permissions:
   contents: read

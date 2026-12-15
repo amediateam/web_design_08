@@ -1,0 +1,243 @@
+{
+  "desktop": {
+    "width": 1440,
+    "height": 900,
+    "scrollHeight": 18070,
+    "heroRelease": 1845,
+    "accountPinTop": -135,
+    "source": "V6 exact desktop geometry; V7 archived screenshot colors",
+    "sections": {
+      "hold": {
+        "x": 0,
+        "y": 2745,
+        "w": 1440,
+        "h": 1035
+      },
+      "spend": {
+        "x": 0,
+        "y": 7668,
+        "w": 1440,
+        "h": 1035
+      },
+      "why": {
+        "x": 360,
+        "y": 12591,
+        "w": 720,
+        "h": 2936.4375
+      },
+      "how": {
+        "x": 0,
+        "y": 15527.4375,
+        "w": 1440,
+        "h": 652.59375
+      },
+      "join": {
+        "x": 0,
+        "y": 17383.4375,
+        "w": 1440,
+        "h": 61
+      }
+    },
+    "canvases": [
+      {
+        "id": "scene-canvas",
+        "x": 0,
+        "y": 0,
+        "w": 1440,
+        "h": 900,
+        "width": 1440,
+        "height": 900
+      },
+      {
+        "id": "",
+        "x": 388.8125,
+        "y": 3942.609375,
+        "w": 720,
+        "h": 738.734375,
+        "width": 720,
+        "height": 739
+      },
+      {
+        "id": "",
+        "x": 388.8125,
+        "y": 8865.609375,
+        "w": 720,
+        "h": 738.734375,
+        "width": 720,
+        "height": 739
+      },
+      {
+        "id": "",
+        "x": 626,
+        "y": 13626.25,
+        "w": 420,
+        "h": 420,
+        "width": 420,
+        "height": 420
+      }
+    ]
+  },
+  "mobile": {
+    "width": 390,
+    "height": 844,
+    "scrollHeight": 14945,
+    "heroRelease": 1941,
+    "accountPinTop": -127,
+    "source": "V7 exact mobile geometry; spend pin top not observed, local extrapolation",
+    "sections": {
+      "hold": {
+        "x": 0,
+        "y": 2785,
+        "w": 390,
+        "h": 2589.375
+      },
+      "spend": {
+        "x": 0,
+        "y": 6133,
+        "w": 390,
+        "h": 2637.765625
+      },
+      "why": {
+        "x": 0,
+        "y": 9530,
+        "w": 390,
+        "h": 2550.75
+      },
+      "how": {
+        "x": 0,
+        "y": 12080.75,
+        "w": 390,
+        "h": 2475.0625
+      },
+      "join": {
+        "x": 0,
+        "y": 14579.8125,
+        "w": 390,
+        "h": 61
+      }
+    },
+    "canvases": [
+      {
+        "id": "scene-canvas",
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 844,
+        "width": 390,
+        "height": 844
+      },
+      {
+        "id": "",
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0,
+        "width": 300,
+        "height": 150
+      },
+      {
+        "id": "",
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0,
+        "width": 300,
+        "height": 150
+      },
+      {
+        "id": "",
+        "x": 14,
+        "y": 10420.296875,
+        "w": 342,
+        "h": 342,
+        "width": 342,
+        "height": 342
+      }
+    ]
+  },
+  "tokens": {
+    "background": "#f8f8f8",
+    "vault": "#c3edce",
+    "smart": "#f8c7c9",
+    "ink": "#0a0a0a",
+    "mobileH1": {
+      "fontSize": 54,
+      "lineHeight": 54,
+      "letterSpacing": -2.16,
+      "weight": 600,
+      "x": 24,
+      "y": 202.54656982421875
+    },
+    "mobileH2": {
+      "fontSize": 42.9,
+      "lineHeight": 43.758,
+      "letterSpacing": -1.716
+    },
+    "headerMobileHeight": 66,
+    "fontFamily": "Herokid Wide (observed; not redistributed; local fallback Arial)"
+  },
+  "desktopCheckpoints": [
+    {
+      "y": 0,
+      "heroTop": 0,
+      "heroPosition": "fixed"
+    },
+    {
+      "y": 1717,
+      "heroTop": 0,
+      "heroPosition": "fixed"
+    },
+    {
+      "y": 4293,
+      "heroTop": -2447.9990234375,
+      "heroPosition": "relative"
+    },
+    {
+      "y": 8585,
+      "heroTop": -6739.9990234375,
+      "heroPosition": "relative"
+    },
+    {
+      "y": 12878,
+      "heroTop": -11032.9990234375,
+      "heroPosition": "relative"
+    },
+    {
+      "y": 17170,
+      "heroTop": -15324.9990234375,
+      "heroPosition": "relative"
+    }
+  ],
+  "mobileCheckpoints": [
+    {
+      "y": 0,
+      "heroTop": 0,
+      "heroPosition": "fixed"
+    },
+    {
+      "y": 1410,
+      "heroTop": 0,
+      "heroPosition": "fixed"
+    },
+    {
+      "y": 3525,
+      "heroTop": -1583.9990234375,
+      "heroPosition": "relative"
+    },
+    {
+      "y": 7051,
+      "heroTop": -5109.9990234375,
+      "heroPosition": "relative"
+    },
+    {
+      "y": 10576,
+      "heroTop": -8634.9990234375,
+      "heroPosition": "relative"
+    },
+    {
+      "y": 14101,
+      "heroTop": -12159.9990234375,
+      "heroPosition": "relative"
+    }
+  ]
+}

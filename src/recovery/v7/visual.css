@@ -1,0 +1,19 @@
+/* Sampled geometry only. Typography fallback and media placeholders are independent. */
+body:has(.v7-layout) .notice{position:fixed;z-index:30;bottom:0;left:0;right:0;padding:3px;font-size:10px}
+.v7-layout{position:relative;font-family:Arial,Helvetica,sans-serif;overflow:clip;width:100%}
+.v7-header{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:20px max(24px,7vw);height:66px}
+.v7-header a{text-decoration:none;font-weight:700}.v7-header button{font-size:12px;padding:6px 12px}
+.v7-hero-stage{position:absolute;top:0;left:0;width:100%}
+.v7-hero{position:sticky;top:0;overflow:hidden;background:#f8f8f8}
+.v7-copy{position:absolute;left:8.3%;top:32%;max-width:45%}
+.v7-copy h1{font-size:clamp(32px,6vw,100px);line-height:.95;letter-spacing:-.04em;margin:0}
+.v7-copy p{margin:14px 0;font-size:18px}
+.v7-mobile .v7-copy{max-width:none}
+.v7-mobile .v7-header{padding:20px 24px}
+.v7-account{position:sticky;overflow:hidden;text-align:center;padding:100px 24px 0}
+.v7-account h2{font-size:clamp(34px,4vw,52px);line-height:1.02;margin:0}
+.v7-mobile .v7-account{padding-top:378px}.v7-mobile .v7-account h2{font-size:42.9px;letter-spacing:-1.716px}
+.v7-reveal-canvas{position:absolute;left:27%;top:29%;pointer-events:none}
+.v7-region{position:absolute;text-align:center;padding:24px;overflow:hidden}
+.v7-region h2{margin:0;font-size:clamp(28px,4vw,54px)}
+.v7-footer{position:absolute;left:0;right:0;padding:50px 24px;text-align:center}

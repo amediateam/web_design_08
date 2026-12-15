@@ -1,0 +1,16 @@
+{
+  "v6FullArtifact": "COMMITTED_SHA_MATCH",
+  "desktop": "OBSERVED_6_PNG_AND_V6_GEOMETRY",
+  "mobile": "OBSERVED_6_MATCHED_HTML",
+  "visualBaseline": "PASS_MEASURED_12_PAIRS",
+  "originalVisualParity": "HOLD",
+  "heroPin": "PARTIAL_SAMPLED_GEOMETRY",
+  "responsive": "PARTIAL_TWO_VIEWPORTS",
+  "typography": "PARTIAL_MOBILE_METRICS_FONT_ASSET_HOLD",
+  "timelineReceivers": "12_UNIQUE_STATIC_2_DUPLICATE_MAPPING_HOLD",
+  "originalAssets": "HOLD",
+  "originalCamera": "HOLD",
+  "originalMotion": "HOLD",
+  "optInCandidate": "PENDING_CI",
+  "deployment": "NOT_RUN"
+}

@@ -1,0 +1,1281 @@
+{
+  "run": 49499037215,
+  "artifact": 16858529444,
+  "commit": "7d92c15a7e1b2899815306b1af2d51d50ef98b74",
+  "sha256": "3390f6ddf493cf4364ec42ff5f37fdaf3314ce700880e775cd8e4a5ef59e54d8",
+  "stop": null,
+  "receivers": [
+    {
+      "id": 0,
+      "line": 842,
+      "method": "set",
+      "owner": "applyPoses",
+      "matches": 1,
+      "receiver": "pose_setter",
+      "status": "CLASSIFIED_STATIC"
+    },
+    {
+      "id": 1,
+      "line": 847,
+      "method": "set",
+      "owner": "applyPoses",
+      "matches": 1,
+      "receiver": "pose_setter",
+      "status": "CLASSIFIED_STATIC"
+    },
+    {
+      "id": 2,
+      "line": 852,
+      "method": "set",
+      "owner": "applyPoses",
+      "matches": 1,
+      "receiver": "pose_setter",
+      "status": "CLASSIFIED_STATIC"
+    },
+    {
+      "id": 3,
+      "line": 857,
+      "method": "set",
+      "owner": "applyPoses",
+      "matches": 1,
+      "receiver": "pose_setter",
+      "status": "CLASSIFIED_STATIC"
+    },
+    {
+      "id": 4,
+      "line": 2181,
+      "method": "set",
+      "owner": "render",
+      "matches": 1,
+      "receiver": "pose_setter",
+      "status": "CLASSIFIED_STATIC"
+    },
+    {
+      "id": 5,
+      "line": 2514,
+      "status": "V6_ALREADY_CLASSIFIED",
+      "receiver": "timeline"
+    },
+    {
+      "id": 6,
+      "line": 2514,
+      "status": "V6_ALREADY_CLASSIFIED",
+      "receiver": "timeline"
+    },
+    {
+      "id": 7,
+      "line": 2514,
+      "status": "V6_ALREADY_CLASSIFIED",
+      "receiver": "timeline"
+    },
+    {
+      "id": 8,
+      "line": 2514,
+      "status": "V6_ALREADY_CLASSIFIED",
+      "receiver": "timeline"
+    },
+    {
+      "id": 9,
+      "line": 2514,
+      "status": "V6_ALREADY_CLASSIFIED",
+      "receiver": "timeline"
+    },
+    {
+      "id": 10,
+      "line": 2588,
+      "status": "V6_ALREADY_CLASSIFIED",
+      "receiver": "timeline"
+    },
+    {
+      "id": 11,
+      "line": 2599,
+      "status": "V6_ALREADY_CLASSIFIED",
+      "receiver": "timeline"
+    },
+    {
+      "id": 12,
+      "line": 2606,
+      "method": "set",
+      "owner": "buildRevealBlock",
+      "matches": 1,
+      "receiver": "timeline",
+      "status": "CLASSIFIED_STATIC"
+    },
+    {
+      "id": 13,
+      "line": 2606,
+      "method": "fromTo",
+      "owner": "buildRevealBlock",
+      "matches": 1,
+      "receiver": "timeline",
+      "status": "CLASSIFIED_STATIC"
+    },
+    {
+      "id": 14,
+      "line": 2606,
+      "method": "fromTo",
+      "owner": "buildRevealBlock",
+      "matches": 1,
+      "receiver": "timeline",
+      "status": "CLASSIFIED_STATIC"
+    },
+    {
+      "id": 15,
+      "line": 2606,
+      "method": "to",
+      "owner": "buildRevealBlock",
+      "matches": 2,
+      "receiver": "timeline",
+      "status": "HOLD"
+    },
+    {
+      "id": 16,
+      "line": 2606,
+      "method": "to",
+      "owner": "buildRevealBlock",
+      "matches": 2,
+      "receiver": "timeline",
+      "status": "HOLD"
+    },
+    {
+      "id": 17,
+      "line": 2653,
+      "method": "to",
+      "owner": "buildRevealBlock",
+      "matches": 1,
+      "receiver": "timeline",
+      "status": "CLASSIFIED_STATIC"
+    },
+    {
+      "id": 18,
+      "line": 2666,
+      "method": "to",
+      "owner": "buildRevealBlock",
+      "matches": 1,
+      "receiver": "timeline",
+      "status": "CLASSIFIED_STATIC"
+    },
+    {
+      "id": 19,
+      "line": 2675,
+      "method": "addLabel",
+      "owner": "buildRevealBlock",
+      "matches": 1,
+      "receiver": "timeline",
+      "status": "CLASSIFIED_STATIC"
+    },
+    {
+      "id": 20,
+      "line": 2677,
+      "method": "addLabel",
+      "owner": "buildRevealBlock",
+      "matches": 1,
+      "receiver": "timeline",
+      "status": "CLASSIFIED_STATIC"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "mobile",
+      "status": 200,
+      "htmlSHA256": "e8fac4f7814c5d3389610390b0d3a4691176776683aba78fdc5bccde672d100a",
+      "requests": 57,
+      "blocked": 3,
+      "errors": [],
+      "samples": [
+        {
+          "name": "mobile-0",
+          "scrollY": 0,
+          "scrollHeight": 14945,
+          "hero": {
+            "id": "hero-story",
+            "tag": "SECTION",
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 844,
+            "style": {
+              "fontFamily": "\"Herokid Wide\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "color": "rgb(10, 10, 10)",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "borderRadius": "0px",
+              "paddingTop": "0px",
+              "paddingBottom": "0px",
+              "position": "fixed",
+              "opacity": "1",
+              "display": "block",
+              "overflow": "hidden"
+            }
+          },
+          "sections": [
+            {
+              "id": "",
+              "tag": "HEADER",
+              "x": 0,
+              "y": 0,
+              "w": 390,
+              "h": 66,
+              "style": {
+                "fontFamily": "\"Herokid Wide\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "normal",
+                "letterSpacing": "normal",
+                "color": "rgb(10, 10, 10)",
+                "backgroundColor": "rgba(0, 0, 0, 0)",
+                "borderRadius": "0px",
+                "paddingTop": "20px",
+                "paddingBottom": "20px",
+                "position": "fixed",
+                "opacity": "1",
+                "display": "flex",
+                "overflow": "visible"
+              }
+            },
+            {
+              "id": "hero-story",
+              "tag": "SECTION",
+              "x": 0,
+              "y": 0,
+              "w": 390,
+              "h": 844,
+              "style": {
+                "fontFamily": "\"Herokid Wide\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "normal",
+                "letterSpacing": "normal",
+                "color": "rgb(10, 10, 10)",
+                "backgroundColor": "rgba(0, 0, 0, 0)",
+                "borderRadius": "0px",
+                "paddingTop": "0px",
+                "paddingBottom": "0px",
+                "position": "fixed",
+                "opacity": "1",
+                "display": "block",
+                "overflow": "hidden"
+              }
+            },
+            {
+              "id": "",
+              "tag": "H1",
+              "x": 24,
+              "y": 202.54656982421875,
+              "w": 342,
+              "h": 108,
+              "style": {
+                "fontFamily": "\"Herokid Wide\", sans-serif",
+                "fontSize": "54px",
+                "fontWeight": "600",
+                "lineHeight": "54px",
+                "letterSpacing": "-2.16px",
+                "color": "rgb(10, 10, 10)",
+                "backgroundColor": "rgba(0, 0, 0, 0)",
+                "borderRadius": "0px",
+                "paddingTop": "0px",
+                "paddingBottom": "0px",
+                "position": "static",
+                "opacity": "1",
+                "display": "block",
+                "overflow": "visible"
+              }
+            },
+            {
+              "id": "hold",
+              "tag": "SECTION",
+              "x": 0,
+              "y": 2785,
+              "w": 390,
+              "h": 2589.375,
+              "style": {
+                "fontFamily": "\"Herokid Wide\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "normal",
+                "letterSpacing": "normal",
+                "color": "rgb(10, 10, 10)",
+                "backgroundColor": "rgba(0, 0, 0, 0)",
+                "borderRadius": "0px",
+                "paddingTop": "0px",
+                "paddingBottom": "0px",
+                "position": "relative",
+                "opacity": "1",
+                "display": "block",
+                "overflow": "clip visible"
+              }
+            },
+            {
+              "id": "",
+              "tag": "H2",
+              "x": 46.578125,
+              "y": 3163.25,
+              "w": 296.84375,
+              "h": 87.5,
+              "style": {
+                "fontFamily": "\"Herokid Wide\", sans-serif",
+                "fontSize": "42.9px",
+                "fontWeight": "600",
+                "lineHeight": "43.758px",
+                "letterSpacing": "-1.716px",
+                "color": "rgb(10, 10, 10)",
+                "backgroundColor": "rgba(0, 0, 0, 0)",
+                "borderRadius": "0px",
+                "paddingTop": "0px",
+                "paddingBottom": "0px",
+                "position": "static",
+                "opacity": "1",
+                "display": "flex",
+                "overflow": "visible"
+              }
+            },
+            {
+              "id": "spend",
+              "tag": "SECTION",
+              "x": 0,
+              "y": 6133,
+              "w": 390,
+              "h": 2637.765625,
+              "style": {
+                "fontFamily": "\"Herokid Wide\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "normal",
+                "letterSpacing": "normal",
+                "color": "rgb(10, 10, 10)",
+                "backgroundColor": "rgba(0, 0, 0, 0)",
+                "borderRadius": "0px",
+                "paddingTop": "0px",
+                "paddingBottom": "0px",
+                "position": "relative",
+                "opacity": "1",
+                "display": "block",
+                "overflow": "clip visible"
+              }
+            },
+            {
+              "id": "",
+              "tag": "H2",
+              "x": 30.578125,
+              "y": 6511.25,
+              "w": 328.84375,
+              "h": 87.5,
+              "style": {
+                "fontFamily": "\"Herokid Wide\", sans-serif",
+                "fontSize": "42.9px",
+                "fontWeight": "600",
+                "lineHeight": "43.758px",
+                "letterSpacing": "-1.716px",
+                "color": "rgb(10, 10, 10)",
+                "backgroundColor": "rgba(0, 0, 0, 0)",
+                "borderRadius": "0px",
+                "paddingTop": "0px",
+                "paddingBottom": "0px",
+                "position": "static",
+                "opacity": "1",
+                "display": "flex",
+                "overflow": "visible"
+              }
+            },
+            {
+              "id": "why",
+              "tag": "SECTION",
+              "x": 0,
+              "y": 9530,
+              "w": 390,
+              "h": 2550.75,
+              "style": {
+                "fontFamily": "\"Herokid Wide\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "normal",
+                "letterSpacing": "normal",
+                "color": "rgb(10, 10, 10)",
+                "backgroundColor": "rgba(0, 0, 0, 0)",
+                "borderRadius": "0px",
+                "paddingTop": "0px",
+                "paddingBottom": "101.28px",
+                "position": "static",
+                "opacity": "1",
+                "display": "block",
+                "overflow": "visible"
+              }
+            },
+            {
+              "id": "",
+              "tag": "H2",
+              "x": 24,
+              "y": 9550,
+              "w": 342,
+              "h": 309.234375,
+              "style": {
+                "fontFamily": "\"Herokid Wide\", sans-serif",
+                "fontSize": "46.8px",
+                "fontWeight": "600",
+                "lineHeight": "49.14px",
+                "letterSpacing": "-1.872px",
+                "color": "rgb(10, 10, 10)",
+                "backgroundColor": "rgba(0, 0, 0, 0)",
+                "borderRadius": "0px",
+                "paddingTop": "126.6px",
+                "paddingBottom": "84.4px",
+                "position": "static",
+                "opacity": "0",
+                "display": "block",
+                "overflow": "visible"
+              }
+            },
+            {
+              "id": "how",
+              "tag": "SECTION",
+              "x": 0,
+              "y": 12080.75,
+              "w": 390,
+              "h": 2475.0625,
+              "style": {
+                "fontFamily": "\"Herokid Wide\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "normal",
+                "letterSpacing": "normal",
+                "color": "rgb(10, 10, 10)",
+                "backgroundColor": "rgba(0, 0, 0, 0)",
+                "borderRadius": "0px",
+                "paddingTop": "0px",
+                "paddingBottom": "0px",
+                "position": "static",
+                "opacity": "1",
+                "display": "block",
+                "overflow": "visible"
+              }
+            },
+            {
+              "id": "",
+              "tag": "H2",
+              "x": 0,
+              "y": 12100.75,
+              "w": 390,
+              "h": 191.0625,
+              "style": {
+                "fontFamily": "\"Herokid Wide\", sans-serif",
+                "fontSize": "46.8px",
+                "fontWeight": "600",
+                "lineHeight": "49.14px",
+                "letterSpacing": "-1.872px",
+                "color": "rgb(10, 10, 10)",
+                "backgroundColor": "rgba(0, 0, 0, 0)",
+                "borderRadius": "0px",
+                "paddingTop": "50.64px",
+                "paddingBottom": "42.2px",
+                "position": "static",
+                "opacity": "0",
+                "display": "block",
+                "overflow": "visible"
+              }
+            },
+            {
+              "id": "partners",
+              "tag": "SECTION",
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0,
+              "style": {
+                "fontFamily": "\"Herokid Wide\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "normal",
+                "letterSpacing": "normal",
+                "color": "rgb(10, 10, 10)",
+                "backgroundColor": "rgba(0, 0, 0, 0)",
+                "borderRadius": "0px",
+                "paddingTop": "0px",
+                "paddingBottom": "101.28px",
+                "position": "static",
+                "opacity": "1",
+                "display": "none",
+                "overflow": "visible"
+              }
+            },
+            {
+              "id": "",
+              "tag": "H2",
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0,
+              "style": {
+                "fontFamily": "\"Herokid Wide\", sans-serif",
+                "fontSize": "18px",
+                "fontWeight": "600",
+                "lineHeight": "normal",
+                "letterSpacing": "normal",
+                "color": "rgb(10, 10, 10)",
+                "backgroundColor": "rgba(0, 0, 0, 0)",
+                "borderRadius": "0px",
+                "paddingTop": "0px",
+                "paddingBottom": "0px",
+                "position": "static",
+                "opacity": "1",
+                "display": "block",
+                "overflow": "visible"
+              }
+            },
+            {
+              "id": "join",
+              "tag": "SECTION",
+              "x": 0,
+              "y": 14579.8125,
+              "w": 390,
+              "h": 61,
+              "style": {
+                "fontFamily": "\"Herokid Wide\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "normal",
+                "letterSpacing": "normal",
+                "color": "rgb(10, 10, 10)",
+                "backgroundColor": "rgba(0, 0, 0, 0)",
+                "borderRadius": "0px",
+                "paddingTop": "0px",
+                "paddingBottom": "0px",
+                "position": "static",
+                "opacity": "1",
+                "display": "block",
+                "overflow": "visible"
+              }
+            },
+            {
+              "id": "",
+              "tag": "FOOTER",
+              "x": 0,
+              "y": 14640.8125,
+              "w": 390,
+              "h": 304.125,
+              "style": {
+                "fontFamily": "\"Herokid Wide\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "normal",
+                "letterSpacing": "normal",
+                "color": "rgb(10, 10, 10)",
+                "backgroundColor": "rgba(0, 0, 0, 0)",
+                "borderRadius": "0px",
+                "paddingTop": "67.52px",
+                "paddingBottom": "0px",
+                "position": "relative",
+                "opacity": "1",
+                "display": "block",
+                "overflow": "hidden"
+              }
+            }
+          ],
+          "canvases": [
+            {
+              "id": "scene-canvas",
+              "x": 0,
+              "y": 0,
+              "w": 390,
+              "h": 844,
+              "width": 390,
+              "height": 844,
+              "visibility": "visible"
+            },
+            {
+              "id": "",
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0,
+              "width": 300,
+              "height": 150,
+              "visibility": "visible"
+            },
+            {
+              "id": "",
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0,
+              "width": 300,
+              "height": 150,
+              "visibility": "visible"
+            },
+            {
+              "id": "",
+              "x": 14,
+              "y": 10420.296875,
+              "w": 342,
+              "h": 342,
+              "width": 342,
+              "height": 342,
+              "visibility": "visible"
+            }
+          ],
+          "fonts": [
+            {
+              "family": "Herokid",
+              "status": "loaded",
+              "weight": "400"
+            },
+            {
+              "family": "Herokid",
+              "status": "unloaded",
+              "weight": "700"
+            },
+            {
+              "family": "Herokid Wide",
+              "status": "loaded",
+              "weight": "400"
+            },
+            {
+              "family": "Herokid Wide",
+              "status": "loaded",
+              "weight": "600"
+            }
+          ],
+          "breakpoints": [
+            {
+              "n": 340,
+              "match": false
+            },
+            {
+              "n": 700,
+              "match": true
+            },
+            {
+              "n": 860,
+              "match": true
+            },
+            {
+              "n": 861,
+              "match": true
+            },
+            {
+              "n": 1024,
+              "match": true
+            }
+          ]
+        },
+        {
+          "name": "mobile-1",
+          "scrollY": 1410,
+          "scrollHeight": 14945,
+          "hero": {
+            "id": "hero-story",
+            "tag": "SECTION",
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 844,
+            "style": {
+              "fontFamily": "\"Herokid Wide\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "color": "rgb(10, 10, 10)",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "borderRadius": "0px",
+              "paddingTop": "0px",
+              "paddingBottom": "0px",
+              "position": "fixed",
+              "opacity": "1",
+              "display": "block",
+              "overflow": "hidden"
+            }
+          },
+          "canvases": [
+            {
+              "id": "scene-canvas",
+              "x": 0,
+              "y": 0,
+              "w": 390,
+              "h": 844,
+              "width": 390,
+              "height": 844,
+              "visibility": "visible"
+            },
+            {
+              "id": "",
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0,
+              "width": 300,
+              "height": 150,
+              "visibility": "visible"
+            },
+            {
+              "id": "",
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0,
+              "width": 300,
+              "height": 150,
+              "visibility": "visible"
+            },
+            {
+              "id": "",
+              "x": 14,
+              "y": 9010.296875,
+              "w": 342,
+              "h": 342,
+              "width": 342,
+              "height": 342,
+              "visibility": "visible"
+            }
+          ],
+          "breakpoints": [
+            {
+              "n": 340,
+              "match": false
+            },
+            {
+              "n": 700,
+              "match": true
+            },
+            {
+              "n": 860,
+              "match": true
+            },
+            {
+              "n": 861,
+              "match": true
+            },
+            {
+              "n": 1024,
+              "match": true
+            }
+          ]
+        },
+        {
+          "name": "mobile-2",
+          "scrollY": 3525,
+          "scrollHeight": 14945,
+          "hero": {
+            "id": "hero-story",
+            "tag": "SECTION",
+            "x": 0,
+            "y": -1583.9990234375,
+            "w": 390,
+            "h": 844,
+            "style": {
+              "fontFamily": "\"Herokid Wide\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "color": "rgb(10, 10, 10)",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "borderRadius": "0px",
+              "paddingTop": "0px",
+              "paddingBottom": "0px",
+              "position": "relative",
+              "opacity": "1",
+              "display": "block",
+              "overflow": "hidden"
+            }
+          },
+          "canvases": [
+            {
+              "id": "scene-canvas",
+              "x": 0,
+              "y": -1583.9990234375,
+              "w": 390,
+              "h": 844,
+              "width": 390,
+              "height": 844,
+              "visibility": "visible"
+            },
+            {
+              "id": "",
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0,
+              "width": 300,
+              "height": 150,
+              "visibility": "visible"
+            },
+            {
+              "id": "",
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0,
+              "width": 300,
+              "height": 150,
+              "visibility": "visible"
+            },
+            {
+              "id": "",
+              "x": 14,
+              "y": 6895.296875,
+              "w": 342,
+              "h": 342,
+              "width": 342,
+              "height": 342,
+              "visibility": "visible"
+            }
+          ],
+          "breakpoints": [
+            {
+              "n": 340,
+              "match": false
+            },
+            {
+              "n": 700,
+              "match": true
+            },
+            {
+              "n": 860,
+              "match": true
+            },
+            {
+              "n": 861,
+              "match": true
+            },
+            {
+              "n": 1024,
+              "match": true
+            }
+          ]
+        },
+        {
+          "name": "mobile-3",
+          "scrollY": 7051,
+          "scrollHeight": 14945,
+          "hero": {
+            "id": "hero-story",
+            "tag": "SECTION",
+            "x": 0,
+            "y": -5109.9990234375,
+            "w": 390,
+            "h": 844,
+            "style": {
+              "fontFamily": "\"Herokid Wide\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "color": "rgb(10, 10, 10)",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "borderRadius": "0px",
+              "paddingTop": "0px",
+              "paddingBottom": "0px",
+              "position": "relative",
+              "opacity": "1",
+              "display": "block",
+              "overflow": "hidden"
+            }
+          },
+          "canvases": [
+            {
+              "id": "scene-canvas",
+              "x": 0,
+              "y": -5109.9990234375,
+              "w": 390,
+              "h": 844,
+              "width": 390,
+              "height": 844,
+              "visibility": "visible"
+            },
+            {
+              "id": "",
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0,
+              "width": 300,
+              "height": 150,
+              "visibility": "visible"
+            },
+            {
+              "id": "",
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0,
+              "width": 300,
+              "height": 150,
+              "visibility": "visible"
+            },
+            {
+              "id": "",
+              "x": 14,
+              "y": 3369.296875,
+              "w": 342,
+              "h": 342,
+              "width": 342,
+              "height": 342,
+              "visibility": "visible"
+            }
+          ],
+          "breakpoints": [
+            {
+              "n": 340,
+              "match": false
+            },
+            {
+              "n": 700,
+              "match": true
+            },
+            {
+              "n": 860,
+              "match": true
+            },
+            {
+              "n": 861,
+              "match": true
+            },
+            {
+              "n": 1024,
+              "match": true
+            }
+          ]
+        },
+        {
+          "name": "mobile-4",
+          "scrollY": 10576,
+          "scrollHeight": 14945,
+          "hero": {
+            "id": "hero-story",
+            "tag": "SECTION",
+            "x": 0,
+            "y": -8634.9990234375,
+            "w": 390,
+            "h": 844,
+            "style": {
+              "fontFamily": "\"Herokid Wide\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "color": "rgb(10, 10, 10)",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "borderRadius": "0px",
+              "paddingTop": "0px",
+              "paddingBottom": "0px",
+              "position": "relative",
+              "opacity": "1",
+              "display": "block",
+              "overflow": "hidden"
+            }
+          },
+          "canvases": [
+            {
+              "id": "scene-canvas",
+              "x": 0,
+              "y": -8634.9990234375,
+              "w": 390,
+              "h": 844,
+              "width": 390,
+              "height": 844,
+              "visibility": "visible"
+            },
+            {
+              "id": "",
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0,
+              "width": 300,
+              "height": 150,
+              "visibility": "visible"
+            },
+            {
+              "id": "",
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0,
+              "width": 300,
+              "height": 150,
+              "visibility": "visible"
+            },
+            {
+              "id": "",
+              "x": 14,
+              "y": -179.703125,
+              "w": 342,
+              "h": 342,
+              "width": 342,
+              "height": 342,
+              "visibility": "visible"
+            }
+          ],
+          "breakpoints": [
+            {
+              "n": 340,
+              "match": false
+            },
+            {
+              "n": 700,
+              "match": true
+            },
+            {
+              "n": 860,
+              "match": true
+            },
+            {
+              "n": 861,
+              "match": true
+            },
+            {
+              "n": 1024,
+              "match": true
+            }
+          ]
+        },
+        {
+          "name": "mobile-5",
+          "scrollY": 14101,
+          "scrollHeight": 14945,
+          "hero": {
+            "id": "hero-story",
+            "tag": "SECTION",
+            "x": 0,
+            "y": -12159.9990234375,
+            "w": 390,
+            "h": 844,
+            "style": {
+              "fontFamily": "\"Herokid Wide\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "color": "rgb(10, 10, 10)",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "borderRadius": "0px",
+              "paddingTop": "0px",
+              "paddingBottom": "0px",
+              "position": "relative",
+              "opacity": "1",
+              "display": "block",
+              "overflow": "hidden"
+            }
+          },
+          "canvases": [
+            {
+              "id": "scene-canvas",
+              "x": 0,
+              "y": -12159.9990234375,
+              "w": 390,
+              "h": 844,
+              "width": 390,
+              "height": 844,
+              "visibility": "visible"
+            },
+            {
+              "id": "",
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0,
+              "width": 300,
+              "height": 150,
+              "visibility": "visible"
+            },
+            {
+              "id": "",
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0,
+              "width": 300,
+              "height": 150,
+              "visibility": "visible"
+            },
+            {
+              "id": "",
+              "x": 14,
+              "y": -3704.703125,
+              "w": 342,
+              "h": 342,
+              "width": 342,
+              "height": 342,
+              "visibility": "visible"
+            }
+          ],
+          "breakpoints": [
+            {
+              "n": 340,
+              "match": false
+            },
+            {
+              "n": 700,
+              "match": true
+            },
+            {
+              "n": 860,
+              "match": true
+            },
+            {
+              "n": 861,
+              "match": true
+            },
+            {
+              "n": 1024,
+              "match": true
+            }
+          ]
+        }
+      ],
+      "network": {
+        "200": 51,
+        "206": 6
+      }
+    }
+  ],
+  "pairs": [
+    {
+      "name": "mobile-0",
+      "fraction": 0,
+      "originalSHA256": "08ad0a9e17053ac8067ffb59c6a903c063242da65a3e1265f2d064068a8d5bd6",
+      "localSHA256": "2262f17ef47f5c61905a179426901f1cc1fbff8bf0ad54c67f0dde02656cda25",
+      "width": 390,
+      "height": 844,
+      "changedPixelFraction": 0.9999969619637866,
+      "mae": 0.20278480298831567,
+      "ssim": 0.6069519295308454,
+      "windows": 5194
+    },
+    {
+      "name": "mobile-1",
+      "fraction": 0.1,
+      "originalSHA256": "52425ccd2f6fadf1408627f83fa7ded69391951335ad025bf79bf78893323b47",
+      "localSHA256": "deaa08e2c8f11aa7cc0cffe5e7f07ba65cbf13733fdd7be48972e0f2f529e627",
+      "width": 390,
+      "height": 844,
+      "changedPixelFraction": 0.9999969619637866,
+      "mae": 0.10981046625317605,
+      "ssim": 0.7426312782889648,
+      "windows": 5194
+    },
+    {
+      "name": "mobile-2",
+      "fraction": 0.25,
+      "originalSHA256": "26d33d6dedb5e5e0923aae0d170d756a684b7c4f56e05ec74c6efe18c7941ae0",
+      "localSHA256": "5be09cde67cd9a0775878f00ba566a9735479b8b890c48a468323acd3c3e0096",
+      "width": 390,
+      "height": 844,
+      "changedPixelFraction": 1,
+      "mae": 0.1381662055999943,
+      "ssim": 0.8264672801290794,
+      "windows": 5194
+    },
+    {
+      "name": "mobile-3",
+      "fraction": 0.5,
+      "originalSHA256": "4d222544390dda34d18a4da1b5934b5d6b58c415aaafe6778d34c283d0104334",
+      "localSHA256": "d768d05751aa3be5d517ab1cfbd69153c961e7bde7b0d2e10e882262605c8c68",
+      "width": 390,
+      "height": 844,
+      "changedPixelFraction": 1,
+      "mae": 0.14313462987982084,
+      "ssim": 0.7698640886330533,
+      "windows": 5194
+    },
+    {
+      "name": "mobile-4",
+      "fraction": 0.75,
+      "originalSHA256": "793382cf2654fc35c8647804757cc14eeff03adba6bcff1f1be8c1d8fdb2ad16",
+      "localSHA256": "cbe02cf4dbe413ab98225d584930921e264a2d6faa0b0478183d5d1a6f333584",
+      "width": 390,
+      "height": 844,
+      "changedPixelFraction": 0.9999878478551464,
+      "mae": 0.11673747872381829,
+      "ssim": 0.6764933560074741,
+      "windows": 5194
+    },
+    {
+      "name": "mobile-5",
+      "fraction": 1,
+      "originalSHA256": "0d2123c79ab41d4698f4688ec059baecfd8b2b1fdffd9ec982990a439ef55844",
+      "localSHA256": "b9428998464c98bdd89097facc810d6eab32a56dd73b240989b62c500c028c37",
+      "width": 390,
+      "height": 844,
+      "changedPixelFraction": 1,
+      "mae": 0.09456029489204845,
+      "ssim": 0.7162679680187872,
+      "windows": 5194
+    },
+    {
+      "name": "desktop-0",
+      "fraction": 0,
+      "originalSHA256": "effe132c3e64b44cc23f84cd0de86cabb74a9b7dd9604f6b27f9511e933a4aa4",
+      "localSHA256": "b47365fbf4fdfa3a56bd1bb6b01c98c2294ea35d2e4ad808adef03d0031c4332",
+      "width": 1440,
+      "height": 900,
+      "changedPixelFraction": 0.9999992283950617,
+      "mae": 0.13148997014443636,
+      "ssim": 0.7668435538116916,
+      "windows": 20340
+    },
+    {
+      "name": "desktop-1",
+      "fraction": 0.1,
+      "originalSHA256": "d5a5f0c7aae59e266b21c4b8b623eda7a9387f687e5d6eb5f91ae51fb9e48968",
+      "localSHA256": "7bbb42db9e4b5b86ce1a322ae41a9603bef8dbe867b3421e4d4592fa8f89f6d5",
+      "width": 1440,
+      "height": 900,
+      "changedPixelFraction": 0.9999992283950617,
+      "mae": 0.08260225026224481,
+      "ssim": 0.8359524255318368,
+      "windows": 20340
+    },
+    {
+      "name": "desktop-2",
+      "fraction": 0.25,
+      "originalSHA256": "4c699c39b67ebf8dee44f9b4986bf8df975297a2fbb546c7e6cd23bec1f3a7e1",
+      "localSHA256": "17ea66bc5099673154ed363107a78ac52cdf749974df42611c51b548be1994c1",
+      "width": 1440,
+      "height": 900,
+      "changedPixelFraction": 0.9917716049382717,
+      "mae": 0.15180929052691036,
+      "ssim": 0.8285616767707336,
+      "windows": 20340
+    },
+    {
+      "name": "desktop-3",
+      "fraction": 0.5,
+      "originalSHA256": "fba2fcb512c949994966bc936bc2a569c37d9c9fa4d92ede643ff1370e3c0d41",
+      "localSHA256": "60429f7fc48822f726fb505ee8ccd756c0d48c6dad6ce52a1a6d16d58ee683c7",
+      "width": 1440,
+      "height": 900,
+      "changedPixelFraction": 0.9869359567901235,
+      "mae": 0.14547674392802387,
+      "ssim": 0.8436249357414097,
+      "windows": 20340
+    },
+    {
+      "name": "desktop-4",
+      "fraction": 0.75,
+      "originalSHA256": "e14d4d18fc486eeb5a5e8ecbe445c92b9adf7c79b433d3c8cd83b5988e6c1148",
+      "localSHA256": "2ec15bd31aea6926f4705a55c371f666c494e496554cc9bea96e5d4e5f643780",
+      "width": 1440,
+      "height": 900,
+      "changedPixelFraction": 0.9999922839506172,
+      "mae": 0.05641231138545953,
+      "ssim": 0.8459271266451752,
+      "windows": 20340
+    },
+    {
+      "name": "desktop-5",
+      "fraction": 1,
+      "originalSHA256": "c8341ff84070b89a8321be2e7a1d8c235ef4c2cd8f76e95cc0f33ed2792318e0",
+      "localSHA256": "c59393fe49f3d15ed4ca6808bdbf9a760d1bbd0aeffe16c57a5dee9916f9f434",
+      "width": 1440,
+      "height": 900,
+      "changedPixelFraction": 1,
+      "mae": 0.05306538671023965,
+      "ssim": 0.8751875621381817,
+      "windows": 20340
+    }
+  ]
+}
