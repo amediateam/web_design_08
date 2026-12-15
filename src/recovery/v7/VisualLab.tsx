@@ -24,11 +24,11 @@ export default function VisualLab(){
   return <div key={id} className="v7-account-stage" style={{position:'absolute',top:y(r.y),left:0,width:'100%',height:y(end-r.y)}}>
    <section id={id} className="v7-account" style={{height:y(r.h),top:y(mobile&&id==='spend'?0:p.accountPinTop),background:i===0?TOKENS.vault:TOKENS.smart}}>
     <h2>{i===0?'Vault':'Smart Account'}</h2><p>Account presentation geometry · original media HOLD</p>
-    {!mobile&&<canvas width={p.canvases[i+1].width} height={p.canvases[i+1].height} className="v7-reveal-canvas" style={{width:p.canvases[i+1].w*sx,height:y(p.canvases[i+1].h)}} aria-label="Unrecovered reveal canvas"/>}
+    {<canvas width={p.canvases[i+1].width} height={p.canvases[i+1].height} className="v7-reveal-canvas" style={mobile?{display:"none"}:{width:p.canvases[i+1].w*sx,height:y(p.canvases[i+1].h)}} aria-label="Unrecovered reveal canvas"/>}
    </section>
   </div>
  })}
- {(['why','how','join'] as const).map(id=><section id={id} key={id} className="v7-region" style={rect(d[id])}><h2>{id==='why'?'Benefits':id==='how'?'Technology':'Registration unavailable'}</h2><p>{id==='join'?'No data is collected.':'Content and media not recovered.'}</p></section>)}
+ {(['why','how','join'] as const).map(id=><section id={id} key={id} className="v7-region" style={rect(d[id])}><h2>{id==='why'?'Benefits':id==='how'?'Technology':'Registration unavailable'}</h2><p>{id==='join'?'No data is collected.':'Content and media not recovered.'}</p>{id==='why'&&<canvas aria-label="Unrecovered benefits canvas" width={p.canvases[3].width} height={p.canvases[3].height} style={{position:'absolute',pointerEvents:'none',left:(p.canvases[3].x-d.why.x)*sx,top:y(p.canvases[3].y-d.why.y),width:p.canvases[3].w*sx,height:y(p.canvases[3].h)}}/>}</section>)}
  <section id="partners" hidden/>
  <footer className="v7-footer" style={{top:y(d.join.y+d.join.h)}}><p>Independent recovery laboratory · {exact?'measured viewport':'extrapolated viewport'}</p><Link to="/__recovery/runtime">Evidence laboratory</Link></footer>
  </main>
