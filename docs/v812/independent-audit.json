@@ -1,0 +1,86 @@
+{
+  "historicalPNG": 689,
+  "newPNG": 74,
+  "roiChecks": 306,
+  "frameDifferenceCounters": 72,
+  "maxMAEDifference": 5.551115123125783e-17,
+  "maxChangedFractionDifference": 0,
+  "maxForegroundRecallDifference": 0,
+  "frameCounterMismatches": 0,
+  "desktopRGB": {
+    "frames": 30,
+    "changed": 0
+  },
+  "chainRGB": {
+    "frames": 12,
+    "changed": 0
+  },
+  "frozenRGB": {
+    "frames": 18,
+    "changed": 0
+  },
+  "header": {
+    "gradient811": {
+      "ssim": 0.9294931146230258,
+      "fgPrecision": 0.9538246268656716,
+      "edgePrecision": 0.634974533106961
+    },
+    "edge812": {
+      "ssim": 0.9369391637434697,
+      "mae": 0.030980788274905923,
+      "fgPrecision": 0.9876847290640394,
+      "edgePrecision": 0.7019867549668874,
+      "fgRecall": 0.9176201372997712,
+      "bbox": 0,
+      "regressionsAgainstV85": []
+    }
+  },
+  "join": {
+    "gradient811": {
+      "outside": 14,
+      "inside": 37,
+      "ssim": 0.9699673733368044,
+      "precision": 0.9922811293926468
+    },
+    "edge812": {
+      "outside": 8,
+      "inside": 37,
+      "extra": 38,
+      "ssim": 0.9686790401371226,
+      "mae": 0.011539116656763715,
+      "changed": 0.2910606060606061,
+      "recall": 0.9908833063209076,
+      "precision": 0.992290525461554,
+      "bbox": 0
+    }
+  },
+  "chainCopy": {
+    "ssim": 0.6461100923503945,
+    "mae": 0.1577408447440553,
+    "changed": 0.32496242160369043,
+    "changedPixels": 12539,
+    "frozenBudget": 12594,
+    "previousChangedPixels": 12886,
+    "margin": 55,
+    "noticeRowsChanged": 6018,
+    "regressions": []
+  },
+  "benefitsCopy": {
+    "ssim": 0.7823342744586268,
+    "mae": 0.06111609615597652,
+    "changed": 0.1696563088512241,
+    "changedPixels": 7207,
+    "frozenBudget": 6509,
+    "excess": 698,
+    "bbox": 1
+  },
+  "introCopy": {
+    "ssim": 0.8319929739916256,
+    "mae": 0.04813915966386555,
+    "changed": 0.11988571428571429,
+    "changedPixels": 4196,
+    "frozenBudget": 3164,
+    "excess": 1032
+  },
+  "note": "Independent Pillow/NumPy audit: historical and new PNG hashes and dimensions, full ROI MAE, exact mismatch fraction, modal-bin foreground recall, evaluation RGB counters. Header precision and recall are separate metrics. Recovery notice retained; count in full gate. Original font/motion/absolute parity not established."
+}

@@ -1,0 +1,6563 @@
+{
+  "run": 49563462195,
+  "job": 152609217534,
+  "codeCommit": "96ef2334483a12fc5a61a5279a359f053f64db52",
+  "conclusion": "success",
+  "tests": {
+    "node": 66,
+    "python": 4,
+    "browser": 16,
+    "total": 86
+  },
+  "buildSeconds": 1.75,
+  "browserSeconds": 9.8,
+  "artifact": 16893046748,
+  "archiveSHA256": "e9475ceb7864d7a2c24dc84a30a7116eb5d5ed17761f76c7cee7ff611d54fe97",
+  "isolation": {
+    "sha256": "26984cdf2a70087ad04016c107de7f61f32c9fef31be495fec670a0b80ef0c4d",
+    "summary": {
+      "screenshots": 74,
+      "regionalComparisons": 306,
+      "semanticComponentsAccepted": 0
+    },
+    "required": {
+      "pass": true,
+      "failures": [],
+      "protectedModes": [
+        "control",
+        "desktop",
+        "chain"
+      ]
+    },
+    "cardProfiles": [
+      {
+        "label": "original",
+        "probes": [
+          {
+            "y": 0,
+            "first": 84,
+            "last": 151,
+            "count": 45
+          },
+          {
+            "y": 10,
+            "first": 84,
+            "last": 146,
+            "count": 63
+          },
+          {
+            "y": 50,
+            "first": 86,
+            "last": 106,
+            "count": 18
+          },
+          {
+            "y": 60,
+            "first": null,
+            "last": null,
+            "count": 0
+          },
+          {
+            "y": 65,
+            "first": null,
+            "last": null,
+            "count": 0
+          },
+          {
+            "y": 80,
+            "first": null,
+            "last": null,
+            "count": 0
+          },
+          {
+            "y": 100,
+            "first": null,
+            "last": null,
+            "count": 0
+          }
+        ],
+        "samples": [
+          {
+            "x": 28,
+            "y": 0,
+            "rgb": [
+              245,
+              231,
+              233
+            ]
+          },
+          {
+            "x": 40,
+            "y": 0,
+            "rgb": [
+              245,
+              231,
+              233
+            ]
+          },
+          {
+            "x": 64,
+            "y": 0,
+            "rgb": [
+              245,
+              230,
+              232
+            ]
+          },
+          {
+            "x": 345,
+            "y": 0,
+            "rgb": [
+              248,
+              224,
+              226
+            ]
+          },
+          {
+            "x": 355,
+            "y": 0,
+            "rgb": [
+              248,
+              224,
+              226
+            ]
+          },
+          {
+            "x": 28,
+            "y": 65,
+            "rgb": [
+              247,
+              227,
+              229
+            ]
+          },
+          {
+            "x": 40,
+            "y": 65,
+            "rgb": [
+              247,
+              227,
+              229
+            ]
+          },
+          {
+            "x": 64,
+            "y": 65,
+            "rgb": [
+              247,
+              226,
+              228
+            ]
+          },
+          {
+            "x": 345,
+            "y": 65,
+            "rgb": [
+              249,
+              220,
+              221
+            ]
+          },
+          {
+            "x": 355,
+            "y": 65,
+            "rgb": [
+              249,
+              219,
+              221
+            ]
+          },
+          {
+            "x": 28,
+            "y": 100,
+            "rgb": [
+              247,
+              224,
+              226
+            ]
+          },
+          {
+            "x": 40,
+            "y": 100,
+            "rgb": [
+              247,
+              224,
+              226
+            ]
+          },
+          {
+            "x": 64,
+            "y": 100,
+            "rgb": [
+              247,
+              224,
+              225
+            ]
+          },
+          {
+            "x": 345,
+            "y": 100,
+            "rgb": [
+              250,
+              218,
+              219
+            ]
+          },
+          {
+            "x": 355,
+            "y": 100,
+            "rgb": [
+              250,
+              218,
+              219
+            ]
+          },
+          {
+            "x": 28,
+            "y": 150,
+            "rgb": [
+              248,
+              221,
+              223
+            ]
+          },
+          {
+            "x": 40,
+            "y": 150,
+            "rgb": [
+              248,
+              221,
+              223
+            ]
+          },
+          {
+            "x": 64,
+            "y": 150,
+            "rgb": [
+              248,
+              220,
+              222
+            ]
+          },
+          {
+            "x": 345,
+            "y": 150,
+            "rgb": [
+              251,
+              215,
+              216
+            ]
+          },
+          {
+            "x": 355,
+            "y": 150,
+            "rgb": [
+              251,
+              214,
+              215
+            ]
+          }
+        ]
+      },
+      {
+        "label": "color810",
+        "probes": [
+          {
+            "y": 0,
+            "first": 83,
+            "last": 132,
+            "count": 50
+          },
+          {
+            "y": 10,
+            "first": 81,
+            "last": 128,
+            "count": 48
+          },
+          {
+            "y": 50,
+            "first": 74,
+            "last": 112,
+            "count": 39
+          },
+          {
+            "y": 60,
+            "first": 79,
+            "last": 107,
+            "count": 29
+          },
+          {
+            "y": 65,
+            "first": null,
+            "last": null,
+            "count": 0
+          },
+          {
+            "y": 80,
+            "first": null,
+            "last": null,
+            "count": 0
+          },
+          {
+            "y": 100,
+            "first": null,
+            "last": null,
+            "count": 0
+          }
+        ],
+        "samples": [
+          {
+            "x": 28,
+            "y": 0,
+            "rgb": [
+              244,
+              235,
+              237
+            ]
+          },
+          {
+            "x": 40,
+            "y": 0,
+            "rgb": [
+              244,
+              234,
+              236
+            ]
+          },
+          {
+            "x": 64,
+            "y": 0,
+            "rgb": [
+              244,
+              234,
+              236
+            ]
+          },
+          {
+            "x": 345,
+            "y": 0,
+            "rgb": [
+              248,
+              225,
+              226
+            ]
+          },
+          {
+            "x": 355,
+            "y": 0,
+            "rgb": [
+              248,
+              224,
+              226
+            ]
+          },
+          {
+            "x": 28,
+            "y": 65,
+            "rgb": [
+              245,
+              232,
+              234
+            ]
+          },
+          {
+            "x": 40,
+            "y": 65,
+            "rgb": [
+              245,
+              232,
+              234
+            ]
+          },
+          {
+            "x": 64,
+            "y": 65,
+            "rgb": [
+              246,
+              231,
+              233
+            ]
+          },
+          {
+            "x": 345,
+            "y": 65,
+            "rgb": [
+              249,
+              220,
+              221
+            ]
+          },
+          {
+            "x": 355,
+            "y": 65,
+            "rgb": [
+              249,
+              220,
+              221
+            ]
+          },
+          {
+            "x": 28,
+            "y": 100,
+            "rgb": [
+              245,
+              229,
+              231
+            ]
+          },
+          {
+            "x": 40,
+            "y": 100,
+            "rgb": [
+              245,
+              229,
+              231
+            ]
+          },
+          {
+            "x": 64,
+            "y": 100,
+            "rgb": [
+              246,
+              228,
+              230
+            ]
+          },
+          {
+            "x": 345,
+            "y": 100,
+            "rgb": [
+              250,
+              218,
+              219
+            ]
+          },
+          {
+            "x": 355,
+            "y": 100,
+            "rgb": [
+              250,
+              218,
+              219
+            ]
+          },
+          {
+            "x": 28,
+            "y": 150,
+            "rgb": [
+              246,
+              226,
+              228
+            ]
+          },
+          {
+            "x": 40,
+            "y": 150,
+            "rgb": [
+              246,
+              226,
+              227
+            ]
+          },
+          {
+            "x": 64,
+            "y": 150,
+            "rgb": [
+              247,
+              225,
+              226
+            ]
+          },
+          {
+            "x": 345,
+            "y": 150,
+            "rgb": [
+              251,
+              215,
+              216
+            ]
+          },
+          {
+            "x": 355,
+            "y": 150,
+            "rgb": [
+              251,
+              214,
+              215
+            ]
+          }
+        ]
+      },
+      {
+        "label": "edge812",
+        "probes": [
+          {
+            "y": 0,
+            "first": 85,
+            "last": 133,
+            "count": 49
+          },
+          {
+            "y": 10,
+            "first": 85,
+            "last": 131,
+            "count": 47
+          },
+          {
+            "y": 50,
+            "first": 85,
+            "last": 122,
+            "count": 38
+          },
+          {
+            "y": 60,
+            "first": 90,
+            "last": 120,
+            "count": 31
+          },
+          {
+            "y": 65,
+            "first": 113,
+            "last": 117,
+            "count": 5
+          },
+          {
+            "y": 80,
+            "first": null,
+            "last": null,
+            "count": 0
+          },
+          {
+            "y": 100,
+            "first": null,
+            "last": null,
+            "count": 0
+          }
+        ],
+        "samples": [
+          {
+            "x": 28,
+            "y": 0,
+            "rgb": [
+              245,
+              231,
+              233
+            ]
+          },
+          {
+            "x": 40,
+            "y": 0,
+            "rgb": [
+              245,
+              231,
+              233
+            ]
+          },
+          {
+            "x": 64,
+            "y": 0,
+            "rgb": [
+              245,
+              230,
+              232
+            ]
+          },
+          {
+            "x": 345,
+            "y": 0,
+            "rgb": [
+              248,
+              224,
+              226
+            ]
+          },
+          {
+            "x": 355,
+            "y": 0,
+            "rgb": [
+              248,
+              224,
+              226
+            ]
+          },
+          {
+            "x": 28,
+            "y": 65,
+            "rgb": [
+              247,
+              227,
+              229
+            ]
+          },
+          {
+            "x": 40,
+            "y": 65,
+            "rgb": [
+              247,
+              227,
+              229
+            ]
+          },
+          {
+            "x": 64,
+            "y": 65,
+            "rgb": [
+              247,
+              226,
+              228
+            ]
+          },
+          {
+            "x": 345,
+            "y": 65,
+            "rgb": [
+              249,
+              220,
+              221
+            ]
+          },
+          {
+            "x": 355,
+            "y": 65,
+            "rgb": [
+              249,
+              219,
+              221
+            ]
+          },
+          {
+            "x": 28,
+            "y": 100,
+            "rgb": [
+              247,
+              225,
+              226
+            ]
+          },
+          {
+            "x": 40,
+            "y": 100,
+            "rgb": [
+              247,
+              224,
+              226
+            ]
+          },
+          {
+            "x": 64,
+            "y": 100,
+            "rgb": [
+              247,
+              224,
+              225
+            ]
+          },
+          {
+            "x": 345,
+            "y": 100,
+            "rgb": [
+              250,
+              218,
+              219
+            ]
+          },
+          {
+            "x": 355,
+            "y": 100,
+            "rgb": [
+              250,
+              218,
+              219
+            ]
+          },
+          {
+            "x": 28,
+            "y": 150,
+            "rgb": [
+              248,
+              221,
+              223
+            ]
+          },
+          {
+            "x": 40,
+            "y": 150,
+            "rgb": [
+              248,
+              221,
+              222
+            ]
+          },
+          {
+            "x": 64,
+            "y": 150,
+            "rgb": [
+              248,
+              220,
+              222
+            ]
+          },
+          {
+            "x": 345,
+            "y": 150,
+            "rgb": [
+              251,
+              215,
+              216
+            ]
+          },
+          {
+            "x": 355,
+            "y": 150,
+            "rgb": [
+              251,
+              214,
+              215
+            ]
+          }
+        ]
+      },
+      {
+        "label": "chain812",
+        "probes": [
+          {
+            "y": 0,
+            "first": 83,
+            "last": 131,
+            "count": 49
+          },
+          {
+            "y": 10,
+            "first": 83,
+            "last": 128,
+            "count": 46
+          },
+          {
+            "y": 50,
+            "first": 83,
+            "last": 120,
+            "count": 38
+          },
+          {
+            "y": 60,
+            "first": 88,
+            "last": 118,
+            "count": 31
+          },
+          {
+            "y": 65,
+            "first": 111,
+            "last": 115,
+            "count": 5
+          },
+          {
+            "y": 80,
+            "first": null,
+            "last": null,
+            "count": 0
+          },
+          {
+            "y": 100,
+            "first": null,
+            "last": null,
+            "count": 0
+          }
+        ],
+        "samples": [
+          {
+            "x": 28,
+            "y": 0,
+            "rgb": [
+              245,
+              231,
+              233
+            ]
+          },
+          {
+            "x": 40,
+            "y": 0,
+            "rgb": [
+              245,
+              231,
+              233
+            ]
+          },
+          {
+            "x": 64,
+            "y": 0,
+            "rgb": [
+              245,
+              230,
+              232
+            ]
+          },
+          {
+            "x": 345,
+            "y": 0,
+            "rgb": [
+              248,
+              224,
+              226
+            ]
+          },
+          {
+            "x": 355,
+            "y": 0,
+            "rgb": [
+              248,
+              224,
+              226
+            ]
+          },
+          {
+            "x": 28,
+            "y": 65,
+            "rgb": [
+              247,
+              227,
+              229
+            ]
+          },
+          {
+            "x": 40,
+            "y": 65,
+            "rgb": [
+              247,
+              227,
+              229
+            ]
+          },
+          {
+            "x": 64,
+            "y": 65,
+            "rgb": [
+              247,
+              226,
+              228
+            ]
+          },
+          {
+            "x": 345,
+            "y": 65,
+            "rgb": [
+              249,
+              220,
+              221
+            ]
+          },
+          {
+            "x": 355,
+            "y": 65,
+            "rgb": [
+              249,
+              219,
+              221
+            ]
+          },
+          {
+            "x": 28,
+            "y": 100,
+            "rgb": [
+              247,
+              225,
+              226
+            ]
+          },
+          {
+            "x": 40,
+            "y": 100,
+            "rgb": [
+              247,
+              224,
+              226
+            ]
+          },
+          {
+            "x": 64,
+            "y": 100,
+            "rgb": [
+              247,
+              224,
+              225
+            ]
+          },
+          {
+            "x": 345,
+            "y": 100,
+            "rgb": [
+              250,
+              218,
+              219
+            ]
+          },
+          {
+            "x": 355,
+            "y": 100,
+            "rgb": [
+              250,
+              218,
+              219
+            ]
+          },
+          {
+            "x": 28,
+            "y": 150,
+            "rgb": [
+              248,
+              221,
+              223
+            ]
+          },
+          {
+            "x": 40,
+            "y": 150,
+            "rgb": [
+              248,
+              221,
+              222
+            ]
+          },
+          {
+            "x": 64,
+            "y": 150,
+            "rgb": [
+              248,
+              220,
+              222
+            ]
+          },
+          {
+            "x": 345,
+            "y": 150,
+            "rgb": [
+              251,
+              215,
+              216
+            ]
+          },
+          {
+            "x": 355,
+            "y": 150,
+            "rgb": [
+              251,
+              214,
+              215
+            ]
+          }
+        ]
+      },
+      {
+        "label": "text812",
+        "probes": [
+          {
+            "y": 0,
+            "first": 85,
+            "last": 133,
+            "count": 49
+          },
+          {
+            "y": 10,
+            "first": 85,
+            "last": 131,
+            "count": 47
+          },
+          {
+            "y": 50,
+            "first": 85,
+            "last": 122,
+            "count": 38
+          },
+          {
+            "y": 60,
+            "first": 90,
+            "last": 120,
+            "count": 31
+          },
+          {
+            "y": 65,
+            "first": 113,
+            "last": 117,
+            "count": 5
+          },
+          {
+            "y": 80,
+            "first": null,
+            "last": null,
+            "count": 0
+          },
+          {
+            "y": 100,
+            "first": null,
+            "last": null,
+            "count": 0
+          }
+        ],
+        "samples": [
+          {
+            "x": 28,
+            "y": 0,
+            "rgb": [
+              245,
+              231,
+              233
+            ]
+          },
+          {
+            "x": 40,
+            "y": 0,
+            "rgb": [
+              245,
+              231,
+              233
+            ]
+          },
+          {
+            "x": 64,
+            "y": 0,
+            "rgb": [
+              245,
+              230,
+              232
+            ]
+          },
+          {
+            "x": 345,
+            "y": 0,
+            "rgb": [
+              248,
+              224,
+              226
+            ]
+          },
+          {
+            "x": 355,
+            "y": 0,
+            "rgb": [
+              248,
+              224,
+              226
+            ]
+          },
+          {
+            "x": 28,
+            "y": 65,
+            "rgb": [
+              247,
+              227,
+              229
+            ]
+          },
+          {
+            "x": 40,
+            "y": 65,
+            "rgb": [
+              247,
+              227,
+              229
+            ]
+          },
+          {
+            "x": 64,
+            "y": 65,
+            "rgb": [
+              247,
+              226,
+              228
+            ]
+          },
+          {
+            "x": 345,
+            "y": 65,
+            "rgb": [
+              249,
+              220,
+              221
+            ]
+          },
+          {
+            "x": 355,
+            "y": 65,
+            "rgb": [
+              249,
+              219,
+              221
+            ]
+          },
+          {
+            "x": 28,
+            "y": 100,
+            "rgb": [
+              247,
+              225,
+              226
+            ]
+          },
+          {
+            "x": 40,
+            "y": 100,
+            "rgb": [
+              247,
+              224,
+              226
+            ]
+          },
+          {
+            "x": 64,
+            "y": 100,
+            "rgb": [
+              247,
+              224,
+              225
+            ]
+          },
+          {
+            "x": 345,
+            "y": 100,
+            "rgb": [
+              250,
+              218,
+              219
+            ]
+          },
+          {
+            "x": 355,
+            "y": 100,
+            "rgb": [
+              250,
+              218,
+              219
+            ]
+          },
+          {
+            "x": 28,
+            "y": 150,
+            "rgb": [
+              248,
+              221,
+              223
+            ]
+          },
+          {
+            "x": 40,
+            "y": 150,
+            "rgb": [
+              248,
+              221,
+              222
+            ]
+          },
+          {
+            "x": 64,
+            "y": 150,
+            "rgb": [
+              248,
+              220,
+              222
+            ]
+          },
+          {
+            "x": 345,
+            "y": 150,
+            "rgb": [
+              251,
+              215,
+              216
+            ]
+          },
+          {
+            "x": 355,
+            "y": 150,
+            "rgb": [
+              251,
+              214,
+              215
+            ]
+          }
+        ]
+      }
+    ],
+    "diagnostics": [
+      {
+        "label": "v88",
+        "id": "mobile-4-header",
+        "refBg": [
+          246.5539667896679,
+          227.6522140221402,
+          229.6190036900369
+        ],
+        "candidateBg": [
+          246.9829752736117,
+          224.94000810701257,
+          226.4787190920146
+        ],
+        "rows": [
+          {
+            "threshold": 16,
+            "shared": false,
+            "reference": 3255,
+            "candidate": 2956,
+            "missing": 339,
+            "inside": 0,
+            "outside": 339,
+            "extra": 40
+          },
+          {
+            "threshold": 16,
+            "shared": true,
+            "reference": 3255,
+            "candidate": 2959,
+            "missing": 338,
+            "inside": 0,
+            "outside": 338,
+            "extra": 42
+          },
+          {
+            "threshold": 24,
+            "shared": false,
+            "reference": 2185,
+            "candidate": 1879,
+            "missing": 350,
+            "inside": 0,
+            "outside": 350,
+            "extra": 44
+          },
+          {
+            "threshold": 24,
+            "shared": true,
+            "reference": 2185,
+            "candidate": 1884,
+            "missing": 346,
+            "inside": 0,
+            "outside": 346,
+            "extra": 45
+          },
+          {
+            "threshold": 32,
+            "shared": false,
+            "reference": 2169,
+            "candidate": 1872,
+            "missing": 345,
+            "inside": 0,
+            "outside": 345,
+            "extra": 48
+          },
+          {
+            "threshold": 32,
+            "shared": true,
+            "reference": 2169,
+            "candidate": 1872,
+            "missing": 345,
+            "inside": 0,
+            "outside": 345,
+            "extra": 48
+          }
+        ],
+        "rgbSplit": {
+          "inkOverlapChanged": 4538,
+          "extraInk": 0,
+          "missingInk": 990,
+          "backgroundChanged": 16,
+          "noticeRowsChanged": 0,
+          "total": 5544
+        },
+        "edgeBands": [
+          {
+            "left": 0,
+            "right": 10,
+            "extraFG": 0,
+            "missingFG": 0,
+            "extraEdge": 0,
+            "missingEdge": 0
+          },
+          {
+            "left": 10,
+            "right": 20,
+            "extraFG": 0,
+            "missingFG": 4,
+            "extraEdge": 22,
+            "missingEdge": 5
+          },
+          {
+            "left": 20,
+            "right": 30,
+            "extraFG": 0,
+            "missingFG": 26,
+            "extraEdge": 10,
+            "missingEdge": 26
+          },
+          {
+            "left": 30,
+            "right": 40,
+            "extraFG": 5,
+            "missingFG": 26,
+            "extraEdge": 30,
+            "missingEdge": 31
+          },
+          {
+            "left": 40,
+            "right": 50,
+            "extraFG": 3,
+            "missingFG": 33,
+            "extraEdge": 32,
+            "missingEdge": 57
+          },
+          {
+            "left": 50,
+            "right": 60,
+            "extraFG": 0,
+            "missingFG": 20,
+            "extraEdge": 21,
+            "missingEdge": 9
+          },
+          {
+            "left": 60,
+            "right": 70,
+            "extraFG": 7,
+            "missingFG": 27,
+            "extraEdge": 34,
+            "missingEdge": 31
+          },
+          {
+            "left": 70,
+            "right": 80,
+            "extraFG": 27,
+            "missingFG": 148,
+            "extraEdge": 63,
+            "missingEdge": 97
+          },
+          {
+            "left": 80,
+            "right": 90,
+            "extraFG": 2,
+            "missingFG": 61,
+            "extraEdge": 39,
+            "missingEdge": 4
+          },
+          {
+            "left": 90,
+            "right": 100,
+            "extraFG": 0,
+            "missingFG": 5,
+            "extraEdge": 6,
+            "missingEdge": 13
+          }
+        ],
+        "originalRows": [
+          {
+            "top": 22,
+            "bottom": 42,
+            "left": 16,
+            "right": 77,
+            "count": 587
+          }
+        ],
+        "candidateRows": [
+          {
+            "top": 23,
+            "bottom": 42,
+            "left": 16,
+            "right": 77,
+            "count": 480
+          }
+        ]
+      },
+      {
+        "label": "v88",
+        "id": "mobile-4-join",
+        "refBg": [
+          248.0958904109589,
+          248.0958904109589,
+          248.0958904109589
+        ],
+        "candidateBg": [
+          248.62983995869902,
+          220.39855446566855,
+          221.66752710376872
+        ],
+        "rows": [
+          {
+            "threshold": 16,
+            "shared": false,
+            "reference": 4981,
+            "candidate": 4641,
+            "missing": 1959,
+            "inside": 58,
+            "outside": 1901,
+            "extra": 1619
+          },
+          {
+            "threshold": 16,
+            "shared": true,
+            "reference": 4981,
+            "candidate": 4973,
+            "missing": 33,
+            "inside": 33,
+            "outside": 0,
+            "extra": 25
+          },
+          {
+            "threshold": 24,
+            "shared": false,
+            "reference": 4936,
+            "candidate": 4580,
+            "missing": 1996,
+            "inside": 97,
+            "outside": 1899,
+            "extra": 1640
+          },
+          {
+            "threshold": 24,
+            "shared": true,
+            "reference": 4936,
+            "candidate": 4963,
+            "missing": 37,
+            "inside": 37,
+            "outside": 0,
+            "extra": 64
+          },
+          {
+            "threshold": 32,
+            "shared": false,
+            "reference": 2767,
+            "candidate": 2985,
+            "missing": 41,
+            "inside": 41,
+            "outside": 0,
+            "extra": 259
+          },
+          {
+            "threshold": 32,
+            "shared": true,
+            "reference": 2767,
+            "candidate": 3019,
+            "missing": 36,
+            "inside": 36,
+            "outside": 0,
+            "extra": 288
+          }
+        ],
+        "rgbSplit": {
+          "inkOverlapChanged": 1707,
+          "extraInk": 270,
+          "missingInk": 93,
+          "backgroundChanged": 1798,
+          "noticeRowsChanged": 0,
+          "total": 3868
+        },
+        "edgeBands": null,
+        "originalRows": [
+          {
+            "top": 20,
+            "bottom": 45,
+            "left": 18,
+            "right": 75,
+            "count": 1152
+          }
+        ],
+        "candidateRows": [
+          {
+            "top": 20,
+            "bottom": 45,
+            "left": 18,
+            "right": 75,
+            "count": 1247
+          }
+        ]
+      },
+      {
+        "label": "v88",
+        "id": "mobile-4-benefits-copy",
+        "refBg": [
+          248,
+          248,
+          248
+        ],
+        "candidateBg": [
+          248,
+          248,
+          248
+        ],
+        "rows": [
+          {
+            "threshold": 16,
+            "shared": false,
+            "reference": 6182,
+            "candidate": 6295,
+            "missing": 3164,
+            "inside": 0,
+            "outside": 3164,
+            "extra": 3277
+          },
+          {
+            "threshold": 16,
+            "shared": true,
+            "reference": 6182,
+            "candidate": 6295,
+            "missing": 3164,
+            "inside": 0,
+            "outside": 3164,
+            "extra": 3277
+          },
+          {
+            "threshold": 24,
+            "shared": false,
+            "reference": 6060,
+            "candidate": 6148,
+            "missing": 3167,
+            "inside": 0,
+            "outside": 3167,
+            "extra": 3255
+          },
+          {
+            "threshold": 24,
+            "shared": true,
+            "reference": 6060,
+            "candidate": 6148,
+            "missing": 3167,
+            "inside": 0,
+            "outside": 3167,
+            "extra": 3255
+          },
+          {
+            "threshold": 32,
+            "shared": false,
+            "reference": 5913,
+            "candidate": 5963,
+            "missing": 3176,
+            "inside": 0,
+            "outside": 3176,
+            "extra": 3226
+          },
+          {
+            "threshold": 32,
+            "shared": true,
+            "reference": 5913,
+            "candidate": 5963,
+            "missing": 3176,
+            "inside": 0,
+            "outside": 3176,
+            "extra": 3226
+          }
+        ],
+        "rgbSplit": {
+          "inkOverlapChanged": 2826,
+          "extraInk": 3358,
+          "missingInk": 3148,
+          "backgroundChanged": 0,
+          "noticeRowsChanged": 0,
+          "total": 9332
+        },
+        "edgeBands": null,
+        "originalRows": [
+          {
+            "top": 189,
+            "bottom": 208,
+            "left": 7,
+            "right": 316,
+            "count": 2005
+          },
+          {
+            "top": 226,
+            "bottom": 240,
+            "left": 6,
+            "right": 282,
+            "count": 658
+          },
+          {
+            "top": 248,
+            "bottom": 262,
+            "left": 6,
+            "right": 225,
+            "count": 494
+          },
+          {
+            "top": 270,
+            "bottom": 281,
+            "left": 7,
+            "right": 181,
+            "count": 413
+          }
+        ],
+        "candidateRows": [
+          {
+            "top": 189,
+            "bottom": 208,
+            "left": 8,
+            "right": 330,
+            "count": 2117
+          },
+          {
+            "top": 224,
+            "bottom": 238,
+            "left": 6,
+            "right": 260,
+            "count": 616
+          },
+          {
+            "top": 246,
+            "bottom": 260,
+            "left": 7,
+            "right": 277,
+            "count": 646
+          },
+          {
+            "top": 268,
+            "bottom": 279,
+            "left": 7,
+            "right": 158,
+            "count": 382
+          }
+        ]
+      },
+      {
+        "label": "v88",
+        "id": "mobile-4-chain-copy",
+        "refBg": [
+          248,
+          248,
+          248
+        ],
+        "candidateBg": [
+          248,
+          248,
+          248
+        ],
+        "rows": [
+          {
+            "threshold": 16,
+            "shared": false,
+            "reference": 7292,
+            "candidate": 11157,
+            "missing": 3124,
+            "inside": 0,
+            "outside": 3124,
+            "extra": 6989
+          },
+          {
+            "threshold": 16,
+            "shared": true,
+            "reference": 7292,
+            "candidate": 11157,
+            "missing": 3124,
+            "inside": 0,
+            "outside": 3124,
+            "extra": 6989
+          },
+          {
+            "threshold": 24,
+            "shared": false,
+            "reference": 7149,
+            "candidate": 10998,
+            "missing": 3132,
+            "inside": 0,
+            "outside": 3132,
+            "extra": 6981
+          },
+          {
+            "threshold": 24,
+            "shared": true,
+            "reference": 7149,
+            "candidate": 10998,
+            "missing": 3132,
+            "inside": 0,
+            "outside": 3132,
+            "extra": 6981
+          },
+          {
+            "threshold": 32,
+            "shared": false,
+            "reference": 6824,
+            "candidate": 10830,
+            "missing": 3046,
+            "inside": 0,
+            "outside": 3046,
+            "extra": 7052
+          },
+          {
+            "threshold": 32,
+            "shared": true,
+            "reference": 6824,
+            "candidate": 10830,
+            "missing": 3046,
+            "inside": 0,
+            "outside": 3046,
+            "extra": 7052
+          }
+        ],
+        "rgbSplit": {
+          "inkOverlapChanged": 2325,
+          "extraInk": 2749,
+          "missingInk": 2305,
+          "backgroundChanged": 798,
+          "noticeRowsChanged": 6018,
+          "total": 14195
+        },
+        "edgeBands": null,
+        "originalRows": [
+          {
+            "top": 746,
+            "bottom": 765,
+            "left": 7,
+            "right": 274,
+            "count": 1476
+          },
+          {
+            "top": 783,
+            "bottom": 797,
+            "left": 7,
+            "right": 273,
+            "count": 340
+          },
+          {
+            "top": 805,
+            "bottom": 819,
+            "left": 7,
+            "right": 246,
+            "count": 347
+          }
+        ],
+        "candidateRows": [
+          {
+            "top": 746,
+            "bottom": 765,
+            "left": 8,
+            "right": 287,
+            "count": 1846
+          },
+          {
+            "top": 781,
+            "bottom": 795,
+            "left": 7,
+            "right": 283,
+            "count": 628
+          },
+          {
+            "top": 803,
+            "bottom": 817,
+            "left": 7,
+            "right": 270,
+            "count": 644
+          },
+          {
+            "top": 825,
+            "bottom": 826,
+            "left": 64,
+            "right": 125,
+            "count": 4
+          }
+        ]
+      },
+      {
+        "label": "v89",
+        "id": "mobile-4-header",
+        "refBg": [
+          246.5539667896679,
+          227.6522140221402,
+          229.6190036900369
+        ],
+        "candidateBg": [
+          187.40692989524578,
+          206.0064464141821,
+          181.96776792908943
+        ],
+        "rows": [
+          {
+            "threshold": 16,
+            "shared": false,
+            "reference": 3255,
+            "candidate": 4747,
+            "missing": 1474,
+            "inside": 0,
+            "outside": 1474,
+            "extra": 2966
+          },
+          {
+            "threshold": 16,
+            "shared": true,
+            "reference": 3255,
+            "candidate": 3560,
+            "missing": 125,
+            "inside": 0,
+            "outside": 125,
+            "extra": 430
+          },
+          {
+            "threshold": 24,
+            "shared": false,
+            "reference": 2185,
+            "candidate": 4731,
+            "missing": 1471,
+            "inside": 0,
+            "outside": 1471,
+            "extra": 4017
+          },
+          {
+            "threshold": 24,
+            "shared": true,
+            "reference": 2185,
+            "candidate": 2488,
+            "missing": 127,
+            "inside": 0,
+            "outside": 127,
+            "extra": 430
+          },
+          {
+            "threshold": 32,
+            "shared": false,
+            "reference": 2169,
+            "candidate": 4715,
+            "missing": 1461,
+            "inside": 0,
+            "outside": 1461,
+            "extra": 4007
+          },
+          {
+            "threshold": 32,
+            "shared": true,
+            "reference": 2169,
+            "candidate": 2476,
+            "missing": 131,
+            "inside": 0,
+            "outside": 131,
+            "extra": 438
+          }
+        ],
+        "rgbSplit": {
+          "inkOverlapChanged": 2856,
+          "extraInk": 14,
+          "missingInk": 2672,
+          "backgroundChanged": 2,
+          "noticeRowsChanged": 0,
+          "total": 5544
+        },
+        "edgeBands": [
+          {
+            "left": 0,
+            "right": 10,
+            "extraFG": 660,
+            "missingFG": 0,
+            "extraEdge": 0,
+            "missingEdge": 0
+          },
+          {
+            "left": 10,
+            "right": 20,
+            "extraFG": 640,
+            "missingFG": 1,
+            "extraEdge": 67,
+            "missingEdge": 4
+          },
+          {
+            "left": 20,
+            "right": 30,
+            "extraFG": 514,
+            "missingFG": 0,
+            "extraEdge": 10,
+            "missingEdge": 26
+          },
+          {
+            "left": 30,
+            "right": 40,
+            "extraFG": 544,
+            "missingFG": 0,
+            "extraEdge": 30,
+            "missingEdge": 31
+          },
+          {
+            "left": 40,
+            "right": 50,
+            "extraFG": 533,
+            "missingFG": 0,
+            "extraEdge": 32,
+            "missingEdge": 57
+          },
+          {
+            "left": 50,
+            "right": 60,
+            "extraFG": 544,
+            "missingFG": 0,
+            "extraEdge": 21,
+            "missingEdge": 9
+          },
+          {
+            "left": 60,
+            "right": 70,
+            "extraFG": 483,
+            "missingFG": 4,
+            "extraEdge": 62,
+            "missingEdge": 25
+          },
+          {
+            "left": 70,
+            "right": 80,
+            "extraFG": 99,
+            "missingFG": 206,
+            "extraEdge": 69,
+            "missingEdge": 109
+          },
+          {
+            "left": 80,
+            "right": 90,
+            "extraFG": 0,
+            "missingFG": 618,
+            "extraEdge": 0,
+            "missingEdge": 12
+          },
+          {
+            "left": 90,
+            "right": 100,
+            "extraFG": 0,
+            "missingFG": 642,
+            "extraEdge": 0,
+            "missingEdge": 19
+          }
+        ],
+        "originalRows": [
+          {
+            "top": 22,
+            "bottom": 42,
+            "left": 16,
+            "right": 77,
+            "count": 587
+          }
+        ],
+        "candidateRows": [
+          {
+            "top": 23,
+            "bottom": 42,
+            "left": 16,
+            "right": 77,
+            "count": 485
+          }
+        ]
+      },
+      {
+        "label": "v89",
+        "id": "mobile-4-join",
+        "refBg": [
+          248.0958904109589,
+          248.0958904109589,
+          248.0958904109589
+        ],
+        "candidateBg": [
+          249.1371549893843,
+          218.91125265392782,
+          220.21783439490446
+        ],
+        "rows": [
+          {
+            "threshold": 16,
+            "shared": false,
+            "reference": 4981,
+            "candidate": 4219,
+            "missing": 2381,
+            "inside": 96,
+            "outside": 2285,
+            "extra": 1619
+          },
+          {
+            "threshold": 16,
+            "shared": true,
+            "reference": 4981,
+            "candidate": 4973,
+            "missing": 33,
+            "inside": 33,
+            "outside": 0,
+            "extra": 25
+          },
+          {
+            "threshold": 24,
+            "shared": false,
+            "reference": 4936,
+            "candidate": 4150,
+            "missing": 2394,
+            "inside": 138,
+            "outside": 2256,
+            "extra": 1608
+          },
+          {
+            "threshold": 24,
+            "shared": true,
+            "reference": 4936,
+            "candidate": 4963,
+            "missing": 37,
+            "inside": 37,
+            "outside": 0,
+            "extra": 64
+          },
+          {
+            "threshold": 32,
+            "shared": false,
+            "reference": 2767,
+            "candidate": 2550,
+            "missing": 240,
+            "inside": 73,
+            "outside": 167,
+            "extra": 23
+          },
+          {
+            "threshold": 32,
+            "shared": true,
+            "reference": 2767,
+            "candidate": 2605,
+            "missing": 194,
+            "inside": 61,
+            "outside": 133,
+            "extra": 32
+          }
+        ],
+        "rgbSplit": {
+          "inkOverlapChanged": 1457,
+          "extraInk": 111,
+          "missingInk": 351,
+          "backgroundChanged": 2004,
+          "noticeRowsChanged": 0,
+          "total": 3923
+        },
+        "edgeBands": null,
+        "originalRows": [
+          {
+            "top": 20,
+            "bottom": 45,
+            "left": 18,
+            "right": 75,
+            "count": 1152
+          }
+        ],
+        "candidateRows": [
+          {
+            "top": 20,
+            "bottom": 45,
+            "left": 18,
+            "right": 75,
+            "count": 1247
+          }
+        ]
+      },
+      {
+        "label": "v89",
+        "id": "mobile-4-benefits-copy",
+        "refBg": [
+          248,
+          248,
+          248
+        ],
+        "candidateBg": [
+          248,
+          248,
+          248
+        ],
+        "rows": [
+          {
+            "threshold": 16,
+            "shared": false,
+            "reference": 6182,
+            "candidate": 6372,
+            "missing": 2012,
+            "inside": 0,
+            "outside": 2012,
+            "extra": 2202
+          },
+          {
+            "threshold": 16,
+            "shared": true,
+            "reference": 6182,
+            "candidate": 6372,
+            "missing": 2012,
+            "inside": 0,
+            "outside": 2012,
+            "extra": 2202
+          },
+          {
+            "threshold": 24,
+            "shared": false,
+            "reference": 6060,
+            "candidate": 6196,
+            "missing": 2068,
+            "inside": 0,
+            "outside": 2068,
+            "extra": 2204
+          },
+          {
+            "threshold": 24,
+            "shared": true,
+            "reference": 6060,
+            "candidate": 6196,
+            "missing": 2068,
+            "inside": 0,
+            "outside": 2068,
+            "extra": 2204
+          },
+          {
+            "threshold": 32,
+            "shared": false,
+            "reference": 5913,
+            "candidate": 6003,
+            "missing": 2108,
+            "inside": 0,
+            "outside": 2108,
+            "extra": 2198
+          },
+          {
+            "threshold": 32,
+            "shared": true,
+            "reference": 5913,
+            "candidate": 6003,
+            "missing": 2108,
+            "inside": 0,
+            "outside": 2108,
+            "extra": 2198
+          }
+        ],
+        "rgbSplit": {
+          "inkOverlapChanged": 3718,
+          "extraInk": 2172,
+          "missingInk": 1892,
+          "backgroundChanged": 0,
+          "noticeRowsChanged": 0,
+          "total": 7782
+        },
+        "edgeBands": null,
+        "originalRows": [
+          {
+            "top": 189,
+            "bottom": 208,
+            "left": 7,
+            "right": 316,
+            "count": 2005
+          },
+          {
+            "top": 226,
+            "bottom": 240,
+            "left": 6,
+            "right": 282,
+            "count": 658
+          },
+          {
+            "top": 248,
+            "bottom": 262,
+            "left": 6,
+            "right": 225,
+            "count": 494
+          },
+          {
+            "top": 270,
+            "bottom": 281,
+            "left": 7,
+            "right": 181,
+            "count": 413
+          }
+        ],
+        "candidateRows": [
+          {
+            "top": 189,
+            "bottom": 208,
+            "left": 8,
+            "right": 318,
+            "count": 2057
+          },
+          {
+            "top": 226,
+            "bottom": 240,
+            "left": 6,
+            "right": 288,
+            "count": 703
+          },
+          {
+            "top": 248,
+            "bottom": 262,
+            "left": 6,
+            "right": 222,
+            "count": 510
+          },
+          {
+            "top": 270,
+            "bottom": 281,
+            "left": 7,
+            "right": 173,
+            "count": 420
+          }
+        ]
+      },
+      {
+        "label": "v89",
+        "id": "mobile-4-chain-copy",
+        "refBg": [
+          248,
+          248,
+          248
+        ],
+        "candidateBg": [
+          248,
+          248,
+          248
+        ],
+        "rows": [
+          {
+            "threshold": 16,
+            "shared": false,
+            "reference": 7292,
+            "candidate": 11138,
+            "missing": 2336,
+            "inside": 0,
+            "outside": 2336,
+            "extra": 6182
+          },
+          {
+            "threshold": 16,
+            "shared": true,
+            "reference": 7292,
+            "candidate": 11138,
+            "missing": 2336,
+            "inside": 0,
+            "outside": 2336,
+            "extra": 6182
+          },
+          {
+            "threshold": 24,
+            "shared": false,
+            "reference": 7149,
+            "candidate": 10968,
+            "missing": 2406,
+            "inside": 0,
+            "outside": 2406,
+            "extra": 6225
+          },
+          {
+            "threshold": 24,
+            "shared": true,
+            "reference": 7149,
+            "candidate": 10968,
+            "missing": 2406,
+            "inside": 0,
+            "outside": 2406,
+            "extra": 6225
+          },
+          {
+            "threshold": 32,
+            "shared": false,
+            "reference": 6824,
+            "candidate": 10767,
+            "missing": 2397,
+            "inside": 0,
+            "outside": 2397,
+            "extra": 6340
+          },
+          {
+            "threshold": 32,
+            "shared": true,
+            "reference": 6824,
+            "candidate": 10767,
+            "missing": 2397,
+            "inside": 0,
+            "outside": 2397,
+            "extra": 6340
+          }
+        ],
+        "rgbSplit": {
+          "inkOverlapChanged": 2957,
+          "extraInk": 2069,
+          "missingInk": 1692,
+          "backgroundChanged": 586,
+          "noticeRowsChanged": 6018,
+          "total": 13322
+        },
+        "edgeBands": null,
+        "originalRows": [
+          {
+            "top": 746,
+            "bottom": 765,
+            "left": 7,
+            "right": 274,
+            "count": 1476
+          },
+          {
+            "top": 783,
+            "bottom": 797,
+            "left": 7,
+            "right": 273,
+            "count": 340
+          },
+          {
+            "top": 805,
+            "bottom": 819,
+            "left": 7,
+            "right": 246,
+            "count": 347
+          }
+        ],
+        "candidateRows": [
+          {
+            "top": 746,
+            "bottom": 765,
+            "left": 8,
+            "right": 275,
+            "count": 1807
+          },
+          {
+            "top": 783,
+            "bottom": 797,
+            "left": 7,
+            "right": 279,
+            "count": 651
+          },
+          {
+            "top": 805,
+            "bottom": 819,
+            "left": 7,
+            "right": 246,
+            "count": 609
+          }
+        ]
+      },
+      {
+        "label": "gradient811",
+        "id": "mobile-4-header",
+        "refBg": [
+          246.5539667896679,
+          227.6522140221402,
+          229.6190036900369
+        ],
+        "candidateBg": [
+          246.54023508137433,
+          227.6998191681736,
+          229.66862567811935
+        ],
+        "rows": [
+          {
+            "threshold": 16,
+            "shared": false,
+            "reference": 3255,
+            "candidate": 3212,
+            "missing": 137,
+            "inside": 0,
+            "outside": 137,
+            "extra": 94
+          },
+          {
+            "threshold": 16,
+            "shared": true,
+            "reference": 3255,
+            "candidate": 3212,
+            "missing": 137,
+            "inside": 0,
+            "outside": 137,
+            "extra": 94
+          },
+          {
+            "threshold": 24,
+            "shared": false,
+            "reference": 2185,
+            "candidate": 2144,
+            "missing": 140,
+            "inside": 0,
+            "outside": 140,
+            "extra": 99
+          },
+          {
+            "threshold": 24,
+            "shared": true,
+            "reference": 2185,
+            "candidate": 2144,
+            "missing": 140,
+            "inside": 0,
+            "outside": 140,
+            "extra": 99
+          },
+          {
+            "threshold": 32,
+            "shared": false,
+            "reference": 2169,
+            "candidate": 2139,
+            "missing": 142,
+            "inside": 0,
+            "outside": 142,
+            "extra": 112
+          },
+          {
+            "threshold": 32,
+            "shared": true,
+            "reference": 2169,
+            "candidate": 2139,
+            "missing": 142,
+            "inside": 0,
+            "outside": 142,
+            "extra": 112
+          }
+        ],
+        "rgbSplit": {
+          "inkOverlapChanged": 2599,
+          "extraInk": 5,
+          "missingInk": 2,
+          "backgroundChanged": 0,
+          "noticeRowsChanged": 0,
+          "total": 2606
+        },
+        "edgeBands": [
+          {
+            "left": 0,
+            "right": 10,
+            "extraFG": 0,
+            "missingFG": 0,
+            "extraEdge": 0,
+            "missingEdge": 0
+          },
+          {
+            "left": 10,
+            "right": 20,
+            "extraFG": 0,
+            "missingFG": 4,
+            "extraEdge": 6,
+            "missingEdge": 5
+          },
+          {
+            "left": 20,
+            "right": 30,
+            "extraFG": 0,
+            "missingFG": 26,
+            "extraEdge": 10,
+            "missingEdge": 26
+          },
+          {
+            "left": 30,
+            "right": 40,
+            "extraFG": 5,
+            "missingFG": 25,
+            "extraEdge": 30,
+            "missingEdge": 32
+          },
+          {
+            "left": 40,
+            "right": 50,
+            "extraFG": 3,
+            "missingFG": 33,
+            "extraEdge": 32,
+            "missingEdge": 57
+          },
+          {
+            "left": 50,
+            "right": 60,
+            "extraFG": 0,
+            "missingFG": 20,
+            "extraEdge": 21,
+            "missingEdge": 9
+          },
+          {
+            "left": 60,
+            "right": 70,
+            "extraFG": 7,
+            "missingFG": 26,
+            "extraEdge": 34,
+            "missingEdge": 32
+          },
+          {
+            "left": 70,
+            "right": 80,
+            "extraFG": 74,
+            "missingFG": 6,
+            "extraEdge": 74,
+            "missingEdge": 107
+          },
+          {
+            "left": 80,
+            "right": 90,
+            "extraFG": 7,
+            "missingFG": 0,
+            "extraEdge": 7,
+            "missingEdge": 5
+          },
+          {
+            "left": 90,
+            "right": 100,
+            "extraFG": 3,
+            "missingFG": 0,
+            "extraEdge": 1,
+            "missingEdge": 9
+          }
+        ],
+        "originalRows": [
+          {
+            "top": 22,
+            "bottom": 42,
+            "left": 16,
+            "right": 77,
+            "count": 587
+          }
+        ],
+        "candidateRows": [
+          {
+            "top": 23,
+            "bottom": 42,
+            "left": 16,
+            "right": 77,
+            "count": 481
+          }
+        ]
+      },
+      {
+        "label": "gradient811",
+        "id": "mobile-4-join",
+        "refBg": [
+          248.0958904109589,
+          248.0958904109589,
+          248.0958904109589
+        ],
+        "candidateBg": [
+          248,
+          248,
+          248
+        ],
+        "rows": [
+          {
+            "threshold": 16,
+            "shared": false,
+            "reference": 4981,
+            "candidate": 4973,
+            "missing": 33,
+            "inside": 33,
+            "outside": 0,
+            "extra": 25
+          },
+          {
+            "threshold": 16,
+            "shared": true,
+            "reference": 4981,
+            "candidate": 4973,
+            "missing": 33,
+            "inside": 33,
+            "outside": 0,
+            "extra": 25
+          },
+          {
+            "threshold": 24,
+            "shared": false,
+            "reference": 4936,
+            "candidate": 4923,
+            "missing": 51,
+            "inside": 37,
+            "outside": 14,
+            "extra": 38
+          },
+          {
+            "threshold": 24,
+            "shared": true,
+            "reference": 4936,
+            "candidate": 4923,
+            "missing": 51,
+            "inside": 37,
+            "outside": 14,
+            "extra": 38
+          },
+          {
+            "threshold": 32,
+            "shared": false,
+            "reference": 2767,
+            "candidate": 2688,
+            "missing": 100,
+            "inside": 44,
+            "outside": 56,
+            "extra": 21
+          },
+          {
+            "threshold": 32,
+            "shared": true,
+            "reference": 2767,
+            "candidate": 2688,
+            "missing": 100,
+            "inside": 44,
+            "outside": 56,
+            "extra": 21
+          }
+        ],
+        "rgbSplit": {
+          "inkOverlapChanged": 1524,
+          "extraInk": 124,
+          "missingInk": 113,
+          "backgroundChanged": 160,
+          "noticeRowsChanged": 0,
+          "total": 1921
+        },
+        "edgeBands": null,
+        "originalRows": [
+          {
+            "top": 20,
+            "bottom": 45,
+            "left": 18,
+            "right": 75,
+            "count": 1152
+          }
+        ],
+        "candidateRows": [
+          {
+            "top": 20,
+            "bottom": 45,
+            "left": 18,
+            "right": 75,
+            "count": 1247
+          }
+        ]
+      },
+      {
+        "label": "gradient811",
+        "id": "mobile-4-benefits-copy",
+        "refBg": [
+          248,
+          248,
+          248
+        ],
+        "candidateBg": [
+          248,
+          248,
+          248
+        ],
+        "rows": [
+          {
+            "threshold": 16,
+            "shared": false,
+            "reference": 6182,
+            "candidate": 6372,
+            "missing": 2012,
+            "inside": 0,
+            "outside": 2012,
+            "extra": 2202
+          },
+          {
+            "threshold": 16,
+            "shared": true,
+            "reference": 6182,
+            "candidate": 6372,
+            "missing": 2012,
+            "inside": 0,
+            "outside": 2012,
+            "extra": 2202
+          },
+          {
+            "threshold": 24,
+            "shared": false,
+            "reference": 6060,
+            "candidate": 6196,
+            "missing": 2068,
+            "inside": 0,
+            "outside": 2068,
+            "extra": 2204
+          },
+          {
+            "threshold": 24,
+            "shared": true,
+            "reference": 6060,
+            "candidate": 6196,
+            "missing": 2068,
+            "inside": 0,
+            "outside": 2068,
+            "extra": 2204
+          },
+          {
+            "threshold": 32,
+            "shared": false,
+            "reference": 5913,
+            "candidate": 6003,
+            "missing": 2108,
+            "inside": 0,
+            "outside": 2108,
+            "extra": 2198
+          },
+          {
+            "threshold": 32,
+            "shared": true,
+            "reference": 5913,
+            "candidate": 6003,
+            "missing": 2108,
+            "inside": 0,
+            "outside": 2108,
+            "extra": 2198
+          }
+        ],
+        "rgbSplit": {
+          "inkOverlapChanged": 3718,
+          "extraInk": 2172,
+          "missingInk": 1892,
+          "backgroundChanged": 0,
+          "noticeRowsChanged": 0,
+          "total": 7782
+        },
+        "edgeBands": null,
+        "originalRows": [
+          {
+            "top": 189,
+            "bottom": 208,
+            "left": 7,
+            "right": 316,
+            "count": 2005
+          },
+          {
+            "top": 226,
+            "bottom": 240,
+            "left": 6,
+            "right": 282,
+            "count": 658
+          },
+          {
+            "top": 248,
+            "bottom": 262,
+            "left": 6,
+            "right": 225,
+            "count": 494
+          },
+          {
+            "top": 270,
+            "bottom": 281,
+            "left": 7,
+            "right": 181,
+            "count": 413
+          }
+        ],
+        "candidateRows": [
+          {
+            "top": 189,
+            "bottom": 208,
+            "left": 8,
+            "right": 318,
+            "count": 2057
+          },
+          {
+            "top": 226,
+            "bottom": 240,
+            "left": 6,
+            "right": 288,
+            "count": 703
+          },
+          {
+            "top": 248,
+            "bottom": 262,
+            "left": 6,
+            "right": 222,
+            "count": 510
+          },
+          {
+            "top": 270,
+            "bottom": 281,
+            "left": 7,
+            "right": 173,
+            "count": 420
+          }
+        ]
+      },
+      {
+        "label": "gradient811",
+        "id": "mobile-4-chain-copy",
+        "refBg": [
+          248,
+          248,
+          248
+        ],
+        "candidateBg": [
+          248,
+          248,
+          248
+        ],
+        "rows": [
+          {
+            "threshold": 16,
+            "shared": false,
+            "reference": 7292,
+            "candidate": 11138,
+            "missing": 2336,
+            "inside": 0,
+            "outside": 2336,
+            "extra": 6182
+          },
+          {
+            "threshold": 16,
+            "shared": true,
+            "reference": 7292,
+            "candidate": 11138,
+            "missing": 2336,
+            "inside": 0,
+            "outside": 2336,
+            "extra": 6182
+          },
+          {
+            "threshold": 24,
+            "shared": false,
+            "reference": 7149,
+            "candidate": 10968,
+            "missing": 2406,
+            "inside": 0,
+            "outside": 2406,
+            "extra": 6225
+          },
+          {
+            "threshold": 24,
+            "shared": true,
+            "reference": 7149,
+            "candidate": 10968,
+            "missing": 2406,
+            "inside": 0,
+            "outside": 2406,
+            "extra": 6225
+          },
+          {
+            "threshold": 32,
+            "shared": false,
+            "reference": 6824,
+            "candidate": 10767,
+            "missing": 2397,
+            "inside": 0,
+            "outside": 2397,
+            "extra": 6340
+          },
+          {
+            "threshold": 32,
+            "shared": true,
+            "reference": 6824,
+            "candidate": 10767,
+            "missing": 2397,
+            "inside": 0,
+            "outside": 2397,
+            "extra": 6340
+          }
+        ],
+        "rgbSplit": {
+          "inkOverlapChanged": 2957,
+          "extraInk": 2069,
+          "missingInk": 1692,
+          "backgroundChanged": 586,
+          "noticeRowsChanged": 6018,
+          "total": 13322
+        },
+        "edgeBands": null,
+        "originalRows": [
+          {
+            "top": 746,
+            "bottom": 765,
+            "left": 7,
+            "right": 274,
+            "count": 1476
+          },
+          {
+            "top": 783,
+            "bottom": 797,
+            "left": 7,
+            "right": 273,
+            "count": 340
+          },
+          {
+            "top": 805,
+            "bottom": 819,
+            "left": 7,
+            "right": 246,
+            "count": 347
+          }
+        ],
+        "candidateRows": [
+          {
+            "top": 746,
+            "bottom": 765,
+            "left": 8,
+            "right": 275,
+            "count": 1807
+          },
+          {
+            "top": 783,
+            "bottom": 797,
+            "left": 7,
+            "right": 279,
+            "count": 651
+          },
+          {
+            "top": 805,
+            "bottom": 819,
+            "left": 7,
+            "right": 246,
+            "count": 609
+          }
+        ]
+      },
+      {
+        "label": "glyph811",
+        "id": "mobile-4-header",
+        "refBg": [
+          246.5539667896679,
+          227.6522140221402,
+          229.6190036900369
+        ],
+        "candidateBg": [
+          244.7036617591544,
+          233.13741034352586,
+          235.23744809362023
+        ],
+        "rows": [
+          {
+            "threshold": 16,
+            "shared": false,
+            "reference": 3255,
+            "candidate": 2454,
+            "missing": 1180,
+            "inside": 0,
+            "outside": 1180,
+            "extra": 379
+          },
+          {
+            "threshold": 16,
+            "shared": true,
+            "reference": 3255,
+            "candidate": 3514,
+            "missing": 123,
+            "inside": 0,
+            "outside": 123,
+            "extra": 382
+          },
+          {
+            "threshold": 24,
+            "shared": false,
+            "reference": 2185,
+            "candidate": 2436,
+            "missing": 129,
+            "inside": 0,
+            "outside": 129,
+            "extra": 380
+          },
+          {
+            "threshold": 24,
+            "shared": true,
+            "reference": 2185,
+            "candidate": 2441,
+            "missing": 126,
+            "inside": 0,
+            "outside": 126,
+            "extra": 382
+          },
+          {
+            "threshold": 32,
+            "shared": false,
+            "reference": 2169,
+            "candidate": 2427,
+            "missing": 128,
+            "inside": 0,
+            "outside": 128,
+            "extra": 386
+          },
+          {
+            "threshold": 32,
+            "shared": true,
+            "reference": 2169,
+            "candidate": 2429,
+            "missing": 128,
+            "inside": 0,
+            "outside": 128,
+            "extra": 388
+          }
+        ],
+        "rgbSplit": {
+          "inkOverlapChanged": 5528,
+          "extraInk": 16,
+          "missingInk": 0,
+          "backgroundChanged": 0,
+          "noticeRowsChanged": 0,
+          "total": 5544
+        },
+        "edgeBands": [
+          {
+            "left": 0,
+            "right": 10,
+            "extraFG": 0,
+            "missingFG": 0,
+            "extraEdge": 0,
+            "missingEdge": 0
+          },
+          {
+            "left": 10,
+            "right": 20,
+            "extraFG": 0,
+            "missingFG": 4,
+            "extraEdge": 6,
+            "missingEdge": 5
+          },
+          {
+            "left": 20,
+            "right": 30,
+            "extraFG": 0,
+            "missingFG": 26,
+            "extraEdge": 10,
+            "missingEdge": 26
+          },
+          {
+            "left": 30,
+            "right": 40,
+            "extraFG": 5,
+            "missingFG": 26,
+            "extraEdge": 30,
+            "missingEdge": 33
+          },
+          {
+            "left": 40,
+            "right": 50,
+            "extraFG": 3,
+            "missingFG": 33,
+            "extraEdge": 32,
+            "missingEdge": 57
+          },
+          {
+            "left": 50,
+            "right": 60,
+            "extraFG": 0,
+            "missingFG": 20,
+            "extraEdge": 21,
+            "missingEdge": 9
+          },
+          {
+            "left": 60,
+            "right": 70,
+            "extraFG": 69,
+            "missingFG": 20,
+            "extraEdge": 59,
+            "missingEdge": 26
+          },
+          {
+            "left": 70,
+            "right": 80,
+            "extraFG": 270,
+            "missingFG": 0,
+            "extraEdge": 70,
+            "missingEdge": 109
+          },
+          {
+            "left": 80,
+            "right": 90,
+            "extraFG": 20,
+            "missingFG": 0,
+            "extraEdge": 12,
+            "missingEdge": 12
+          },
+          {
+            "left": 90,
+            "right": 100,
+            "extraFG": 13,
+            "missingFG": 0,
+            "extraEdge": 4,
+            "missingEdge": 18
+          }
+        ],
+        "originalRows": [
+          {
+            "top": 22,
+            "bottom": 42,
+            "left": 16,
+            "right": 77,
+            "count": 587
+          }
+        ],
+        "candidateRows": [
+          {
+            "top": 23,
+            "bottom": 42,
+            "left": 16,
+            "right": 77,
+            "count": 485
+          }
+        ]
+      },
+      {
+        "label": "glyph811",
+        "id": "mobile-4-join",
+        "refBg": [
+          248.0958904109589,
+          248.0958904109589,
+          248.0958904109589
+        ],
+        "candidateBg": [
+          248,
+          248,
+          248
+        ],
+        "rows": [
+          {
+            "threshold": 16,
+            "shared": false,
+            "reference": 4981,
+            "candidate": 4973,
+            "missing": 33,
+            "inside": 33,
+            "outside": 0,
+            "extra": 25
+          },
+          {
+            "threshold": 16,
+            "shared": true,
+            "reference": 4981,
+            "candidate": 4973,
+            "missing": 33,
+            "inside": 33,
+            "outside": 0,
+            "extra": 25
+          },
+          {
+            "threshold": 24,
+            "shared": false,
+            "reference": 4936,
+            "candidate": 4715,
+            "missing": 251,
+            "inside": 40,
+            "outside": 211,
+            "extra": 30
+          },
+          {
+            "threshold": 24,
+            "shared": true,
+            "reference": 4936,
+            "candidate": 4715,
+            "missing": 251,
+            "inside": 40,
+            "outside": 211,
+            "extra": 30
+          },
+          {
+            "threshold": 32,
+            "shared": false,
+            "reference": 2767,
+            "candidate": 2570,
+            "missing": 222,
+            "inside": 65,
+            "outside": 157,
+            "extra": 25
+          },
+          {
+            "threshold": 32,
+            "shared": true,
+            "reference": 2767,
+            "candidate": 2570,
+            "missing": 222,
+            "inside": 65,
+            "outside": 157,
+            "extra": 25
+          }
+        ],
+        "rgbSplit": {
+          "inkOverlapChanged": 1555,
+          "extraInk": 412,
+          "missingInk": 202,
+          "backgroundChanged": 1255,
+          "noticeRowsChanged": 0,
+          "total": 3424
+        },
+        "edgeBands": null,
+        "originalRows": [
+          {
+            "top": 20,
+            "bottom": 45,
+            "left": 18,
+            "right": 75,
+            "count": 1152
+          }
+        ],
+        "candidateRows": [
+          {
+            "top": 20,
+            "bottom": 45,
+            "left": 18,
+            "right": 75,
+            "count": 1247
+          }
+        ]
+      },
+      {
+        "label": "glyph811",
+        "id": "mobile-4-benefits-copy",
+        "refBg": [
+          248,
+          248,
+          248
+        ],
+        "candidateBg": [
+          248,
+          248,
+          248
+        ],
+        "rows": [
+          {
+            "threshold": 16,
+            "shared": false,
+            "reference": 6182,
+            "candidate": 6290,
+            "missing": 2356,
+            "inside": 0,
+            "outside": 2356,
+            "extra": 2464
+          },
+          {
+            "threshold": 16,
+            "shared": true,
+            "reference": 6182,
+            "candidate": 6290,
+            "missing": 2356,
+            "inside": 0,
+            "outside": 2356,
+            "extra": 2464
+          },
+          {
+            "threshold": 24,
+            "shared": false,
+            "reference": 6060,
+            "candidate": 6124,
+            "missing": 2394,
+            "inside": 0,
+            "outside": 2394,
+            "extra": 2458
+          },
+          {
+            "threshold": 24,
+            "shared": true,
+            "reference": 6060,
+            "candidate": 6124,
+            "missing": 2394,
+            "inside": 0,
+            "outside": 2394,
+            "extra": 2458
+          },
+          {
+            "threshold": 32,
+            "shared": false,
+            "reference": 5913,
+            "candidate": 5992,
+            "missing": 2393,
+            "inside": 0,
+            "outside": 2393,
+            "extra": 2472
+          },
+          {
+            "threshold": 32,
+            "shared": true,
+            "reference": 5913,
+            "candidate": 5992,
+            "missing": 2393,
+            "inside": 0,
+            "outside": 2393,
+            "extra": 2472
+          }
+        ],
+        "rgbSplit": {
+          "inkOverlapChanged": 3628,
+          "extraInk": 2409,
+          "missingInk": 2237,
+          "backgroundChanged": 0,
+          "noticeRowsChanged": 0,
+          "total": 8274
+        },
+        "edgeBands": null,
+        "originalRows": [
+          {
+            "top": 189,
+            "bottom": 208,
+            "left": 7,
+            "right": 316,
+            "count": 2005
+          },
+          {
+            "top": 226,
+            "bottom": 240,
+            "left": 6,
+            "right": 282,
+            "count": 658
+          },
+          {
+            "top": 248,
+            "bottom": 262,
+            "left": 6,
+            "right": 225,
+            "count": 494
+          },
+          {
+            "top": 270,
+            "bottom": 281,
+            "left": 7,
+            "right": 181,
+            "count": 413
+          }
+        ],
+        "candidateRows": [
+          {
+            "top": 189,
+            "bottom": 208,
+            "left": 8,
+            "right": 320,
+            "count": 2106
+          },
+          {
+            "top": 226,
+            "bottom": 240,
+            "left": 6,
+            "right": 288,
+            "count": 665
+          },
+          {
+            "top": 248,
+            "bottom": 262,
+            "left": 6,
+            "right": 222,
+            "count": 510
+          },
+          {
+            "top": 270,
+            "bottom": 281,
+            "left": 7,
+            "right": 173,
+            "count": 420
+          }
+        ]
+      },
+      {
+        "label": "glyph811",
+        "id": "mobile-4-chain-copy",
+        "refBg": [
+          248,
+          248,
+          248
+        ],
+        "candidateBg": [
+          248,
+          248,
+          248
+        ],
+        "rows": [
+          {
+            "threshold": 16,
+            "shared": false,
+            "reference": 7292,
+            "candidate": 11049,
+            "missing": 2190,
+            "inside": 0,
+            "outside": 2190,
+            "extra": 5947
+          },
+          {
+            "threshold": 16,
+            "shared": true,
+            "reference": 7292,
+            "candidate": 11049,
+            "missing": 2190,
+            "inside": 0,
+            "outside": 2190,
+            "extra": 5947
+          },
+          {
+            "threshold": 24,
+            "shared": false,
+            "reference": 7149,
+            "candidate": 10917,
+            "missing": 2234,
+            "inside": 0,
+            "outside": 2234,
+            "extra": 6002
+          },
+          {
+            "threshold": 24,
+            "shared": true,
+            "reference": 7149,
+            "candidate": 10917,
+            "missing": 2234,
+            "inside": 0,
+            "outside": 2234,
+            "extra": 6002
+          },
+          {
+            "threshold": 32,
+            "shared": false,
+            "reference": 6824,
+            "candidate": 10764,
+            "missing": 2196,
+            "inside": 0,
+            "outside": 2196,
+            "extra": 6136
+          },
+          {
+            "threshold": 32,
+            "shared": true,
+            "reference": 6824,
+            "candidate": 10764,
+            "missing": 2196,
+            "inside": 0,
+            "outside": 2196,
+            "extra": 6136
+          }
+        ],
+        "rgbSplit": {
+          "inkOverlapChanged": 2972,
+          "extraInk": 1767,
+          "missingInk": 1447,
+          "backgroundChanged": 682,
+          "noticeRowsChanged": 6018,
+          "total": 12886
+        },
+        "edgeBands": null,
+        "originalRows": [
+          {
+            "top": 746,
+            "bottom": 765,
+            "left": 7,
+            "right": 274,
+            "count": 1476
+          },
+          {
+            "top": 783,
+            "bottom": 797,
+            "left": 7,
+            "right": 273,
+            "count": 340
+          },
+          {
+            "top": 805,
+            "bottom": 819,
+            "left": 7,
+            "right": 246,
+            "count": 347
+          }
+        ],
+        "candidateRows": [
+          {
+            "top": 746,
+            "bottom": 765,
+            "left": 8,
+            "right": 269,
+            "count": 1842
+          },
+          {
+            "top": 783,
+            "bottom": 797,
+            "left": 7,
+            "right": 278,
+            "count": 543
+          },
+          {
+            "top": 805,
+            "bottom": 819,
+            "left": 7,
+            "right": 245,
+            "count": 512
+          }
+        ]
+      },
+      {
+        "label": "edge812",
+        "id": "mobile-4-header",
+        "refBg": [
+          246.5539667896679,
+          227.6522140221402,
+          229.6190036900369
+        ],
+        "candidateBg": [
+          246.54123263888889,
+          227.69227430555554,
+          229.66102430555554
+        ],
+        "rows": [
+          {
+            "threshold": 16,
+            "shared": false,
+            "reference": 3255,
+            "candidate": 3099,
+            "missing": 179,
+            "inside": 0,
+            "outside": 179,
+            "extra": 23
+          },
+          {
+            "threshold": 16,
+            "shared": true,
+            "reference": 3255,
+            "candidate": 3099,
+            "missing": 179,
+            "inside": 0,
+            "outside": 179,
+            "extra": 23
+          },
+          {
+            "threshold": 24,
+            "shared": false,
+            "reference": 2185,
+            "candidate": 2030,
+            "missing": 180,
+            "inside": 0,
+            "outside": 180,
+            "extra": 25
+          },
+          {
+            "threshold": 24,
+            "shared": true,
+            "reference": 2185,
+            "candidate": 2030,
+            "missing": 180,
+            "inside": 0,
+            "outside": 180,
+            "extra": 25
+          },
+          {
+            "threshold": 32,
+            "shared": false,
+            "reference": 2169,
+            "candidate": 2025,
+            "missing": 172,
+            "inside": 0,
+            "outside": 172,
+            "extra": 28
+          },
+          {
+            "threshold": 32,
+            "shared": true,
+            "reference": 2169,
+            "candidate": 2025,
+            "missing": 172,
+            "inside": 0,
+            "outside": 172,
+            "extra": 28
+          }
+        ],
+        "rgbSplit": {
+          "inkOverlapChanged": 2539,
+          "extraInk": 3,
+          "missingInk": 2,
+          "backgroundChanged": 0,
+          "noticeRowsChanged": 0,
+          "total": 2544
+        },
+        "edgeBands": [
+          {
+            "left": 0,
+            "right": 10,
+            "extraFG": 0,
+            "missingFG": 0,
+            "extraEdge": 0,
+            "missingEdge": 0
+          },
+          {
+            "left": 10,
+            "right": 20,
+            "extraFG": 0,
+            "missingFG": 4,
+            "extraEdge": 6,
+            "missingEdge": 5
+          },
+          {
+            "left": 20,
+            "right": 30,
+            "extraFG": 0,
+            "missingFG": 26,
+            "extraEdge": 10,
+            "missingEdge": 26
+          },
+          {
+            "left": 30,
+            "right": 40,
+            "extraFG": 5,
+            "missingFG": 25,
+            "extraEdge": 30,
+            "missingEdge": 32
+          },
+          {
+            "left": 40,
+            "right": 50,
+            "extraFG": 3,
+            "missingFG": 33,
+            "extraEdge": 32,
+            "missingEdge": 57
+          },
+          {
+            "left": 50,
+            "right": 60,
+            "extraFG": 0,
+            "missingFG": 20,
+            "extraEdge": 21,
+            "missingEdge": 9
+          },
+          {
+            "left": 60,
+            "right": 70,
+            "extraFG": 7,
+            "missingFG": 26,
+            "extraEdge": 34,
+            "missingEdge": 32
+          },
+          {
+            "left": 70,
+            "right": 80,
+            "extraFG": 9,
+            "missingFG": 44,
+            "extraEdge": 43,
+            "missingEdge": 63
+          },
+          {
+            "left": 80,
+            "right": 90,
+            "extraFG": 0,
+            "missingFG": 1,
+            "extraEdge": 3,
+            "missingEdge": 0
+          },
+          {
+            "left": 90,
+            "right": 100,
+            "extraFG": 1,
+            "missingFG": 1,
+            "extraEdge": 1,
+            "missingEdge": 8
+          }
+        ],
+        "originalRows": [
+          {
+            "top": 22,
+            "bottom": 42,
+            "left": 16,
+            "right": 77,
+            "count": 587
+          }
+        ],
+        "candidateRows": [
+          {
+            "top": 23,
+            "bottom": 42,
+            "left": 16,
+            "right": 77,
+            "count": 481
+          }
+        ]
+      },
+      {
+        "label": "edge812",
+        "id": "mobile-4-join",
+        "refBg": [
+          248.0958904109589,
+          248.0958904109589,
+          248.0958904109589
+        ],
+        "candidateBg": [
+          248,
+          248,
+          248
+        ],
+        "rows": [
+          {
+            "threshold": 16,
+            "shared": false,
+            "reference": 4981,
+            "candidate": 4973,
+            "missing": 33,
+            "inside": 33,
+            "outside": 0,
+            "extra": 25
+          },
+          {
+            "threshold": 16,
+            "shared": true,
+            "reference": 4981,
+            "candidate": 4973,
+            "missing": 33,
+            "inside": 33,
+            "outside": 0,
+            "extra": 25
+          },
+          {
+            "threshold": 24,
+            "shared": false,
+            "reference": 4936,
+            "candidate": 4929,
+            "missing": 45,
+            "inside": 37,
+            "outside": 8,
+            "extra": 38
+          },
+          {
+            "threshold": 24,
+            "shared": true,
+            "reference": 4936,
+            "candidate": 4929,
+            "missing": 45,
+            "inside": 37,
+            "outside": 8,
+            "extra": 38
+          },
+          {
+            "threshold": 32,
+            "shared": false,
+            "reference": 2767,
+            "candidate": 2734,
+            "missing": 63,
+            "inside": 38,
+            "outside": 25,
+            "extra": 30
+          },
+          {
+            "threshold": 32,
+            "shared": true,
+            "reference": 2767,
+            "candidate": 2734,
+            "missing": 63,
+            "inside": 38,
+            "outside": 25,
+            "extra": 30
+          }
+        ],
+        "rgbSplit": {
+          "inkOverlapChanged": 1565,
+          "extraInk": 124,
+          "missingInk": 72,
+          "backgroundChanged": 160,
+          "noticeRowsChanged": 0,
+          "total": 1921
+        },
+        "edgeBands": null,
+        "originalRows": [
+          {
+            "top": 20,
+            "bottom": 45,
+            "left": 18,
+            "right": 75,
+            "count": 1152
+          }
+        ],
+        "candidateRows": [
+          {
+            "top": 20,
+            "bottom": 45,
+            "left": 18,
+            "right": 75,
+            "count": 1247
+          }
+        ]
+      },
+      {
+        "label": "edge812",
+        "id": "mobile-4-benefits-copy",
+        "refBg": [
+          248,
+          248,
+          248
+        ],
+        "candidateBg": [
+          248,
+          248,
+          248
+        ],
+        "rows": [
+          {
+            "threshold": 16,
+            "shared": false,
+            "reference": 6182,
+            "candidate": 6372,
+            "missing": 2012,
+            "inside": 0,
+            "outside": 2012,
+            "extra": 2202
+          },
+          {
+            "threshold": 16,
+            "shared": true,
+            "reference": 6182,
+            "candidate": 6372,
+            "missing": 2012,
+            "inside": 0,
+            "outside": 2012,
+            "extra": 2202
+          },
+          {
+            "threshold": 24,
+            "shared": false,
+            "reference": 6060,
+            "candidate": 6196,
+            "missing": 2068,
+            "inside": 0,
+            "outside": 2068,
+            "extra": 2204
+          },
+          {
+            "threshold": 24,
+            "shared": true,
+            "reference": 6060,
+            "candidate": 6196,
+            "missing": 2068,
+            "inside": 0,
+            "outside": 2068,
+            "extra": 2204
+          },
+          {
+            "threshold": 32,
+            "shared": false,
+            "reference": 5913,
+            "candidate": 6003,
+            "missing": 2108,
+            "inside": 0,
+            "outside": 2108,
+            "extra": 2198
+          },
+          {
+            "threshold": 32,
+            "shared": true,
+            "reference": 5913,
+            "candidate": 6003,
+            "missing": 2108,
+            "inside": 0,
+            "outside": 2108,
+            "extra": 2198
+          }
+        ],
+        "rgbSplit": {
+          "inkOverlapChanged": 3718,
+          "extraInk": 2172,
+          "missingInk": 1892,
+          "backgroundChanged": 0,
+          "noticeRowsChanged": 0,
+          "total": 7782
+        },
+        "edgeBands": null,
+        "originalRows": [
+          {
+            "top": 189,
+            "bottom": 208,
+            "left": 7,
+            "right": 316,
+            "count": 2005
+          },
+          {
+            "top": 226,
+            "bottom": 240,
+            "left": 6,
+            "right": 282,
+            "count": 658
+          },
+          {
+            "top": 248,
+            "bottom": 262,
+            "left": 6,
+            "right": 225,
+            "count": 494
+          },
+          {
+            "top": 270,
+            "bottom": 281,
+            "left": 7,
+            "right": 181,
+            "count": 413
+          }
+        ],
+        "candidateRows": [
+          {
+            "top": 189,
+            "bottom": 208,
+            "left": 8,
+            "right": 318,
+            "count": 2057
+          },
+          {
+            "top": 226,
+            "bottom": 240,
+            "left": 6,
+            "right": 288,
+            "count": 703
+          },
+          {
+            "top": 248,
+            "bottom": 262,
+            "left": 6,
+            "right": 222,
+            "count": 510
+          },
+          {
+            "top": 270,
+            "bottom": 281,
+            "left": 7,
+            "right": 173,
+            "count": 420
+          }
+        ]
+      },
+      {
+        "label": "edge812",
+        "id": "mobile-4-chain-copy",
+        "refBg": [
+          248,
+          248,
+          248
+        ],
+        "candidateBg": [
+          248,
+          248,
+          248
+        ],
+        "rows": [
+          {
+            "threshold": 16,
+            "shared": false,
+            "reference": 7292,
+            "candidate": 11138,
+            "missing": 2336,
+            "inside": 0,
+            "outside": 2336,
+            "extra": 6182
+          },
+          {
+            "threshold": 16,
+            "shared": true,
+            "reference": 7292,
+            "candidate": 11138,
+            "missing": 2336,
+            "inside": 0,
+            "outside": 2336,
+            "extra": 6182
+          },
+          {
+            "threshold": 24,
+            "shared": false,
+            "reference": 7149,
+            "candidate": 10968,
+            "missing": 2406,
+            "inside": 0,
+            "outside": 2406,
+            "extra": 6225
+          },
+          {
+            "threshold": 24,
+            "shared": true,
+            "reference": 7149,
+            "candidate": 10968,
+            "missing": 2406,
+            "inside": 0,
+            "outside": 2406,
+            "extra": 6225
+          },
+          {
+            "threshold": 32,
+            "shared": false,
+            "reference": 6824,
+            "candidate": 10767,
+            "missing": 2397,
+            "inside": 0,
+            "outside": 2397,
+            "extra": 6340
+          },
+          {
+            "threshold": 32,
+            "shared": true,
+            "reference": 6824,
+            "candidate": 10767,
+            "missing": 2397,
+            "inside": 0,
+            "outside": 2397,
+            "extra": 6340
+          }
+        ],
+        "rgbSplit": {
+          "inkOverlapChanged": 2957,
+          "extraInk": 2069,
+          "missingInk": 1692,
+          "backgroundChanged": 586,
+          "noticeRowsChanged": 6018,
+          "total": 13322
+        },
+        "edgeBands": null,
+        "originalRows": [
+          {
+            "top": 746,
+            "bottom": 765,
+            "left": 7,
+            "right": 274,
+            "count": 1476
+          },
+          {
+            "top": 783,
+            "bottom": 797,
+            "left": 7,
+            "right": 273,
+            "count": 340
+          },
+          {
+            "top": 805,
+            "bottom": 819,
+            "left": 7,
+            "right": 246,
+            "count": 347
+          }
+        ],
+        "candidateRows": [
+          {
+            "top": 746,
+            "bottom": 765,
+            "left": 8,
+            "right": 275,
+            "count": 1807
+          },
+          {
+            "top": 783,
+            "bottom": 797,
+            "left": 7,
+            "right": 279,
+            "count": 651
+          },
+          {
+            "top": 805,
+            "bottom": 819,
+            "left": 7,
+            "right": 246,
+            "count": 609
+          }
+        ]
+      },
+      {
+        "label": "chain812",
+        "id": "mobile-4-header",
+        "refBg": [
+          246.5539667896679,
+          227.6522140221402,
+          229.6190036900369
+        ],
+        "candidateBg": [
+          246.54023508137433,
+          227.6998191681736,
+          229.66862567811935
+        ],
+        "rows": [
+          {
+            "threshold": 16,
+            "shared": false,
+            "reference": 3255,
+            "candidate": 3212,
+            "missing": 137,
+            "inside": 0,
+            "outside": 137,
+            "extra": 94
+          },
+          {
+            "threshold": 16,
+            "shared": true,
+            "reference": 3255,
+            "candidate": 3212,
+            "missing": 137,
+            "inside": 0,
+            "outside": 137,
+            "extra": 94
+          },
+          {
+            "threshold": 24,
+            "shared": false,
+            "reference": 2185,
+            "candidate": 2144,
+            "missing": 140,
+            "inside": 0,
+            "outside": 140,
+            "extra": 99
+          },
+          {
+            "threshold": 24,
+            "shared": true,
+            "reference": 2185,
+            "candidate": 2144,
+            "missing": 140,
+            "inside": 0,
+            "outside": 140,
+            "extra": 99
+          },
+          {
+            "threshold": 32,
+            "shared": false,
+            "reference": 2169,
+            "candidate": 2139,
+            "missing": 142,
+            "inside": 0,
+            "outside": 142,
+            "extra": 112
+          },
+          {
+            "threshold": 32,
+            "shared": true,
+            "reference": 2169,
+            "candidate": 2139,
+            "missing": 142,
+            "inside": 0,
+            "outside": 142,
+            "extra": 112
+          }
+        ],
+        "rgbSplit": {
+          "inkOverlapChanged": 2599,
+          "extraInk": 5,
+          "missingInk": 2,
+          "backgroundChanged": 0,
+          "noticeRowsChanged": 0,
+          "total": 2606
+        },
+        "edgeBands": [
+          {
+            "left": 0,
+            "right": 10,
+            "extraFG": 0,
+            "missingFG": 0,
+            "extraEdge": 0,
+            "missingEdge": 0
+          },
+          {
+            "left": 10,
+            "right": 20,
+            "extraFG": 0,
+            "missingFG": 4,
+            "extraEdge": 6,
+            "missingEdge": 5
+          },
+          {
+            "left": 20,
+            "right": 30,
+            "extraFG": 0,
+            "missingFG": 26,
+            "extraEdge": 10,
+            "missingEdge": 26
+          },
+          {
+            "left": 30,
+            "right": 40,
+            "extraFG": 5,
+            "missingFG": 25,
+            "extraEdge": 30,
+            "missingEdge": 32
+          },
+          {
+            "left": 40,
+            "right": 50,
+            "extraFG": 3,
+            "missingFG": 33,
+            "extraEdge": 32,
+            "missingEdge": 57
+          },
+          {
+            "left": 50,
+            "right": 60,
+            "extraFG": 0,
+            "missingFG": 20,
+            "extraEdge": 21,
+            "missingEdge": 9
+          },
+          {
+            "left": 60,
+            "right": 70,
+            "extraFG": 7,
+            "missingFG": 26,
+            "extraEdge": 34,
+            "missingEdge": 32
+          },
+          {
+            "left": 70,
+            "right": 80,
+            "extraFG": 74,
+            "missingFG": 6,
+            "extraEdge": 74,
+            "missingEdge": 107
+          },
+          {
+            "left": 80,
+            "right": 90,
+            "extraFG": 7,
+            "missingFG": 0,
+            "extraEdge": 7,
+            "missingEdge": 5
+          },
+          {
+            "left": 90,
+            "right": 100,
+            "extraFG": 3,
+            "missingFG": 0,
+            "extraEdge": 1,
+            "missingEdge": 9
+          }
+        ],
+        "originalRows": [
+          {
+            "top": 22,
+            "bottom": 42,
+            "left": 16,
+            "right": 77,
+            "count": 587
+          }
+        ],
+        "candidateRows": [
+          {
+            "top": 23,
+            "bottom": 42,
+            "left": 16,
+            "right": 77,
+            "count": 481
+          }
+        ]
+      },
+      {
+        "label": "chain812",
+        "id": "mobile-4-join",
+        "refBg": [
+          248.0958904109589,
+          248.0958904109589,
+          248.0958904109589
+        ],
+        "candidateBg": [
+          248,
+          248,
+          248
+        ],
+        "rows": [
+          {
+            "threshold": 16,
+            "shared": false,
+            "reference": 4981,
+            "candidate": 4973,
+            "missing": 33,
+            "inside": 33,
+            "outside": 0,
+            "extra": 25
+          },
+          {
+            "threshold": 16,
+            "shared": true,
+            "reference": 4981,
+            "candidate": 4973,
+            "missing": 33,
+            "inside": 33,
+            "outside": 0,
+            "extra": 25
+          },
+          {
+            "threshold": 24,
+            "shared": false,
+            "reference": 4936,
+            "candidate": 4923,
+            "missing": 51,
+            "inside": 37,
+            "outside": 14,
+            "extra": 38
+          },
+          {
+            "threshold": 24,
+            "shared": true,
+            "reference": 4936,
+            "candidate": 4923,
+            "missing": 51,
+            "inside": 37,
+            "outside": 14,
+            "extra": 38
+          },
+          {
+            "threshold": 32,
+            "shared": false,
+            "reference": 2767,
+            "candidate": 2688,
+            "missing": 100,
+            "inside": 44,
+            "outside": 56,
+            "extra": 21
+          },
+          {
+            "threshold": 32,
+            "shared": true,
+            "reference": 2767,
+            "candidate": 2688,
+            "missing": 100,
+            "inside": 44,
+            "outside": 56,
+            "extra": 21
+          }
+        ],
+        "rgbSplit": {
+          "inkOverlapChanged": 1524,
+          "extraInk": 124,
+          "missingInk": 113,
+          "backgroundChanged": 160,
+          "noticeRowsChanged": 0,
+          "total": 1921
+        },
+        "edgeBands": null,
+        "originalRows": [
+          {
+            "top": 20,
+            "bottom": 45,
+            "left": 18,
+            "right": 75,
+            "count": 1152
+          }
+        ],
+        "candidateRows": [
+          {
+            "top": 20,
+            "bottom": 45,
+            "left": 18,
+            "right": 75,
+            "count": 1247
+          }
+        ]
+      },
+      {
+        "label": "chain812",
+        "id": "mobile-4-benefits-copy",
+        "refBg": [
+          248,
+          248,
+          248
+        ],
+        "candidateBg": [
+          248,
+          248,
+          248
+        ],
+        "rows": [
+          {
+            "threshold": 16,
+            "shared": false,
+            "reference": 6182,
+            "candidate": 6372,
+            "missing": 2012,
+            "inside": 0,
+            "outside": 2012,
+            "extra": 2202
+          },
+          {
+            "threshold": 16,
+            "shared": true,
+            "reference": 6182,
+            "candidate": 6372,
+            "missing": 2012,
+            "inside": 0,
+            "outside": 2012,
+            "extra": 2202
+          },
+          {
+            "threshold": 24,
+            "shared": false,
+            "reference": 6060,
+            "candidate": 6196,
+            "missing": 2068,
+            "inside": 0,
+            "outside": 2068,
+            "extra": 2204
+          },
+          {
+            "threshold": 24,
+            "shared": true,
+            "reference": 6060,
+            "candidate": 6196,
+            "missing": 2068,
+            "inside": 0,
+            "outside": 2068,
+            "extra": 2204
+          },
+          {
+            "threshold": 32,
+            "shared": false,
+            "reference": 5913,
+            "candidate": 6003,
+            "missing": 2108,
+            "inside": 0,
+            "outside": 2108,
+            "extra": 2198
+          },
+          {
+            "threshold": 32,
+            "shared": true,
+            "reference": 5913,
+            "candidate": 6003,
+            "missing": 2108,
+            "inside": 0,
+            "outside": 2108,
+            "extra": 2198
+          }
+        ],
+        "rgbSplit": {
+          "inkOverlapChanged": 3718,
+          "extraInk": 2172,
+          "missingInk": 1892,
+          "backgroundChanged": 0,
+          "noticeRowsChanged": 0,
+          "total": 7782
+        },
+        "edgeBands": null,
+        "originalRows": [
+          {
+            "top": 189,
+            "bottom": 208,
+            "left": 7,
+            "right": 316,
+            "count": 2005
+          },
+          {
+            "top": 226,
+            "bottom": 240,
+            "left": 6,
+            "right": 282,
+            "count": 658
+          },
+          {
+            "top": 248,
+            "bottom": 262,
+            "left": 6,
+            "right": 225,
+            "count": 494
+          },
+          {
+            "top": 270,
+            "bottom": 281,
+            "left": 7,
+            "right": 181,
+            "count": 413
+          }
+        ],
+        "candidateRows": [
+          {
+            "top": 189,
+            "bottom": 208,
+            "left": 8,
+            "right": 318,
+            "count": 2057
+          },
+          {
+            "top": 226,
+            "bottom": 240,
+            "left": 6,
+            "right": 288,
+            "count": 703
+          },
+          {
+            "top": 248,
+            "bottom": 262,
+            "left": 6,
+            "right": 222,
+            "count": 510
+          },
+          {
+            "top": 270,
+            "bottom": 281,
+            "left": 7,
+            "right": 173,
+            "count": 420
+          }
+        ]
+      },
+      {
+        "label": "chain812",
+        "id": "mobile-4-chain-copy",
+        "refBg": [
+          248,
+          248,
+          248
+        ],
+        "candidateBg": [
+          248,
+          248,
+          248
+        ],
+        "rows": [
+          {
+            "threshold": 16,
+            "shared": false,
+            "reference": 7292,
+            "candidate": 11021,
+            "missing": 1873,
+            "inside": 0,
+            "outside": 1873,
+            "extra": 5602
+          },
+          {
+            "threshold": 16,
+            "shared": true,
+            "reference": 7292,
+            "candidate": 11021,
+            "missing": 1873,
+            "inside": 0,
+            "outside": 1873,
+            "extra": 5602
+          },
+          {
+            "threshold": 24,
+            "shared": false,
+            "reference": 7149,
+            "candidate": 10846,
+            "missing": 1933,
+            "inside": 0,
+            "outside": 1933,
+            "extra": 5630
+          },
+          {
+            "threshold": 24,
+            "shared": true,
+            "reference": 7149,
+            "candidate": 10846,
+            "missing": 1933,
+            "inside": 0,
+            "outside": 1933,
+            "extra": 5630
+          },
+          {
+            "threshold": 32,
+            "shared": false,
+            "reference": 6824,
+            "candidate": 10703,
+            "missing": 1865,
+            "inside": 0,
+            "outside": 1865,
+            "extra": 5744
+          },
+          {
+            "threshold": 32,
+            "shared": true,
+            "reference": 6824,
+            "candidate": 10703,
+            "missing": 1865,
+            "inside": 0,
+            "outside": 1865,
+            "extra": 5744
+          }
+        ],
+        "rgbSplit": {
+          "inkOverlapChanged": 3399,
+          "extraInk": 1309,
+          "missingInk": 1019,
+          "backgroundChanged": 794,
+          "noticeRowsChanged": 6018,
+          "total": 12539
+        },
+        "edgeBands": null,
+        "originalRows": [
+          {
+            "top": 746,
+            "bottom": 765,
+            "left": 7,
+            "right": 274,
+            "count": 1476
+          },
+          {
+            "top": 783,
+            "bottom": 797,
+            "left": 7,
+            "right": 273,
+            "count": 340
+          },
+          {
+            "top": 805,
+            "bottom": 819,
+            "left": 7,
+            "right": 246,
+            "count": 347
+          }
+        ],
+        "candidateRows": [
+          {
+            "top": 746,
+            "bottom": 765,
+            "left": 8,
+            "right": 269,
+            "count": 1842
+          },
+          {
+            "top": 783,
+            "bottom": 797,
+            "left": 7,
+            "right": 273,
+            "count": 545
+          },
+          {
+            "top": 805,
+            "bottom": 819,
+            "left": 7,
+            "right": 241,
+            "count": 514
+          }
+        ]
+      },
+      {
+        "label": "text812",
+        "id": "mobile-4-header",
+        "refBg": [
+          246.5539667896679,
+          227.6522140221402,
+          229.6190036900369
+        ],
+        "candidateBg": [
+          246.54123263888889,
+          227.69227430555554,
+          229.66102430555554
+        ],
+        "rows": [
+          {
+            "threshold": 16,
+            "shared": false,
+            "reference": 3255,
+            "candidate": 3099,
+            "missing": 179,
+            "inside": 0,
+            "outside": 179,
+            "extra": 23
+          },
+          {
+            "threshold": 16,
+            "shared": true,
+            "reference": 3255,
+            "candidate": 3099,
+            "missing": 179,
+            "inside": 0,
+            "outside": 179,
+            "extra": 23
+          },
+          {
+            "threshold": 24,
+            "shared": false,
+            "reference": 2185,
+            "candidate": 2030,
+            "missing": 180,
+            "inside": 0,
+            "outside": 180,
+            "extra": 25
+          },
+          {
+            "threshold": 24,
+            "shared": true,
+            "reference": 2185,
+            "candidate": 2030,
+            "missing": 180,
+            "inside": 0,
+            "outside": 180,
+            "extra": 25
+          },
+          {
+            "threshold": 32,
+            "shared": false,
+            "reference": 2169,
+            "candidate": 2025,
+            "missing": 172,
+            "inside": 0,
+            "outside": 172,
+            "extra": 28
+          },
+          {
+            "threshold": 32,
+            "shared": true,
+            "reference": 2169,
+            "candidate": 2025,
+            "missing": 172,
+            "inside": 0,
+            "outside": 172,
+            "extra": 28
+          }
+        ],
+        "rgbSplit": {
+          "inkOverlapChanged": 2539,
+          "extraInk": 3,
+          "missingInk": 2,
+          "backgroundChanged": 0,
+          "noticeRowsChanged": 0,
+          "total": 2544
+        },
+        "edgeBands": [
+          {
+            "left": 0,
+            "right": 10,
+            "extraFG": 0,
+            "missingFG": 0,
+            "extraEdge": 0,
+            "missingEdge": 0
+          },
+          {
+            "left": 10,
+            "right": 20,
+            "extraFG": 0,
+            "missingFG": 4,
+            "extraEdge": 6,
+            "missingEdge": 5
+          },
+          {
+            "left": 20,
+            "right": 30,
+            "extraFG": 0,
+            "missingFG": 26,
+            "extraEdge": 10,
+            "missingEdge": 26
+          },
+          {
+            "left": 30,
+            "right": 40,
+            "extraFG": 5,
+            "missingFG": 25,
+            "extraEdge": 30,
+            "missingEdge": 32
+          },
+          {
+            "left": 40,
+            "right": 50,
+            "extraFG": 3,
+            "missingFG": 33,
+            "extraEdge": 32,
+            "missingEdge": 57
+          },
+          {
+            "left": 50,
+            "right": 60,
+            "extraFG": 0,
+            "missingFG": 20,
+            "extraEdge": 21,
+            "missingEdge": 9
+          },
+          {
+            "left": 60,
+            "right": 70,
+            "extraFG": 7,
+            "missingFG": 26,
+            "extraEdge": 34,
+            "missingEdge": 32
+          },
+          {
+            "left": 70,
+            "right": 80,
+            "extraFG": 9,
+            "missingFG": 44,
+            "extraEdge": 43,
+            "missingEdge": 63
+          },
+          {
+            "left": 80,
+            "right": 90,
+            "extraFG": 0,
+            "missingFG": 1,
+            "extraEdge": 3,
+            "missingEdge": 0
+          },
+          {
+            "left": 90,
+            "right": 100,
+            "extraFG": 1,
+            "missingFG": 1,
+            "extraEdge": 1,
+            "missingEdge": 8
+          }
+        ],
+        "originalRows": [
+          {
+            "top": 22,
+            "bottom": 42,
+            "left": 16,
+            "right": 77,
+            "count": 587
+          }
+        ],
+        "candidateRows": [
+          {
+            "top": 23,
+            "bottom": 42,
+            "left": 16,
+            "right": 77,
+            "count": 481
+          }
+        ]
+      },
+      {
+        "label": "text812",
+        "id": "mobile-4-join",
+        "refBg": [
+          248.0958904109589,
+          248.0958904109589,
+          248.0958904109589
+        ],
+        "candidateBg": [
+          248,
+          248,
+          248
+        ],
+        "rows": [
+          {
+            "threshold": 16,
+            "shared": false,
+            "reference": 4981,
+            "candidate": 4973,
+            "missing": 33,
+            "inside": 33,
+            "outside": 0,
+            "extra": 25
+          },
+          {
+            "threshold": 16,
+            "shared": true,
+            "reference": 4981,
+            "candidate": 4973,
+            "missing": 33,
+            "inside": 33,
+            "outside": 0,
+            "extra": 25
+          },
+          {
+            "threshold": 24,
+            "shared": false,
+            "reference": 4936,
+            "candidate": 4929,
+            "missing": 45,
+            "inside": 37,
+            "outside": 8,
+            "extra": 38
+          },
+          {
+            "threshold": 24,
+            "shared": true,
+            "reference": 4936,
+            "candidate": 4929,
+            "missing": 45,
+            "inside": 37,
+            "outside": 8,
+            "extra": 38
+          },
+          {
+            "threshold": 32,
+            "shared": false,
+            "reference": 2767,
+            "candidate": 2734,
+            "missing": 63,
+            "inside": 38,
+            "outside": 25,
+            "extra": 30
+          },
+          {
+            "threshold": 32,
+            "shared": true,
+            "reference": 2767,
+            "candidate": 2734,
+            "missing": 63,
+            "inside": 38,
+            "outside": 25,
+            "extra": 30
+          }
+        ],
+        "rgbSplit": {
+          "inkOverlapChanged": 1565,
+          "extraInk": 124,
+          "missingInk": 72,
+          "backgroundChanged": 160,
+          "noticeRowsChanged": 0,
+          "total": 1921
+        },
+        "edgeBands": null,
+        "originalRows": [
+          {
+            "top": 20,
+            "bottom": 45,
+            "left": 18,
+            "right": 75,
+            "count": 1152
+          }
+        ],
+        "candidateRows": [
+          {
+            "top": 20,
+            "bottom": 45,
+            "left": 18,
+            "right": 75,
+            "count": 1247
+          }
+        ]
+      },
+      {
+        "label": "text812",
+        "id": "mobile-4-benefits-copy",
+        "refBg": [
+          248,
+          248,
+          248
+        ],
+        "candidateBg": [
+          248,
+          248,
+          248
+        ],
+        "rows": [
+          {
+            "threshold": 16,
+            "shared": false,
+            "reference": 6182,
+            "candidate": 6372,
+            "missing": 1592,
+            "inside": 0,
+            "outside": 1592,
+            "extra": 1782
+          },
+          {
+            "threshold": 16,
+            "shared": true,
+            "reference": 6182,
+            "candidate": 6372,
+            "missing": 1592,
+            "inside": 0,
+            "outside": 1592,
+            "extra": 1782
+          },
+          {
+            "threshold": 24,
+            "shared": false,
+            "reference": 6060,
+            "candidate": 6196,
+            "missing": 1633,
+            "inside": 0,
+            "outside": 1633,
+            "extra": 1769
+          },
+          {
+            "threshold": 24,
+            "shared": true,
+            "reference": 6060,
+            "candidate": 6196,
+            "missing": 1633,
+            "inside": 0,
+            "outside": 1633,
+            "extra": 1769
+          },
+          {
+            "threshold": 32,
+            "shared": false,
+            "reference": 5913,
+            "candidate": 6003,
+            "missing": 1630,
+            "inside": 0,
+            "outside": 1630,
+            "extra": 1720
+          },
+          {
+            "threshold": 32,
+            "shared": true,
+            "reference": 5913,
+            "candidate": 6003,
+            "missing": 1630,
+            "inside": 0,
+            "outside": 1630,
+            "extra": 1720
+          }
+        ],
+        "rgbSplit": {
+          "inkOverlapChanged": 3915,
+          "extraInk": 1786,
+          "missingInk": 1506,
+          "backgroundChanged": 0,
+          "noticeRowsChanged": 0,
+          "total": 7207
+        },
+        "edgeBands": null,
+        "originalRows": [
+          {
+            "top": 189,
+            "bottom": 208,
+            "left": 7,
+            "right": 316,
+            "count": 2005
+          },
+          {
+            "top": 226,
+            "bottom": 240,
+            "left": 6,
+            "right": 282,
+            "count": 658
+          },
+          {
+            "top": 248,
+            "bottom": 262,
+            "left": 6,
+            "right": 225,
+            "count": 494
+          },
+          {
+            "top": 270,
+            "bottom": 281,
+            "left": 7,
+            "right": 181,
+            "count": 413
+          }
+        ],
+        "candidateRows": [
+          {
+            "top": 189,
+            "bottom": 208,
+            "left": 7,
+            "right": 317,
+            "count": 2057
+          },
+          {
+            "top": 226,
+            "bottom": 240,
+            "left": 8,
+            "right": 290,
+            "count": 703
+          },
+          {
+            "top": 248,
+            "bottom": 262,
+            "left": 8,
+            "right": 224,
+            "count": 510
+          },
+          {
+            "top": 270,
+            "bottom": 281,
+            "left": 9,
+            "right": 175,
+            "count": 420
+          }
+        ]
+      },
+      {
+        "label": "text812",
+        "id": "mobile-4-chain-copy",
+        "refBg": [
+          248,
+          248,
+          248
+        ],
+        "candidateBg": [
+          248,
+          248,
+          248
+        ],
+        "rows": [
+          {
+            "threshold": 16,
+            "shared": false,
+            "reference": 7292,
+            "candidate": 11021,
+            "missing": 1873,
+            "inside": 0,
+            "outside": 1873,
+            "extra": 5602
+          },
+          {
+            "threshold": 16,
+            "shared": true,
+            "reference": 7292,
+            "candidate": 11021,
+            "missing": 1873,
+            "inside": 0,
+            "outside": 1873,
+            "extra": 5602
+          },
+          {
+            "threshold": 24,
+            "shared": false,
+            "reference": 7149,
+            "candidate": 10846,
+            "missing": 1933,
+            "inside": 0,
+            "outside": 1933,
+            "extra": 5630
+          },
+          {
+            "threshold": 24,
+            "shared": true,
+            "reference": 7149,
+            "candidate": 10846,
+            "missing": 1933,
+            "inside": 0,
+            "outside": 1933,
+            "extra": 5630
+          },
+          {
+            "threshold": 32,
+            "shared": false,
+            "reference": 6824,
+            "candidate": 10703,
+            "missing": 1865,
+            "inside": 0,
+            "outside": 1865,
+            "extra": 5744
+          },
+          {
+            "threshold": 32,
+            "shared": true,
+            "reference": 6824,
+            "candidate": 10703,
+            "missing": 1865,
+            "inside": 0,
+            "outside": 1865,
+            "extra": 5744
+          }
+        ],
+        "rgbSplit": {
+          "inkOverlapChanged": 3399,
+          "extraInk": 1309,
+          "missingInk": 1019,
+          "backgroundChanged": 794,
+          "noticeRowsChanged": 6018,
+          "total": 12539
+        },
+        "edgeBands": null,
+        "originalRows": [
+          {
+            "top": 746,
+            "bottom": 765,
+            "left": 7,
+            "right": 274,
+            "count": 1476
+          },
+          {
+            "top": 783,
+            "bottom": 797,
+            "left": 7,
+            "right": 273,
+            "count": 340
+          },
+          {
+            "top": 805,
+            "bottom": 819,
+            "left": 7,
+            "right": 246,
+            "count": 347
+          }
+        ],
+        "candidateRows": [
+          {
+            "top": 746,
+            "bottom": 765,
+            "left": 8,
+            "right": 269,
+            "count": 1842
+          },
+          {
+            "top": 783,
+            "bottom": 797,
+            "left": 7,
+            "right": 273,
+            "count": 545
+          },
+          {
+            "top": 805,
+            "bottom": 819,
+            "left": 7,
+            "right": 241,
+            "count": 514
+          }
+        ]
+      }
+    ],
+    "selected": {},
+    "calibration": [],
+    "ink": {
+      "geometrySame": true,
+      "controlRGB": 0,
+      "changedPriorSpill": 18,
+      "count": 11948,
+      "outside": 18,
+      "bbox": [
+        25,
+        210,
+        277,
+        368
+      ]
+    },
+    "reports": [
+      {
+        "mode": "control",
+        "summary": {
+          "regressions": 0,
+          "improved": 0,
+          "boundaryFailures": 0,
+          "v85HeaderRegressions": 0,
+          "headerImprovements": 0,
+          "v85MobileRegressions": 0,
+          "pixelProxyPass": 0
+        },
+        "decision": "PASS_CONTROL",
+        "colorComparison": [],
+        "chainCheck": null,
+        "headerPreservation": [],
+        "mobilePreservation": [],
+        "regressed": [],
+        "improved": [],
+        "boundaryFailures": [],
+        "contextGeometry": null,
+        "targetMetrics": [
+          {
+            "id": "desktop-5-header",
+            "ssim": 0.5765679149482076,
+            "bbox": 31,
+            "recall": 0.1543172075933864
+          },
+          {
+            "id": "desktop-5-join",
+            "ssim": 0.8986744500614746,
+            "bbox": 22,
+            "recall": 0.9652366863905325
+          },
+          {
+            "id": "mobile-0-hero-typography",
+            "ssim": 0.4523284819005061,
+            "bbox": 97,
+            "recall": 0.2382035247299602
+          },
+          {
+            "id": "mobile-0-hero-cta",
+            "ssim": 0.47009603363722,
+            "bbox": 89,
+            "recall": 0.0878594249201278
+          },
+          {
+            "id": "mobile-1-intro-icons",
+            "ssim": 0.5715118663257277,
+            "bbox": 28,
+            "recall": 0.2273627031257193
+          },
+          {
+            "id": "mobile-1-intro-copy",
+            "ssim": 0.7394038687208718,
+            "bbox": null,
+            "recall": 0
+          },
+          {
+            "id": "mobile-4-header",
+            "ssim": 0.6487067046418432,
+            "bbox": 26,
+            "recall": 0.16613272311212815
+          },
+          {
+            "id": "mobile-4-join",
+            "ssim": 0.7549461060587946,
+            "bbox": 20,
+            "recall": 0.3673014586709887
+          },
+          {
+            "id": "mobile-4-benefits-copy",
+            "ssim": 0.5853858275975771,
+            "bbox": null,
+            "recall": 0
+          },
+          {
+            "id": "mobile-4-chain-media",
+            "ssim": 0.8760991073781791,
+            "bbox": null,
+            "recall": 0
+          },
+          {
+            "id": "mobile-4-chain-copy",
+            "ssim": 0.4362344418765174,
+            "bbox": 81,
+            "recall": 0.14953140299342566
+          }
+        ]
+      },
+      {
+        "mode": "desktop",
+        "summary": {
+          "regressions": 0,
+          "improved": 11,
+          "boundaryFailures": 0,
+          "v85HeaderRegressions": 0,
+          "headerImprovements": 6,
+          "v85MobileRegressions": 0,
+          "pixelProxyPass": 0
+        },
+        "decision": "PASS_ISOLATED_NONREGRESSION",
+        "colorComparison": [],
+        "chainCheck": null,
+        "headerPreservation": [
+          {
+            "id": "desktop-0-header",
+            "againstV85": [],
+            "againstV8": [],
+            "improved": true
+          },
+          {
+            "id": "desktop-1-header",
+            "againstV85": [],
+            "againstV8": [],
+            "improved": true
+          },
+          {
+            "id": "desktop-2-header",
+            "againstV85": [],
+            "againstV8": [],
+            "improved": true
+          },
+          {
+            "id": "desktop-3-header",
+            "againstV85": [],
+            "againstV8": [],
+            "improved": true
+          },
+          {
+            "id": "desktop-4-header",
+            "againstV85": [],
+            "againstV8": [],
+            "improved": true
+          },
+          {
+            "id": "desktop-5-header",
+            "againstV85": [],
+            "againstV8": [],
+            "improved": true
+          }
+        ],
+        "mobilePreservation": [],
+        "regressed": [],
+        "improved": [
+          "desktop-0-header",
+          "desktop-1-header",
+          "desktop-1-join",
+          "desktop-2-header",
+          "desktop-2-join",
+          "desktop-3-header",
+          "desktop-3-join",
+          "desktop-4-header",
+          "desktop-4-join",
+          "desktop-5-header",
+          "desktop-5-join"
+        ],
+        "boundaryFailures": [],
+        "contextGeometry": null,
+        "targetMetrics": [
+          {
+            "id": "desktop-5-header",
+            "ssim": 0.8148651522887129,
+            "bbox": 1,
+            "recall": 0.6197183098591549
+          },
+          {
+            "id": "desktop-5-join",
+            "ssim": 0.9555063804543042,
+            "bbox": 20,
+            "recall": 0.9733727810650887
+          },
+          {
+            "id": "mobile-0-hero-typography",
+            "ssim": 0.4523284819005061,
+            "bbox": 97,
+            "recall": 0.2382035247299602
+          },
+          {
+            "id": "mobile-0-hero-cta",
+            "ssim": 0.47009603363722,
+            "bbox": 89,
+            "recall": 0.0878594249201278
+          },
+          {
+            "id": "mobile-1-intro-icons",
+            "ssim": 0.5715118663257277,
+            "bbox": 28,
+            "recall": 0.2273627031257193
+          },
+          {
+            "id": "mobile-1-intro-copy",
+            "ssim": 0.7394038687208718,
+            "bbox": null,
+            "recall": 0
+          },
+          {
+            "id": "mobile-4-header",
+            "ssim": 0.6487067046418432,
+            "bbox": 26,
+            "recall": 0.16613272311212815
+          },
+          {
+            "id": "mobile-4-join",
+            "ssim": 0.7549461060587946,
+            "bbox": 20,
+            "recall": 0.3673014586709887
+          },
+          {
+            "id": "mobile-4-benefits-copy",
+            "ssim": 0.5853858275975771,
+            "bbox": null,
+            "recall": 0
+          },
+          {
+            "id": "mobile-4-chain-media",
+            "ssim": 0.8760991073781791,
+            "bbox": null,
+            "recall": 0
+          },
+          {
+            "id": "mobile-4-chain-copy",
+            "ssim": 0.4362344418765174,
+            "bbox": 81,
+            "recall": 0.14953140299342566
+          }
+        ]
+      },
+      {
+        "mode": "chain",
+        "summary": {
+          "regressions": 0,
+          "improved": 12,
+          "boundaryFailures": 0,
+          "v85HeaderRegressions": 0,
+          "headerImprovements": 6,
+          "v85MobileRegressions": 0,
+          "pixelProxyPass": 0
+        },
+        "decision": "PASS_ISOLATED_NONREGRESSION",
+        "colorComparison": [],
+        "chainCheck": {
+          "geometry": [
+            24,
+            377,
+            342,
+            342
+          ],
+          "regressions": []
+        },
+        "headerPreservation": [
+          {
+            "id": "desktop-0-header",
+            "againstV85": [],
+            "againstV8": [],
+            "improved": true
+          },
+          {
+            "id": "desktop-1-header",
+            "againstV85": [],
+            "againstV8": [],
+            "improved": true
+          },
+          {
+            "id": "desktop-2-header",
+            "againstV85": [],
+            "againstV8": [],
+            "improved": true
+          },
+          {
+            "id": "desktop-3-header",
+            "againstV85": [],
+            "againstV8": [],
+            "improved": true
+          },
+          {
+            "id": "desktop-4-header",
+            "againstV85": [],
+            "againstV8": [],
+            "improved": true
+          },
+          {
+            "id": "desktop-5-header",
+            "againstV85": [],
+            "againstV8": [],
+            "improved": true
+          }
+        ],
+        "mobilePreservation": [],
+        "regressed": [],
+        "improved": [
+          "desktop-0-header",
+          "desktop-1-header",
+          "desktop-1-join",
+          "desktop-2-header",
+          "desktop-2-join",
+          "desktop-3-header",
+          "desktop-3-join",
+          "desktop-4-header",
+          "desktop-4-join",
+          "desktop-5-header",
+          "desktop-5-join",
+          "mobile-4-chain-media"
+        ],
+        "boundaryFailures": [],
+        "contextGeometry": null,
+        "targetMetrics": [
+          {
+            "id": "desktop-5-header",
+            "ssim": 0.8148651522887129,
+            "bbox": 1,
+            "recall": 0.6197183098591549
+          },
+          {
+            "id": "desktop-5-join",
+            "ssim": 0.9555063804543042,
+            "bbox": 20,
+            "recall": 0.9733727810650887
+          },
+          {
+            "id": "mobile-0-hero-typography",
+            "ssim": 0.4523284819005061,
+            "bbox": 97,
+            "recall": 0.2382035247299602
+          },
+          {
+            "id": "mobile-0-hero-cta",
+            "ssim": 0.47009603363722,
+            "bbox": 89,
+            "recall": 0.0878594249201278
+          },
+          {
+            "id": "mobile-1-intro-icons",
+            "ssim": 0.5715118663257277,
+            "bbox": 28,
+            "recall": 0.2273627031257193
+          },
+          {
+            "id": "mobile-1-intro-copy",
+            "ssim": 0.7394038687208718,
+            "bbox": null,
+            "recall": 0
+          },
+          {
+            "id": "mobile-4-header",
+            "ssim": 0.6487067046418432,
+            "bbox": 26,
+            "recall": 0.16613272311212815
+          },
+          {
+            "id": "mobile-4-join",
+            "ssim": 0.7549461060587946,
+            "bbox": 20,
+            "recall": 0.3673014586709887
+          },
+          {
+            "id": "mobile-4-benefits-copy",
+            "ssim": 0.5853858275975771,
+            "bbox": null,
+            "recall": 0
+          },
+          {
+            "id": "mobile-4-chain-media",
+            "ssim": 0.9148159654280944,
+            "bbox": 6,
+            "recall": 0.8593053569926835
+          },
+          {
+            "id": "mobile-4-chain-copy",
+            "ssim": 0.4362344418765174,
+            "bbox": 81,
+            "recall": 0.14953140299342566
+          }
+        ]
+      },
+      {
+        "mode": "edge812",
+        "summary": {
+          "regressions": 3,
+          "improved": 26,
+          "boundaryFailures": 0,
+          "v85HeaderRegressions": 0,
+          "headerImprovements": 12,
+          "v85MobileRegressions": 0,
+          "pixelProxyPass": 0
+        },
+        "decision": "REJECT",
+        "colorComparison": [
+          {
+            "id": "mobile-1-intro-copy",
+            "regressions": []
+          },
+          {
+            "id": "mobile-4-header",
+            "regressions": [
+              "fg.recall"
+            ]
+          },
+          {
+            "id": "mobile-4-join",
+            "regressions": [
+              "ssim",
+              "edge.recall",
+              "edge.precision"
+            ]
+          },
+          {
+            "id": "mobile-4-benefits-copy",
+            "regressions": []
+          },
+          {
+            "id": "mobile-4-chain-copy",
+            "regressions": [
+              "ssim",
+              "mae",
+              "changedPixelFraction",
+              "foregroundMAE",
+              "foregroundChanged",
+              "fg.recall",
+              "fg.precision",
+              "edge.recall",
+              "edge.precision"
+            ]
+          }
+        ],
+        "chainCheck": {
+          "geometry": [
+            24,
+            377,
+            342,
+            342
+          ],
+          "regressions": []
+        },
+        "headerPreservation": [
+          {
+            "id": "desktop-0-header",
+            "againstV85": [],
+            "againstV8": [],
+            "improved": true
+          },
+          {
+            "id": "desktop-1-header",
+            "againstV85": [],
+            "againstV8": [],
+            "improved": true
+          },
+          {
+            "id": "desktop-2-header",
+            "againstV85": [],
+            "againstV8": [],
+            "improved": true
+          },
+          {
+            "id": "desktop-3-header",
+            "againstV85": [],
+            "againstV8": [],
+            "improved": true
+          },
+          {
+            "id": "desktop-4-header",
+            "againstV85": [],
+            "againstV8": [],
+            "improved": true
+          },
+          {
+            "id": "desktop-5-header",
+            "againstV85": [],
+            "againstV8": [],
+            "improved": true
+          },
+          {
+            "id": "mobile-0-header",
+            "againstV85": [],
+            "againstV8": [],
+            "improved": true
+          },
+          {
+            "id": "mobile-1-header",
+            "againstV85": [],
+            "againstV8": [],
+            "improved": true
+          },
+          {
+            "id": "mobile-2-header",
+            "againstV85": [],
+            "againstV8": [],
+            "improved": true
+          },
+          {
+            "id": "mobile-3-header",
+            "againstV85": [],
+            "againstV8": [],
+            "improved": true
+          },
+          {
+            "id": "mobile-4-header",
+            "againstV85": [],
+            "againstV8": [],
+            "improved": true
+          },
+          {
+            "id": "mobile-5-header",
+            "againstV85": [],
+            "againstV8": [],
+            "improved": true
+          }
+        ],
+        "mobilePreservation": [
+          {
+            "id": "mobile-0-hero-typography",
+            "againstV85": [],
+            "againstV8": []
+          },
+          {
+            "id": "mobile-0-hero-cta",
+            "againstV85": [],
+            "againstV8": []
+          },
+          {
+            "id": "mobile-1-intro-icons",
+            "againstV85": [],
+            "againstV8": []
+          }
+        ],
+        "regressed": [
+          {
+            "id": "mobile-1-intro-copy",
+            "metrics": [
+              "mae",
+              "changedPixelFraction"
+            ]
+          },
+          {
+            "id": "mobile-4-benefits-copy",
+            "metrics": [
+              "changedPixelFraction"
+            ]
+          },
+          {
+            "id": "mobile-4-chain-copy",
+            "metrics": [
+              "changedPixelFraction"
+            ]
+          }
+        ],
+        "improved": [
+          "desktop-0-header",
+          "desktop-1-header",
+          "desktop-1-join",
+          "desktop-2-header",
+          "desktop-2-join",
+          "desktop-3-header",
+          "desktop-3-join",
+          "desktop-4-header",
+          "desktop-4-join",
+          "desktop-5-header",
+          "desktop-5-join",
+          "mobile-0-header",
+          "mobile-0-hero-typography",
+          "mobile-0-hero-cta",
+          "mobile-1-header",
+          "mobile-1-join",
+          "mobile-1-intro-icons",
+          "mobile-2-header",
+          "mobile-2-join",
+          "mobile-3-header",
+          "mobile-3-join",
+          "mobile-4-header",
+          "mobile-4-join",
+          "mobile-4-chain-media",
+          "mobile-5-header",
+          "mobile-5-join"
+        ],
+        "boundaryFailures": [],
+        "contextGeometry": {
+          "card": [
+            24,
+            -179.703125,
+            342,
+            342
+          ],
+          "inner": [
+            84.5,
+            -83.67215728759766,
+            226.5,
+            184.93804931640625
+          ],
+          "chain": [
+            24,
+            377,
+            342,
+            342
+          ],
+          "heading": [
+            24,
+            184.296875,
+            342,
+            28
+          ],
+          "copy": [
+            24,
+            222.296875,
+            342,
+            66
+          ],
+          "innerTransform": "matrix(1, 0.176327, 0, 1, 0, 0)"
+        },
+        "targetMetrics": [
+          {
+            "id": "desktop-5-header",
+            "ssim": 0.8148651522887129,
+            "bbox": 1,
+            "recall": 0.6197183098591549
+          },
+          {
+            "id": "desktop-5-join",
+            "ssim": 0.9555063804543042,
+            "bbox": 20,
+            "recall": 0.9733727810650887
+          },
+          {
+            "id": "mobile-0-hero-typography",
+            "ssim": 0.5855821013212553,
+            "bbox": 5,
+            "recall": 0.631771298627467
+          },
+          {
+            "id": "mobile-0-hero-cta",
+            "ssim": 0.8064491452395348,
+            "bbox": 0,
+            "recall": 0.8889776357827476
+          },
+          {
+            "id": "mobile-1-intro-icons",
+            "ssim": 0.9489809253648162,
+            "bbox": 0,
+            "recall": 0.9947521060626985
+          },
+          {
+            "id": "mobile-1-intro-copy",
+            "ssim": 0.8184349677582138,
+            "bbox": 4,
+            "recall": 0.56047197640118
+          },
+          {
+            "id": "mobile-4-header",
+            "ssim": 0.9369391637434697,
+            "bbox": 0,
+            "recall": 0.9176201372997712
+          },
+          {
+            "id": "mobile-4-join",
+            "ssim": 0.9686790401371226,
+            "bbox": 0,
+            "recall": 0.9908833063209076
+          },
+          {
+            "id": "mobile-4-benefits-copy",
+            "ssim": 0.7290581251226425,
+            "bbox": 2,
+            "recall": 0.6587458745874587
+          },
+          {
+            "id": "mobile-4-chain-media",
+            "ssim": 0.9148159654280944,
+            "bbox": 6,
+            "recall": 0.8593053569926835
+          },
+          {
+            "id": "mobile-4-chain-copy",
+            "ssim": 0.5543082137746111,
+            "bbox": 78,
+            "recall": 0.663449433487201
+          }
+        ]
+      },
+      {
+        "mode": "chain812",
+        "summary": {
+          "regressions": 2,
+          "improved": 27,
+          "boundaryFailures": 0,
+          "v85HeaderRegressions": 1,
+          "headerImprovements": 12,
+          "v85MobileRegressions": 0,
+          "pixelProxyPass": 0
+        },
+        "decision": "REJECT",
+        "colorComparison": [
+          {
+            "id": "mobile-1-intro-copy",
+            "regressions": []
+          },
+          {
+            "id": "mobile-4-header",
+            "regressions": []
+          },
+          {
+            "id": "mobile-4-join",
+            "regressions": []
+          },
+          {
+            "id": "mobile-4-benefits-copy",
+            "regressions": []
+          },
+          {
+            "id": "mobile-4-chain-copy",
+            "regressions": []
+          }
+        ],
+        "chainCheck": {
+          "geometry": [
+            24,
+            377,
+            342,
+            342
+          ],
+          "regressions": []
+        },
+        "headerPreservation": [
+          {
+            "id": "desktop-0-header",
+            "againstV85": [],
+            "againstV8": [],
+            "improved": true
+          },
+          {
+            "id": "desktop-1-header",
+            "againstV85": [],
+            "againstV8": [],
+            "improved": true
+          },
+          {
+            "id": "desktop-2-header",
+            "againstV85": [],
+            "againstV8": [],
+            "improved": true
+          },
+          {
+            "id": "desktop-3-header",
+            "againstV85": [],
+            "againstV8": [],
+            "improved": true
+          },
+          {
+            "id": "desktop-4-header",
+            "againstV85": [],
+            "againstV8": [],
+            "improved": true
+          },
+          {
+            "id": "desktop-5-header",
+            "againstV85": [],
+            "againstV8": [],
+            "improved": true
+          },
+          {
+            "id": "mobile-0-header",
+            "againstV85": [],
+            "againstV8": [],
+            "improved": true
+          },
+          {
+            "id": "mobile-1-header",
+            "againstV85": [],
+            "againstV8": [],
+            "improved": true
+          },
+          {
+            "id": "mobile-2-header",
+            "againstV85": [],
+            "againstV8": [],
+            "improved": true
+          },
+          {
+            "id": "mobile-3-header",
+            "againstV85": [],
+            "againstV8": [],
+            "improved": true
+          },
+          {
+            "id": "mobile-4-header",
+            "againstV85": [
+              "fg.precision",
+              "edge.precision"
+            ],
+            "againstV8": [],
+            "improved": true
+          },
+          {
+            "id": "mobile-5-header",
+            "againstV85": [],
+            "againstV8": [],
+            "improved": true
+          }
+        ],
+        "mobilePreservation": [
+          {
+            "id": "mobile-0-hero-typography",
+            "againstV85": [],
+            "againstV8": []
+          },
+          {
+            "id": "mobile-0-hero-cta",
+            "againstV85": [],
+            "againstV8": []
+          },
+          {
+            "id": "mobile-1-intro-icons",
+            "againstV85": [],
+            "againstV8": []
+          }
+        ],
+        "regressed": [
+          {
+            "id": "mobile-1-intro-copy",
+            "metrics": [
+              "mae",
+              "changedPixelFraction"
+            ]
+          },
+          {
+            "id": "mobile-4-benefits-copy",
+            "metrics": [
+              "changedPixelFraction"
+            ]
+          }
+        ],
+        "improved": [
+          "desktop-0-header",
+          "desktop-1-header",
+          "desktop-1-join",
+          "desktop-2-header",
+          "desktop-2-join",
+          "desktop-3-header",
+          "desktop-3-join",
+          "desktop-4-header",
+          "desktop-4-join",
+          "desktop-5-header",
+          "desktop-5-join",
+          "mobile-0-header",
+          "mobile-0-hero-typography",
+          "mobile-0-hero-cta",
+          "mobile-1-header",
+          "mobile-1-join",
+          "mobile-1-intro-icons",
+          "mobile-2-header",
+          "mobile-2-join",
+          "mobile-3-header",
+          "mobile-3-join",
+          "mobile-4-header",
+          "mobile-4-join",
+          "mobile-4-chain-media",
+          "mobile-4-chain-copy",
+          "mobile-5-header",
+          "mobile-5-join"
+        ],
+        "boundaryFailures": [],
+        "contextGeometry": {
+          "card": [
+            24,
+            -179.703125,
+            342,
+            342
+          ],
+          "inner": [
+            83,
+            -83.80439758300781,
+            228,
+            185.2025604248047
+          ],
+          "chain": [
+            24,
+            377,
+            342,
+            342
+          ],
+          "heading": [
+            24,
+            184.296875,
+            342,
+            28
+          ],
+          "copy": [
+            24,
+            222.296875,
+            342,
+            66
+          ],
+          "innerTransform": "matrix(1, 0.176327, 0, 1, 0, 0)"
+        },
+        "targetMetrics": [
+          {
+            "id": "desktop-5-header",
+            "ssim": 0.8148651522887129,
+            "bbox": 1,
+            "recall": 0.6197183098591549
+          },
+          {
+            "id": "desktop-5-join",
+            "ssim": 0.9555063804543042,
+            "bbox": 20,
+            "recall": 0.9733727810650887
+          },
+          {
+            "id": "mobile-0-hero-typography",
+            "ssim": 0.5855821013212553,
+            "bbox": 5,
+            "recall": 0.631771298627467
+          },
+          {
+            "id": "mobile-0-hero-cta",
+            "ssim": 0.8064491452395348,
+            "bbox": 0,
+            "recall": 0.8889776357827476
+          },
+          {
+            "id": "mobile-1-intro-icons",
+            "ssim": 0.9489809253648162,
+            "bbox": 0,
+            "recall": 0.9947521060626985
+          },
+          {
+            "id": "mobile-1-intro-copy",
+            "ssim": 0.8184349677582138,
+            "bbox": 4,
+            "recall": 0.56047197640118
+          },
+          {
+            "id": "mobile-4-header",
+            "ssim": 0.9294931146230258,
+            "bbox": 0,
+            "recall": 0.9359267734553776
+          },
+          {
+            "id": "mobile-4-join",
+            "ssim": 0.9699673733368044,
+            "bbox": 0,
+            "recall": 0.9896677471636953
+          },
+          {
+            "id": "mobile-4-benefits-copy",
+            "ssim": 0.7290581251226425,
+            "bbox": 2,
+            "recall": 0.6587458745874587
+          },
+          {
+            "id": "mobile-4-chain-media",
+            "ssim": 0.9148159654280944,
+            "bbox": 6,
+            "recall": 0.8593053569926835
+          },
+          {
+            "id": "mobile-4-chain-copy",
+            "ssim": 0.6461100923503945,
+            "bbox": 78,
+            "recall": 0.7296125332214296
+          }
+        ]
+      },
+      {
+        "mode": "text812",
+        "summary": {
+          "regressions": 2,
+          "improved": 27,
+          "boundaryFailures": 0,
+          "v85HeaderRegressions": 0,
+          "headerImprovements": 12,
+          "v85MobileRegressions": 0,
+          "pixelProxyPass": 0
+        },
+        "decision": "REJECT",
+        "colorComparison": [
+          {
+            "id": "mobile-1-intro-copy",
+            "regressions": [
+              "foregroundMAE",
+              "edge.recall",
+              "edge.precision"
+            ]
+          },
+          {
+            "id": "mobile-4-header",
+            "regressions": [
+              "fg.recall"
+            ]
+          },
+          {
+            "id": "mobile-4-join",
+            "regressions": [
+              "ssim",
+              "edge.recall",
+              "edge.precision"
+            ]
+          },
+          {
+            "id": "mobile-4-benefits-copy",
+            "regressions": []
+          },
+          {
+            "id": "mobile-4-chain-copy",
+            "regressions": []
+          }
+        ],
+        "chainCheck": {
+          "geometry": [
+            24,
+            377,
+            342,
+            342
+          ],
+          "regressions": []
+        },
+        "headerPreservation": [
+          {
+            "id": "desktop-0-header",
+            "againstV85": [],
+            "againstV8": [],
+            "improved": true
+          },
+          {
+            "id": "desktop-1-header",
+            "againstV85": [],
+            "againstV8": [],
+            "improved": true
+          },
+          {
+            "id": "desktop-2-header",
+            "againstV85": [],
+            "againstV8": [],
+            "improved": true
+          },
+          {
+            "id": "desktop-3-header",
+            "againstV85": [],
+            "againstV8": [],
+            "improved": true
+          },
+          {
+            "id": "desktop-4-header",
+            "againstV85": [],
+            "againstV8": [],
+            "improved": true
+          },
+          {
+            "id": "desktop-5-header",
+            "againstV85": [],
+            "againstV8": [],
+            "improved": true
+          },
+          {
+            "id": "mobile-0-header",
+            "againstV85": [],
+            "againstV8": [],
+            "improved": true
+          },
+          {
+            "id": "mobile-1-header",
+            "againstV85": [],
+            "againstV8": [],
+            "improved": true
+          },
+          {
+            "id": "mobile-2-header",
+            "againstV85": [],
+            "againstV8": [],
+            "improved": true
+          },
+          {
+            "id": "mobile-3-header",
+            "againstV85": [],
+            "againstV8": [],
+            "improved": true
+          },
+          {
+            "id": "mobile-4-header",
+            "againstV85": [],
+            "againstV8": [],
+            "improved": true
+          },
+          {
+            "id": "mobile-5-header",
+            "againstV85": [],
+            "againstV8": [],
+            "improved": true
+          }
+        ],
+        "mobilePreservation": [
+          {
+            "id": "mobile-0-hero-typography",
+            "againstV85": [],
+            "againstV8": []
+          },
+          {
+            "id": "mobile-0-hero-cta",
+            "againstV85": [],
+            "againstV8": []
+          },
+          {
+            "id": "mobile-1-intro-icons",
+            "againstV85": [],
+            "againstV8": []
+          }
+        ],
+        "regressed": [
+          {
+            "id": "mobile-1-intro-copy",
+            "metrics": [
+              "mae",
+              "changedPixelFraction"
+            ]
+          },
+          {
+            "id": "mobile-4-benefits-copy",
+            "metrics": [
+              "changedPixelFraction"
+            ]
+          }
+        ],
+        "improved": [
+          "desktop-0-header",
+          "desktop-1-header",
+          "desktop-1-join",
+          "desktop-2-header",
+          "desktop-2-join",
+          "desktop-3-header",
+          "desktop-3-join",
+          "desktop-4-header",
+          "desktop-4-join",
+          "desktop-5-header",
+          "desktop-5-join",
+          "mobile-0-header",
+          "mobile-0-hero-typography",
+          "mobile-0-hero-cta",
+          "mobile-1-header",
+          "mobile-1-join",
+          "mobile-1-intro-icons",
+          "mobile-2-header",
+          "mobile-2-join",
+          "mobile-3-header",
+          "mobile-3-join",
+          "mobile-4-header",
+          "mobile-4-join",
+          "mobile-4-chain-media",
+          "mobile-4-chain-copy",
+          "mobile-5-header",
+          "mobile-5-join"
+        ],
+        "boundaryFailures": [],
+        "contextGeometry": {
+          "card": [
+            24,
+            -179.703125,
+            342,
+            342
+          ],
+          "inner": [
+            84.5,
+            -83.67215728759766,
+            226.5,
+            184.93804931640625
+          ],
+          "chain": [
+            24,
+            377,
+            342,
+            342
+          ],
+          "heading": [
+            23,
+            184.296875,
+            342,
+            28
+          ],
+          "copy": [
+            26,
+            222.296875,
+            342,
+            66
+          ],
+          "innerTransform": "matrix(1, 0.176327, 0, 1, 0, 0)"
+        },
+        "targetMetrics": [
+          {
+            "id": "desktop-5-header",
+            "ssim": 0.8148651522887129,
+            "bbox": 1,
+            "recall": 0.6197183098591549
+          },
+          {
+            "id": "desktop-5-join",
+            "ssim": 0.9555063804543042,
+            "bbox": 20,
+            "recall": 0.9733727810650887
+          },
+          {
+            "id": "mobile-0-hero-typography",
+            "ssim": 0.5855821013212553,
+            "bbox": 5,
+            "recall": 0.631771298627467
+          },
+          {
+            "id": "mobile-0-hero-cta",
+            "ssim": 0.8064491452395348,
+            "bbox": 0,
+            "recall": 0.8889776357827476
+          },
+          {
+            "id": "mobile-1-intro-icons",
+            "ssim": 0.9489809253648162,
+            "bbox": 0,
+            "recall": 0.9947521060626985
+          },
+          {
+            "id": "mobile-1-intro-copy",
+            "ssim": 0.8319929739916256,
+            "bbox": 4,
+            "recall": 0.5822271386430679
+          },
+          {
+            "id": "mobile-4-header",
+            "ssim": 0.9369391637434697,
+            "bbox": 0,
+            "recall": 0.9176201372997712
+          },
+          {
+            "id": "mobile-4-join",
+            "ssim": 0.9686790401371226,
+            "bbox": 0,
+            "recall": 0.9908833063209076
+          },
+          {
+            "id": "mobile-4-benefits-copy",
+            "ssim": 0.7823342744586268,
+            "bbox": 1,
+            "recall": 0.7305280528052805
+          },
+          {
+            "id": "mobile-4-chain-media",
+            "ssim": 0.9148159654280944,
+            "bbox": 6,
+            "recall": 0.8593053569926835
+          },
+          {
+            "id": "mobile-4-chain-copy",
+            "ssim": 0.6461100923503945,
+            "bbox": 78,
+            "recall": 0.7296125332214296
+          }
+        ]
+      }
+    ]
+  },
+  "geometry": {
+    "summary": {
+      "frames": 12,
+      "geometryChecks": 192,
+      "protectedChecks": 168,
+      "protectedFailures": 0,
+      "unprotectedFailures": 0,
+      "intermediateLocalChecks": 6,
+      "intermediateFailures": 0
+    },
+    "failures": [],
+    "intermediate": [
+      {
+        "viewport": [
+          320,
+          640
+        ],
+        "profile": "extrapolated",
+        "canvasCount": 4,
+        "overflow": 0,
+        "pass": true
+      },
+      {
+        "viewport": [
+          768,
+          1024
+        ],
+        "profile": "extrapolated",
+        "canvasCount": 4,
+        "overflow": 0,
+        "pass": true
+      },
+      {
+        "viewport": [
+          860,
+          800
+        ],
+        "profile": "extrapolated",
+        "canvasCount": 4,
+        "overflow": 0,
+        "pass": true
+      },
+      {
+        "viewport": [
+          861,
+          800
+        ],
+        "profile": "extrapolated",
+        "canvasCount": 4,
+        "overflow": 0,
+        "pass": true
+      },
+      {
+        "viewport": [
+          1024,
+          768
+        ],
+        "profile": "extrapolated",
+        "canvasCount": 4,
+        "overflow": 0,
+        "pass": true
+      },
+      {
+        "viewport": [
+          1280,
+          720
+        ],
+        "profile": "extrapolated",
+        "canvasCount": 4,
+        "overflow": 0,
+        "pass": true
+      }
+    ]
+  },
+  "independentAudit": {
+    "historicalPNG": 689,
+    "newPNG": 74,
+    "roiChecks": 306,
+    "frameDifferenceCounters": 72,
+    "maxMAEDifference": 5.551115123125783e-17,
+    "maxChangedFractionDifference": 0,
+    "maxForegroundRecallDifference": 0,
+    "frameCounterMismatches": 0,
+    "desktopRGB": {
+      "frames": 30,
+      "changed": 0
+    },
+    "chainRGB": {
+      "frames": 12,
+      "changed": 0
+    },
+    "frozenRGB": {
+      "frames": 18,
+      "changed": 0
+    },
+    "header": {
+      "gradient811": {
+        "ssim": 0.9294931146230258,
+        "fgPrecision": 0.9538246268656716,
+        "edgePrecision": 0.634974533106961
+      },
+      "edge812": {
+        "ssim": 0.9369391637434697,
+        "mae": 0.030980788274905923,
+        "fgPrecision": 0.9876847290640394,
+        "edgePrecision": 0.7019867549668874,
+        "fgRecall": 0.9176201372997712,
+        "bbox": 0,
+        "regressionsAgainstV85": []
+      }
+    },
+    "join": {
+      "gradient811": {
+        "outside": 14,
+        "inside": 37,
+        "ssim": 0.9699673733368044,
+        "precision": 0.9922811293926468
+      },
+      "edge812": {
+        "outside": 8,
+        "inside": 37,
+        "extra": 38,
+        "ssim": 0.9686790401371226,
+        "mae": 0.011539116656763715,
+        "changed": 0.2910606060606061,
+        "recall": 0.9908833063209076,
+        "precision": 0.992290525461554,
+        "bbox": 0
+      }
+    },
+    "chainCopy": {
+      "ssim": 0.6461100923503945,
+      "mae": 0.1577408447440553,
+      "changed": 0.32496242160369043,
+      "changedPixels": 12539,
+      "frozenBudget": 12594,
+      "previousChangedPixels": 12886,
+      "margin": 55,
+      "noticeRowsChanged": 6018,
+      "regressions": []
+    },
+    "benefitsCopy": {
+      "ssim": 0.7823342744586268,
+      "mae": 0.06111609615597652,
+      "changed": 0.1696563088512241,
+      "changedPixels": 7207,
+      "frozenBudget": 6509,
+      "excess": 698,
+      "bbox": 1
+    },
+    "introCopy": {
+      "ssim": 0.8319929739916256,
+      "mae": 0.04813915966386555,
+      "changed": 0.11988571428571429,
+      "changedPixels": 4196,
+      "frozenBudget": 3164,
+      "excess": 1032
+    },
+    "note": "Independent Pillow/NumPy audit: historical and new PNG hashes and dimensions, full ROI MAE, exact mismatch fraction, modal-bin foreground recall, evaluation RGB counters. Header precision and recall are separate metrics. Recovery notice retained; count in full gate. Original font/motion/absolute parity not established."
+  },
+  "decision": "MANDATORY_CONTROL_DESKTOP_CHAIN_PASS_REJECT_ALL_THREE_NEW_TRIALS",
+  "fullVisualAcceptance": "NOT_ACCEPTED",
+  "semanticComponentsAccepted": 0,
+  "sourceRequests": 0,
+  "deployment": "NOT_RUN"
+}
