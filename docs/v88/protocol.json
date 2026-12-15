@@ -1,0 +1,41 @@
+{
+  "baseline": "04daec24d26860b97f88e4b5f39d52ba375edf21",
+  "priorRuns": [
+    49553504955,
+    49554346774
+  ],
+  "priorArtifacts": [
+    16886710026,
+    16884544514
+  ],
+  "modes": [
+    "control",
+    "desktop",
+    "combined",
+    "context"
+  ],
+  "geometry": {
+    "firstCard": [
+      24,
+      -179.703125,
+      342,
+      342
+    ],
+    "chainOriginalVisual": [
+      24,
+      377,
+      342,
+      342
+    ],
+    "chainV87": [
+      24,
+      372.296875,
+      342,
+      342
+    ],
+    "newGap": 4.703125,
+    "cardInnerLeftDelta": 8,
+    "bodyMaxWidth": 280
+  },
+  "policy": "desktop exact profile: all 51 ROI, six desktop V85 Header, six mobile frozen RGB; combined/context: all 12 V85 Header and all three V85 Mobile ROI. No automatic promotion to default renderer; absolute parity separate. All nonexact profiles stay control."
+}
