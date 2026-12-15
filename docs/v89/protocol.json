@@ -1,0 +1,141 @@
+{
+  "baseline": "f37dd9610d4520006c33ecf155e368aeadc06f3e",
+  "priorArtifact": 16887402007,
+  "priorReportSHA256": "af3751884d91c686bb727fc3d6e2c7a06c1dc7ce7c6a40e4f1c121703e02fe06",
+  "modes": [
+    "control",
+    "desktop",
+    "chain",
+    "context89",
+    "copy89"
+  ],
+  "chain": {
+    "documentOffset": 1423,
+    "expectedBox": [
+      24,
+      377,
+      342,
+      342
+    ],
+    "baselineSSIM": 0.9148159654280944
+  },
+  "archivedInkRows": {
+    "benefitsOriginal": [
+      [
+        189,
+        208,
+        25,
+        334
+      ],
+      [
+        226,
+        240,
+        24,
+        300
+      ],
+      [
+        248,
+        262,
+        24,
+        243
+      ],
+      [
+        270,
+        281,
+        25,
+        199
+      ]
+    ],
+    "benefitsV88": [
+      [
+        189,
+        208,
+        26,
+        348
+      ],
+      [
+        224,
+        238,
+        24,
+        278
+      ],
+      [
+        246,
+        260,
+        25,
+        295
+      ],
+      [
+        268,
+        279,
+        25,
+        176
+      ]
+    ],
+    "chainOriginal": [
+      [
+        746,
+        765,
+        25,
+        292
+      ],
+      [
+        783,
+        797,
+        25,
+        291
+      ],
+      [
+        805,
+        819,
+        25,
+        264
+      ]
+    ],
+    "chainV88": [
+      [
+        746,
+        765,
+        26,
+        305
+      ],
+      [
+        781,
+        795,
+        25,
+        301
+      ],
+      [
+        803,
+        817,
+        25,
+        288
+      ],
+      [
+        825,
+        826,
+        82,
+        143
+      ]
+    ],
+    "threshold": "max RGB <100; inclusive rows/cols; excludes notice below 827"
+  },
+  "join": {
+    "originalBBox": [
+      0,
+      0,
+      76,
+      66
+    ],
+    "contextBBox": [
+      0,
+      0,
+      100,
+      66
+    ],
+    "v88MissingOutside": 1899,
+    "innerCardOffsetCorrection": -10,
+    "notes": "Color samples and card silhouette motivate shift; not semantic segmentation."
+  },
+  "policy": "Preserve all 12 accepted desktop frames where applicable (desktop six exact RGB; chain mobile changes limited to chain bounds), all 51 frozen ROI, six applicable V85 header in chain mode; all 12 V85 Header and 3 mobile metrics for combined context/copy. Chain metrics separately protected vs V88. No absolute parity claims."
+}

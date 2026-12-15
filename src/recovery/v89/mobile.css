@@ -1,0 +1,14 @@
+/* Document-space chain position: 377 - (-1046) = 1423. */
+.v89-chain-position{position:absolute;left:24px;right:24px;top:1423px}
+.v89-chain .v87-chain-art{background:linear-gradient(#edf1f5,#e6f2e9)}
+.v89-chain .v87-chain-art span{margin-right:-30px}
+.v89-chain .v87-chain-art span:nth-last-child(2){margin-right:12px}
+/* New evidence: left card edge x84 vs candidate x94, right x314 vs x324.
+   Shift inner card, preserve outer box. Match sampled background gradient endpoints. */
+.v89-context .v87-card-art{background:linear-gradient(165deg,#f5e8ea,#fbd5d6)}
+.v89-context .v87-card-art div{left:59px;top:119px;background:linear-gradient(102deg,#add3b3 0%,#e7bfbf 64%,#e8b6ba 100%)}
+.v89-context .v87-benefits h3{letter-spacing:-.95px}
+.v89-context .v87-benefits p{max-width:none;letter-spacing:-.12px;position:relative;top:2px}
+/* First-line DOM and position unchanged; only second-line tone/spacing adjusted
+   based on the archived visible second line. No content deletion. */
+.v89-copy .v84-intro p span{letter-spacing:0; background-image:linear-gradient(90deg,#606060 0%,#f8f8f8 82%)}

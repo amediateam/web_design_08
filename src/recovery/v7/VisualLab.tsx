@@ -16,6 +16,9 @@ import {ContextBenefits} from '../v87/ContextBenefits'
 import '../v87/context.css'
 import {integrationMode,integrationFlags} from '../v88/integration'
 import '../v88/integration.css'
+import {isolationV89,profileV89} from '../v89/profile'
+import {ChainMedia,MeasuredBenefits} from '../v89/Components'
+import '../v89/mobile.css'
 // A bounded interpolation between observed endpoints, not reconstructed source animation.
 export const benefitsShift=(scroll:number,mobile:boolean)=>{const [a,b]=mobile?[7051,10576]:[12878,17170];return -24*Math.max(0,Math.min(1,(scroll-a)/(b-a)))}
 const size=()=>({width:window.innerWidth,height:window.innerHeight})
@@ -28,11 +31,13 @@ export default function VisualLab(){
  const content=mode==='control'&&isolation==='control'?contentMode(window.location.search):'control'
  const semantic=content==='control'&&mode==='control'&&isolation==='control'?semanticMode(window.location.search):'control'
  const integration=semantic==='control'&&content==='control'&&mode==='control'&&isolation==='control'?integrationMode(window.location.search):'control'
- const flags=integrationFlags(integration,exact,mobile)
+ const trial=integration==='control'&&semantic==='control'&&content==='control'&&mode==='control'&&isolation==='control'?isolationV89(window.location.search):'control'
+ const isolated=profileV89(trial,exact,mobile)
+ const flags=integrationFlags(isolated.integration??integration,exact,mobile)
  const semanticTech=semantic==='join'||semantic==='join-white'||flags.join
  const semanticMobile=semantic==='mobile-colors'||semantic==='mobile-copy'||flags.story
  const d=p.sections,y=(n:number)=>n*sy,rect=(r:{x:number;y:number;w:number;h:number})=>({left:r.x*sx,top:y(r.y),width:r.w*sx,height:y(r.h)})
- return <main className={'v7-layout '+(mobile?'v7-mobile':'v7-desktop')+(semantic==='control'?'':' v85-'+semantic)+(flags.join?' v88-join':'')+(flags.story?' v85-mobile-copy':'')+(flags.context?' v88-context':'')} style={{height:y(p.scrollHeight),background:TOKENS.background,color:TOKENS.ink}} data-profile={exact?'measured':'extrapolated'}>
+ return <main className={'v7-layout '+(mobile?'v7-mobile':'v7-desktop')+(semantic==='control'?'':' v85-'+semantic)+(flags.join?' v88-join':'')+(flags.story?' v85-mobile-copy':'')+(flags.context||isolated.context?' v88-context':'')+(isolated.chain?' v89-chain':'')+(isolated.context?' v89-context':'')+(isolated.copy?' v89-copy':'')} style={{height:y(p.scrollHeight),background:TOKENS.background,color:TOKENS.ink}} data-profile={exact?'measured':'extrapolated'}>
  {mode==='header'?<HeaderExperiment scroll={scroll} mobile={mobile}/>:<header className="v7-header">{content==='tech-mark'||semanticTech?<OpticalMark/>:<IsolationWordmark mode={isolation}/>}{semanticTech?<SemanticJoin scroll={scroll/sy} mobile={mobile}/>:<button type="button" onClick={()=>setWire(!wire)}>{wire?'Stop fixture':'Motion fixture'}</button>}</header>}
  <div className="v7-hero-stage" style={{height:y(p.heroRelease+p.height)}}>
   <section id="hero-story" className="v7-hero" style={{height:viewport.height}}>
@@ -52,7 +57,7 @@ export default function VisualLab(){
    <canvas width={p.canvases[i+1].width} height={p.canvases[i+1].height} className="v7-reveal-canvas" style={mobile?{display:"none"}:{position:'absolute',left:pose.x*sx,top:y(pose.documentY-r.y),width:p.canvases[i+1].w*sx,height:y(p.canvases[i+1].h)}} aria-label="Unrecovered reveal canvas"/>
   </div>
  })}
- <section id="why" className="v7-region" style={rect(d.why)}><h2>Benefits</h2><p>Content and media not recovered.</p>{(flags.context||mobile&&semantic==='join'&&new URLSearchParams(window.location.search).get('context')==='benefits')&&<ContextBenefits/>}</section>
+ <section id="why" className="v7-region" style={rect(d.why)}><h2>Benefits</h2><p>Content and media not recovered.</p>{(flags.context||mobile&&semantic==='join'&&new URLSearchParams(window.location.search).get('context')==='benefits')&&<ContextBenefits/>}{isolated.chain&&<div className="v89-chain-position"><ChainMedia/></div>}{isolated.context&&<MeasuredBenefits/>}</section>
  {/* Absolute document-space canvas: avoids the padded, clipped section containing-block discrepancy. No media pixels. */}
  <canvas aria-label="Unrecovered benefits canvas" width={p.canvases[3].width} height={p.canvases[3].height} style={{position:'absolute',pointerEvents:'none',left:p.canvases[3].x*sx,top:y(p.canvases[3].y)+y(benefitsShift(scroll/sy,mobile)),width:p.canvases[3].w*sx,height:y(p.canvases[3].h)}}/>
  {/* Desktop terminal checkpoint requires a 1179px containment extension. This is a fitted model, not original motion. */}
