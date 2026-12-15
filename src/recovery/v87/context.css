@@ -1,0 +1,10 @@
+/* Sampled document-space layout, independent approximation; no frame-specific hiding. */
+.v87-benefits{position:absolute;left:24px;right:24px;top:690px;text-align:left;color:#0a0a0a}
+.v87-benefits article{margin:0 0 88px}
+.v87-benefits h3{font:700 23px/28px Arial,sans-serif;letter-spacing:-.4px;margin:20px 0 8px}
+.v87-benefits p{font:400 16px/22px Arial,sans-serif;margin:0;max-width:320px;color:#252525}
+.v87-card-art,.v87-chain-art{height:342px;border-radius:11px;overflow:hidden;position:relative}
+.v87-card-art{background:linear-gradient(120deg,#f5e6e6,#f9d4d6)}
+.v87-card-art div{position:absolute;width:228px;height:145px;left:60px;top:130px;border-radius:10px;transform:rotate(10deg);background:linear-gradient(115deg,#b5d1af,#e9afb9)}
+.v87-chain-art{background:linear-gradient(#ebeff3,#e2f1e6);display:flex;align-items:center;padding-left:48px}
+.v87-chain-art span{display:grid;place-items:center;width:54px;height:54px;border-radius:50%;color:white;font-size:30px;font-weight:bold;flex:none;margin-right:-22px}

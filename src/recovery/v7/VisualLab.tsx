@@ -12,6 +12,8 @@ import {contentMode,TechCards,MobileStory,OpticalMark} from '../v84/Content'
 import '../v84/content.css'
 import {semanticMode,SemanticJoin} from '../v85/Semantic'
 import '../v85/semantic.css'
+import {ContextBenefits} from '../v87/ContextBenefits'
+import '../v87/context.css'
 // A bounded interpolation between observed endpoints, not reconstructed source animation.
 export const benefitsShift=(scroll:number,mobile:boolean)=>{const [a,b]=mobile?[7051,10576]:[12878,17170];return -24*Math.max(0,Math.min(1,(scroll-a)/(b-a)))}
 const size=()=>({width:window.innerWidth,height:window.innerHeight})
@@ -46,7 +48,7 @@ export default function VisualLab(){
    <canvas width={p.canvases[i+1].width} height={p.canvases[i+1].height} className="v7-reveal-canvas" style={mobile?{display:"none"}:{position:'absolute',left:pose.x*sx,top:y(pose.documentY-r.y),width:p.canvases[i+1].w*sx,height:y(p.canvases[i+1].h)}} aria-label="Unrecovered reveal canvas"/>
   </div>
  })}
- <section id="why" className="v7-region" style={rect(d.why)}><h2>Benefits</h2><p>Content and media not recovered.</p></section>
+ <section id="why" className="v7-region" style={rect(d.why)}><h2>Benefits</h2><p>Content and media not recovered.</p>{mobile&&semantic==='join'&&new URLSearchParams(window.location.search).get('context')==='benefits'&&<ContextBenefits/>}</section>
  {/* Absolute document-space canvas: avoids the padded, clipped section containing-block discrepancy. No media pixels. */}
  <canvas aria-label="Unrecovered benefits canvas" width={p.canvases[3].width} height={p.canvases[3].height} style={{position:'absolute',pointerEvents:'none',left:p.canvases[3].x*sx,top:y(p.canvases[3].y)+y(benefitsShift(scroll/sy,mobile)),width:p.canvases[3].w*sx,height:y(p.canvases[3].h)}}/>
  {/* Desktop terminal checkpoint requires a 1179px containment extension. This is a fitted model, not original motion. */}

@@ -1,7 +1,5 @@
 name: TARA V8 glyph rasterization and final isolation
 on:
-  push:
-    branches: [recovery/production-audit]
   workflow_dispatch:
 permissions:
   contents: read
