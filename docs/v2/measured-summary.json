@@ -1,0 +1,55 @@
+{
+  "run": 49488670750,
+  "artifact": 16854553097,
+  "codeCommit": "f3226c6b024a17346e4726c6b323e611d52907ce",
+  "records": 8,
+  "http200": 8,
+  "shaMatches": 8,
+  "parsed": 8,
+  "domElements": {
+    "home": 309,
+    "legal": 65
+  },
+  "home": {
+    "sections": 7,
+    "canvas": 4,
+    "svg": 9,
+    "images": 38,
+    "videos": 2,
+    "forms": 2,
+    "scripts": 14,
+    "executableInline": 7
+  },
+  "legal": {
+    "sections": 2,
+    "svg": 9,
+    "links": 10,
+    "scripts": 0
+  },
+  "js": {
+    "parsedScripts": 9,
+    "functions": 340,
+    "namedFunctionRecords": 150,
+    "bytes": 232778,
+    "syntaxDiagnostics": 0,
+    "trackedCallOccurrences": 423
+  },
+  "css": {
+    "sources": 4,
+    "rules": 316,
+    "declarations": 1050,
+    "selectorRecords": 289,
+    "mediaRecords": 11,
+    "uniqueMediaQueries": 9,
+    "keyframes": 1,
+    "uniqueCustomPropertyNames": 18,
+    "parseErrors": 0
+  },
+  "sitemap": {
+    "locations": 19,
+    "verifiedHttpRoutes": 2
+  },
+  "sameOriginSceneModule": "/phone-scene/scene-core.js",
+  "sourceMapStatus": "HOLD",
+  "networkStopped": null
+}

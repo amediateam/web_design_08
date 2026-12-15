@@ -1,1 +1,3 @@
-export default function FeatureGrid({title,items}:{title:string;items:readonly string[]}){return <section className="shell section"><h2>{title}</h2><div className="grid">{items.map(item=><article key={item}><h3>{item}</h3></article>)}</div></section>}
+type Props={id:'why'|'how';title:string;items:readonly string[]}
+// Native scrolling is a local accessible fallback, not a reproduction of the drag timeline.
+export default function FeatureGrid({id,title,items}:Props){return <section id={id} className={'shell section '+id}><h2 className="why-title">{title}</h2><div className={id==='how'?'grid how-scroll':'grid why-grid'} aria-label={id==='how'?'Technical concepts':undefined} tabIndex={id==='how'?0:undefined}>{items.map(item=>id==='how'?<article className="how-card" key={item}><h3>{item}</h3></article>:<div className="why-block" key={item}><h3>{item}</h3></div>)}</div></section>}

@@ -10,7 +10,8 @@
     "typecheck": "tsc --noEmit",
     "test": "node --test tests/*.test.mjs",
     "audit:v2": "node scripts/v2/run.mjs",
-    "test:v2": "node --test tests/v2/*.test.mjs"
+    "test:v2": "node --test tests/v2/*.test.mjs",
+    "test:browser": "playwright test"
   },
   "dependencies": {
     "react": "^19.1.1",
@@ -24,7 +25,8 @@
     "typescript": "~5.9.2",
     "vite": "^7.2.2",
     "parse5": "^7.3.0",
-    "postcss": "^8.5.6"
+    "postcss": "^8.5.6",
+    "@playwright/test": "^1.56.1"
   },
   "engines": {
     "node": ">=22.12.0"

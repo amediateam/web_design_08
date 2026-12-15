@@ -1,2 +1,3 @@
 type Props={id:string;label:string;title:string;description:string;items:readonly string[]}
-export default function AccountSection({id,label,title,description,items}:Props){return <section id={id} className="shell account"><p className="eyebrow">{label}</p><h2>{title}</h2><p>{description}</p><div className="grid">{items.map(item=><article key={item}><div className="placeholder" aria-hidden="true"/><h3>{item}</h3></article>)}</div></section>}
+// V2: hold/spend section IDs and three phone presentations in each. Visual assets and engine HOLD.
+export default function AccountSection({id,label,title,description,items}:Props){return <section id={id} className="shell account reveal-block"><p className="eyebrow">{label}</p><h2 className="hold-title">{title}</h2><p>{description}</p><div className="grid">{items.map(item=><div key={item} className="account-item"><div className="placeholder mask-phone" aria-hidden="true"/><h3>{item}</h3></div>)}</div></section>}

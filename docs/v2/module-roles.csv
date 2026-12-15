@@ -1,0 +1,14 @@
+role,source,observed_symbols,target_candidate,status
+loader,/#script1,paint;release;fadeOut;noStory,LoaderLifecycle,HOLD
+turnstile bootstrap,/#script7,taraTurnstileReady,TurnstileAdapter,HOLD_DISABLED
+scroll sync,/#script9,sync,ScrollSync,HOLD
+forms keyboard and scroll,/#script10,formOf;kbOn;kbOff;getTurnstileToken;showError,WaitlistController,HOLD_DISABLED
+3D scene and hero,/#script11,restBounds;reframe;applyPoses;tick;buildScrollStory,HeroScene,HOLD
+reveal sections,/#script11,buildRevealBlock;repaintScrollPose;syncCopyLanes,AccountReveal,HOLD
+phone screen and clips,/#script11,paintClipFrame;playClip;tapScreen;showScreen,PhoneScreenEngine,HOLD
+card and pointer motion,/#script11,addPokeTarget;flipCard;spring;updatePoke,CardScene,HOLD
+drag gestures,/#script12,tiltIdle;resetTilt;endDrag;frame,HorizontalDrag,HOLD
+scroll restoration,/#script13,chapters;currentChapter;restore;gate,ScrollRestore,HOLD
+cookie consent,/cookie-consent.js,getConsent;setConsent;makeButton;close,CookieConsent,HOLD
+analytics,/analytics.js,addSink;drain;initGA;startGAIfConsented,AnalyticsAdapter,HOLD_DISABLED
+imported scene core,/phone-scene/scene-core.js,UNKNOWN,SceneCore,REFERENCE_ONLY
