@@ -1,0 +1,44 @@
+name: TARA V7 visual baseline and V6 preservation
+on:
+  push:
+    branches: [recovery/production-audit]
+    paths: ['.github/workflows/recovery-v7-visual.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  evidence:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/download-artifact@v4
+        with:
+          name: tara-v6-runtime-evidence
+          run-id: 49496699293
+          github-token: ${{ github.token }}
+          path: preserved-v6
+      - name: Verify and export complete historical evidence
+        run: |
+          echo '3b63b7a864affe5bba5df49f671b1d247d8b3f6ebd889711ca2fe7ba85ee039b  preserved-v6/v6.json' | sha256sum -c -
+          node -e 'const s=require("fs").readFileSync("preserved-v6/v6.json","utf8");for(let i=0;i<s.length;i+=2000)console.log("V6_PRESERVE "+i+" "+JSON.stringify(s.slice(i,i+2000)))'
+      - run: npm ci --no-audit --no-fund
+      - run: node --test tests/v7/*.test.mjs
+      - run: npm run build
+      - run: npx playwright install chromium
+      - run: |
+          npm run preview -- --port 4173 --strictPort > /tmp/preview.log 2>&1 &
+          for i in $(seq 1 20); do curl -fsS http://127.0.0.1:4173/ > /dev/null && break; sleep 1; done
+          node scripts/v7/visual.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: tara-v7-visual-evidence
+          path: |
+            recovery-output/v7/
+            preserved-v6/v6.json
+          retention-days: 14
