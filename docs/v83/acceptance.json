@@ -1,0 +1,884 @@
+{
+  "run": 49531726385,
+  "job": 152497521768,
+  "codeCommit": "70b6d87157fcd9cfba39feea600912dffdb3a292",
+  "conclusion": "success",
+  "tests": {
+    "node": 48,
+    "python": 4,
+    "browser": 16,
+    "total": 68
+  },
+  "buildSeconds": 1.98,
+  "browserSeconds": 8.1,
+  "artifact": 16874805511,
+  "archiveSHA256": "b1fcb89353aea4ae44150f6473d7ee7ff3922a47999e7d156952418d7d75ec0b",
+  "optical": {
+    "sha256": "2f41b32adfafc9edd86a4b0074bfe6f90923ed97ccd9a753409c202033801847",
+    "summary": {
+      "screenshots": 58,
+      "regionalComparisons": 153,
+      "semanticComponentsAccepted": 0
+    },
+    "historic": 120,
+    "foreground": [
+      {
+        "label": "desktop",
+        "frame": 0,
+        "split": "calibration",
+        "reference": 572,
+        "candidate": 572,
+        "intersection": 572,
+        "recall": 1,
+        "precision": 1,
+        "iou": 1,
+        "referenceBBox": [
+          30,
+          22,
+          92,
+          43
+        ],
+        "candidateBBox": [
+          30,
+          22,
+          92,
+          43
+        ],
+        "extraDark": 0
+      },
+      {
+        "label": "desktop",
+        "frame": 1,
+        "split": "calibration",
+        "reference": 572,
+        "candidate": 572,
+        "intersection": 572,
+        "recall": 1,
+        "precision": 1,
+        "iou": 1,
+        "referenceBBox": [
+          30,
+          22,
+          92,
+          43
+        ],
+        "candidateBBox": [
+          30,
+          22,
+          92,
+          43
+        ],
+        "extraDark": 0
+      },
+      {
+        "label": "desktop",
+        "frame": 2,
+        "split": "calibration",
+        "reference": 572,
+        "candidate": 574,
+        "intersection": 572,
+        "recall": 1,
+        "precision": 0.9965156794425087,
+        "iou": 0.9965156794425087,
+        "referenceBBox": [
+          30,
+          22,
+          92,
+          43
+        ],
+        "candidateBBox": [
+          30,
+          22,
+          92,
+          43
+        ],
+        "extraDark": 2
+      },
+      {
+        "label": "desktop",
+        "frame": 3,
+        "split": "holdout",
+        "reference": 572,
+        "candidate": 572,
+        "intersection": 572,
+        "recall": 1,
+        "precision": 1,
+        "iou": 1,
+        "referenceBBox": [
+          30,
+          22,
+          92,
+          43
+        ],
+        "candidateBBox": [
+          30,
+          22,
+          92,
+          43
+        ],
+        "extraDark": 0
+      },
+      {
+        "label": "desktop",
+        "frame": 4,
+        "split": "holdout",
+        "reference": 572,
+        "candidate": 572,
+        "intersection": 572,
+        "recall": 1,
+        "precision": 1,
+        "iou": 1,
+        "referenceBBox": [
+          30,
+          22,
+          92,
+          43
+        ],
+        "candidateBBox": [
+          30,
+          22,
+          92,
+          43
+        ],
+        "extraDark": 0
+      },
+      {
+        "label": "desktop",
+        "frame": 5,
+        "split": "holdout",
+        "reference": 572,
+        "candidate": 582,
+        "intersection": 572,
+        "recall": 1,
+        "precision": 0.9828178694158075,
+        "iou": 0.9828178694158075,
+        "referenceBBox": [
+          30,
+          22,
+          92,
+          43
+        ],
+        "candidateBBox": [
+          30,
+          22,
+          92,
+          43
+        ],
+        "extraDark": 10
+      },
+      {
+        "label": "mobile",
+        "frame": 0,
+        "split": "calibration",
+        "reference": 572,
+        "candidate": 572,
+        "intersection": 572,
+        "recall": 1,
+        "precision": 1,
+        "iou": 1,
+        "referenceBBox": [
+          16,
+          22,
+          78,
+          43
+        ],
+        "candidateBBox": [
+          16,
+          22,
+          78,
+          43
+        ],
+        "extraDark": 0
+      },
+      {
+        "label": "mobile",
+        "frame": 1,
+        "split": "calibration",
+        "reference": 572,
+        "candidate": 572,
+        "intersection": 572,
+        "recall": 1,
+        "precision": 1,
+        "iou": 1,
+        "referenceBBox": [
+          16,
+          22,
+          78,
+          43
+        ],
+        "candidateBBox": [
+          16,
+          22,
+          78,
+          43
+        ],
+        "extraDark": 0
+      },
+      {
+        "label": "mobile",
+        "frame": 2,
+        "split": "calibration",
+        "reference": 572,
+        "candidate": 574,
+        "intersection": 572,
+        "recall": 1,
+        "precision": 0.9965156794425087,
+        "iou": 0.9965156794425087,
+        "referenceBBox": [
+          16,
+          22,
+          78,
+          43
+        ],
+        "candidateBBox": [
+          16,
+          22,
+          78,
+          43
+        ],
+        "extraDark": 2
+      },
+      {
+        "label": "mobile",
+        "frame": 3,
+        "split": "holdout",
+        "reference": 572,
+        "candidate": 572,
+        "intersection": 572,
+        "recall": 1,
+        "precision": 1,
+        "iou": 1,
+        "referenceBBox": [
+          16,
+          22,
+          78,
+          43
+        ],
+        "candidateBBox": [
+          16,
+          22,
+          78,
+          43
+        ],
+        "extraDark": 0
+      },
+      {
+        "label": "mobile",
+        "frame": 4,
+        "split": "holdout",
+        "reference": 572,
+        "candidate": 572,
+        "intersection": 572,
+        "recall": 1,
+        "precision": 1,
+        "iou": 1,
+        "referenceBBox": [
+          16,
+          22,
+          78,
+          43
+        ],
+        "candidateBBox": [
+          16,
+          22,
+          78,
+          43
+        ],
+        "extraDark": 0
+      },
+      {
+        "label": "mobile",
+        "frame": 5,
+        "split": "holdout",
+        "reference": 572,
+        "candidate": 572,
+        "intersection": 572,
+        "recall": 1,
+        "precision": 1,
+        "iou": 1,
+        "referenceBBox": [
+          16,
+          22,
+          78,
+          43
+        ],
+        "candidateBBox": [
+          16,
+          22,
+          78,
+          43
+        ],
+        "extraDark": 0
+      }
+    ],
+    "oldMetrics": [
+      {
+        "label": "desktop",
+        "mode": "mark-natural",
+        "reference": 572,
+        "candidate": 459,
+        "intersection": 275,
+        "recall": 0.4807692307692308,
+        "precision": 0.599128540305011,
+        "iou": 0.3637566137566138,
+        "referenceBBox": [
+          30,
+          22,
+          92,
+          43
+        ],
+        "candidateBBox": [
+          31,
+          23,
+          86,
+          43
+        ]
+      },
+      {
+        "label": "desktop",
+        "mode": "mark-wide",
+        "reference": 572,
+        "candidate": 507,
+        "intersection": 393,
+        "recall": 0.6870629370629371,
+        "precision": 0.7751479289940828,
+        "iou": 0.5728862973760933,
+        "referenceBBox": [
+          30,
+          22,
+          92,
+          43
+        ],
+        "candidateBBox": [
+          32,
+          23,
+          93,
+          43
+        ]
+      },
+      {
+        "label": "mobile",
+        "mode": "mark-natural",
+        "reference": 572,
+        "candidate": 443,
+        "intersection": 270,
+        "recall": 0.47202797202797203,
+        "precision": 0.6094808126410836,
+        "iou": 0.3624161073825503,
+        "referenceBBox": [
+          16,
+          22,
+          78,
+          43
+        ],
+        "candidateBBox": [
+          17,
+          23,
+          72,
+          43
+        ]
+      },
+      {
+        "label": "mobile",
+        "mode": "mark-wide",
+        "reference": 572,
+        "candidate": 507,
+        "intersection": 429,
+        "recall": 0.75,
+        "precision": 0.8461538461538461,
+        "iou": 0.66,
+        "referenceBBox": [
+          16,
+          22,
+          78,
+          43
+        ],
+        "candidateBBox": [
+          17,
+          23,
+          78,
+          43
+        ]
+      }
+    ],
+    "archivedCTA": [
+      {
+        "label": "desktop",
+        "count": 518,
+        "bbox": [
+          1255,
+          28,
+          1339,
+          37
+        ]
+      },
+      {
+        "label": "mobile",
+        "count": 503,
+        "bbox": [
+          282,
+          28,
+          355,
+          37
+        ]
+      }
+    ],
+    "titleRows": [
+      {
+        "start": 23,
+        "end": 76,
+        "count": 5668,
+        "bbox": [
+          39,
+          23,
+          314,
+          76
+        ]
+      },
+      {
+        "start": 77,
+        "end": 130,
+        "count": 5092,
+        "bbox": [
+          44,
+          77,
+          307,
+          130
+        ]
+      }
+    ],
+    "composition": [
+      {
+        "label": "desktop",
+        "id": "link-transform",
+        "count": 518,
+        "bbox": [
+          1255,
+          28,
+          1339,
+          37
+        ],
+        "buttonGeometrySame": true
+      },
+      {
+        "label": "desktop",
+        "id": "paint-contained",
+        "count": 518,
+        "bbox": [
+          1255,
+          28,
+          1339,
+          37
+        ],
+        "buttonGeometrySame": true
+      },
+      {
+        "label": "desktop",
+        "id": "header-isolation",
+        "count": 518,
+        "bbox": [
+          1255,
+          28,
+          1339,
+          37
+        ],
+        "buttonGeometrySame": true
+      },
+      {
+        "label": "desktop",
+        "id": "button-layer",
+        "count": 518,
+        "bbox": [
+          1255,
+          28,
+          1339,
+          37
+        ],
+        "buttonGeometrySame": true
+      },
+      {
+        "label": "mobile",
+        "id": "link-transform",
+        "count": 503,
+        "bbox": [
+          282,
+          28,
+          355,
+          37
+        ],
+        "buttonGeometrySame": true
+      },
+      {
+        "label": "mobile",
+        "id": "paint-contained",
+        "count": 503,
+        "bbox": [
+          282,
+          28,
+          355,
+          37
+        ],
+        "buttonGeometrySame": true
+      },
+      {
+        "label": "mobile",
+        "id": "header-isolation",
+        "count": 503,
+        "bbox": [
+          282,
+          28,
+          355,
+          37
+        ],
+        "buttonGeometrySame": true
+      },
+      {
+        "label": "mobile",
+        "id": "button-layer",
+        "count": 503,
+        "bbox": [
+          282,
+          28,
+          355,
+          37
+        ],
+        "buttonGeometrySame": true
+      }
+    ],
+    "spill": [
+      {
+        "frame": "mobile-0",
+        "count": 15803,
+        "outside": 18,
+        "spill": [
+          [
+            83,
+            367
+          ],
+          [
+            84,
+            367
+          ],
+          [
+            85,
+            367
+          ],
+          [
+            86,
+            367
+          ],
+          [
+            87,
+            367
+          ],
+          [
+            88,
+            367
+          ],
+          [
+            89,
+            367
+          ],
+          [
+            90,
+            367
+          ],
+          [
+            244,
+            367
+          ],
+          [
+            245,
+            367
+          ],
+          [
+            246,
+            367
+          ],
+          [
+            247,
+            367
+          ],
+          [
+            248,
+            367
+          ],
+          [
+            249,
+            367
+          ],
+          [
+            250,
+            367
+          ],
+          [
+            251,
+            367
+          ],
+          [
+            252,
+            367
+          ],
+          [
+            253,
+            367
+          ]
+        ]
+      }
+    ],
+    "selections": {
+      "mark": {
+        "preset": {
+          "id": "arial-track",
+          "font": "Arial",
+          "size": 30,
+          "weight": 800,
+          "tracking": 0.25
+        },
+        "score": 0.6656153815929065
+      },
+      "title": {
+        "preset": {
+          "id": "dejavu-ink",
+          "font": "DejaVu Sans",
+          "size": 54,
+          "weight": 700,
+          "tracking": -1.1,
+          "shift": -7
+        },
+        "score": 0.46199004235713753
+      }
+    },
+    "reports": [
+      {
+        "mode": "control",
+        "summary": {
+          "regressions": 0,
+          "improved": 0,
+          "boundaryFailures": 0,
+          "pixelProxyPass": 0
+        },
+        "decision": "PASS_CONTROL",
+        "regressions": [],
+        "boundaryFailures": []
+      },
+      {
+        "mode": "mark",
+        "summary": {
+          "regressions": 1,
+          "improved": 11,
+          "boundaryFailures": 0,
+          "pixelProxyPass": 0
+        },
+        "decision": "REJECT",
+        "regressions": [
+          {
+            "id": "desktop-5-header",
+            "metrics": [
+              "bboxError"
+            ]
+          }
+        ],
+        "boundaryFailures": []
+      },
+      {
+        "mode": "title",
+        "summary": {
+          "regressions": 2,
+          "improved": 1,
+          "boundaryFailures": 2,
+          "pixelProxyPass": 0
+        },
+        "decision": "REJECT",
+        "regressions": [
+          {
+            "id": "mobile-0-hero-cta",
+            "metrics": [
+              "bboxError",
+              "fg.recall",
+              "edge.recall"
+            ]
+          },
+          {
+            "id": "mobile-1-intro-icons",
+            "metrics": [
+              "changedPixelFraction",
+              "fg.recall",
+              "fg.precision",
+              "edge.recall",
+              "edge.precision"
+            ]
+          }
+        ],
+        "boundaryFailures": [
+          {
+            "frame": "mobile-0",
+            "changed": 18419,
+            "outside": 18,
+            "geometryErrors": [],
+            "frozenRGB": null
+          },
+          {
+            "frame": "mobile-1",
+            "changed": 18419,
+            "outside": 18,
+            "geometryErrors": [],
+            "frozenRGB": null
+          }
+        ]
+      }
+    ]
+  },
+  "geometry": {
+    "summary": {
+      "frames": 12,
+      "geometryChecks": 192,
+      "protectedChecks": 168,
+      "protectedFailures": 0,
+      "unprotectedFailures": 0,
+      "intermediateLocalChecks": 6,
+      "intermediateFailures": 0
+    },
+    "failures": [],
+    "intermediate": [
+      {
+        "viewport": [
+          320,
+          640
+        ],
+        "profile": "extrapolated",
+        "canvasCount": 4,
+        "overflow": 0,
+        "pass": true
+      },
+      {
+        "viewport": [
+          768,
+          1024
+        ],
+        "profile": "extrapolated",
+        "canvasCount": 4,
+        "overflow": 0,
+        "pass": true
+      },
+      {
+        "viewport": [
+          860,
+          800
+        ],
+        "profile": "extrapolated",
+        "canvasCount": 4,
+        "overflow": 0,
+        "pass": true
+      },
+      {
+        "viewport": [
+          861,
+          800
+        ],
+        "profile": "extrapolated",
+        "canvasCount": 4,
+        "overflow": 0,
+        "pass": true
+      },
+      {
+        "viewport": [
+          1024,
+          768
+        ],
+        "profile": "extrapolated",
+        "canvasCount": 4,
+        "overflow": 0,
+        "pass": true
+      },
+      {
+        "viewport": [
+          1280,
+          720
+        ],
+        "profile": "extrapolated",
+        "canvasCount": 4,
+        "overflow": 0,
+        "pass": true
+      }
+    ]
+  },
+  "independentAudit": {
+    "verifiedHistoricalPNG": 120,
+    "verifiedNewPNG": 58,
+    "verifiedExactRGBCounters": 44,
+    "exactRGBCounterMismatches": 0,
+    "thresholdSensitivity": [
+      {
+        "maxRGBExclusive": 40,
+        "count": 534,
+        "holdoutMinRecall": 1
+      },
+      {
+        "maxRGBExclusive": 60,
+        "count": 555,
+        "holdoutMinRecall": 0.9927927927927928
+      },
+      {
+        "maxRGBExclusive": 80,
+        "count": 572,
+        "holdoutMinRecall": 1
+      },
+      {
+        "maxRGBExclusive": 100,
+        "count": 587,
+        "holdoutMinRecall": 0.9982964224872232
+      },
+      {
+        "maxRGBExclusive": 120,
+        "count": 599,
+        "holdoutMinRecall": 0.998330550918197
+      }
+    ],
+    "notes": "Both desktop and mobile have the same calibration counts and minimum holdout recall. Independent Pillow/NumPy PNG decode, SHA256, exact RGB mismatch count. The stable ink mask is not semantic alpha segmentation.",
+    "newMark": {
+      "all12HeaderROIMeanSSIM": 0.9337716585972222,
+      "desktop0Recall": 0.7045454545454546,
+      "mobile0Recall": 0.7325174825174825,
+      "remainingMixedROI": "desktop-5-header",
+      "remainingBBoxError": 63,
+      "remainingSSIM": 0.7836816090096801
+    },
+    "newTitle": {
+      "mobile0SSIM": 0.5855821013212553,
+      "bboxError": 5,
+      "foregroundRecall": 0.631771298627467
+    },
+    "historicalTitleSpill": {
+      "y": 367,
+      "xRangesInclusive": [
+        [
+          83,
+          90
+        ],
+        [
+          244,
+          253
+        ]
+      ],
+      "count": 18,
+      "controlTitleRect": [
+        24,
+        202.53125,
+        342,
+        162
+      ],
+      "candidateInkRect": [
+        24,
+        202.53125,
+        342,
+        108
+      ],
+      "status": "OBSERVED_CONTROL_INK_OVERFLOW_NOT_RELAXED"
+    }
+  },
+  "decision": "KEEP_CONTROL_REJECT_MARK_AND_TITLE",
+  "semanticComponentsAccepted": 0,
+  "fullVisualAcceptance": "NOT_ACCEPTED",
+  "deployment": "NOT_RUN"
+}

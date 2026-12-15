@@ -1,0 +1,74 @@
+{
+  "verifiedHistoricalPNG": 120,
+  "verifiedNewPNG": 58,
+  "verifiedExactRGBCounters": 44,
+  "exactRGBCounterMismatches": 0,
+  "thresholdSensitivity": [
+    {
+      "maxRGBExclusive": 40,
+      "count": 534,
+      "holdoutMinRecall": 1
+    },
+    {
+      "maxRGBExclusive": 60,
+      "count": 555,
+      "holdoutMinRecall": 0.9927927927927928
+    },
+    {
+      "maxRGBExclusive": 80,
+      "count": 572,
+      "holdoutMinRecall": 1
+    },
+    {
+      "maxRGBExclusive": 100,
+      "count": 587,
+      "holdoutMinRecall": 0.9982964224872232
+    },
+    {
+      "maxRGBExclusive": 120,
+      "count": 599,
+      "holdoutMinRecall": 0.998330550918197
+    }
+  ],
+  "notes": "Both desktop and mobile have the same calibration counts and minimum holdout recall. Independent Pillow/NumPy PNG decode, SHA256, exact RGB mismatch count. The stable ink mask is not semantic alpha segmentation.",
+  "newMark": {
+    "all12HeaderROIMeanSSIM": 0.9337716585972222,
+    "desktop0Recall": 0.7045454545454546,
+    "mobile0Recall": 0.7325174825174825,
+    "remainingMixedROI": "desktop-5-header",
+    "remainingBBoxError": 63,
+    "remainingSSIM": 0.7836816090096801
+  },
+  "newTitle": {
+    "mobile0SSIM": 0.5855821013212553,
+    "bboxError": 5,
+    "foregroundRecall": 0.631771298627467
+  },
+  "historicalTitleSpill": {
+    "y": 367,
+    "xRangesInclusive": [
+      [
+        83,
+        90
+      ],
+      [
+        244,
+        253
+      ]
+    ],
+    "count": 18,
+    "controlTitleRect": [
+      24,
+      202.53125,
+      342,
+      162
+    ],
+    "candidateInkRect": [
+      24,
+      202.53125,
+      342,
+      108
+    ],
+    "status": "OBSERVED_CONTROL_INK_OVERFLOW_NOT_RELAXED"
+  }
+}

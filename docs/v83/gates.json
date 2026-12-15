@@ -1,0 +1,20 @@
+{
+  "historicalEvidence": "PASS_120_PNG",
+  "newScreenshotIntegrity": "PASS_58_PNG",
+  "independentRGBCounters": "PASS_44",
+  "stableInk": "PASS_SAMPLED_6_HOLDOUT",
+  "semanticAlphaSegmentation": "HOLD",
+  "compositingReproduction": "PASS_8_DIAGNOSTIC_OBSERVATIONS",
+  "compositingCause": "HOLD_NO_MITIGATION_FOUND",
+  "historicalTitleSpill": "OBSERVED_18_CONTROL_INK",
+  "fontMatching": "PARTIAL_FALLBACK_CALIBRATION_ONLY",
+  "controlFrozenRGB": "PASS_12_OF_12",
+  "controlROI": "PASS_51_OF_51",
+  "geometry": "PASS_192_OF_192",
+  "protectedGeometry": "PASS_168_OF_168",
+  "mark": "REJECT_1_MIXED_ROI_0_BOUNDARY_FAILURES",
+  "title": "REJECT_2_ROI_2_BOUNDARY_FAILURES",
+  "absoluteParity": "NOT_ACCEPTED_50_FAIL_1_HOLD",
+  "continuousMotion": "HOLD",
+  "deployment": "NOT_RUN"
+}
