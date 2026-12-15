@@ -1,0 +1,38 @@
+{
+  "baseline": "d71d2ddf3657e17b4ef81caa9109266465558076",
+  "artifact": 16888600898,
+  "reportSHA256": "47e5f497c03c4bb091d64871264b59ca280819fb9bd1376cb4f4c8f438d8361a",
+  "mandatory": [
+    "control",
+    "desktop",
+    "chain"
+  ],
+  "policy": "All 51 frozen ROI unchanged; 12 exact chain archived frames, desktop exact accepted frames and mobile frozen; incomplete evidence fails closed. Experiments compare all applicable V85 Header and mobile ROI. No changes to renderer, no new original requests.",
+  "foregroundDiagnostic": {
+    "referenceBackground": [
+      248.0958904109589,
+      248.0958904109589,
+      248.0958904109589
+    ],
+    "candidateBackgroundV88": [
+      248.62983995869902,
+      220.39855446566855,
+      221.66752710376872
+    ],
+    "threshold24": {
+      "ownBackgroundOutside": 1899,
+      "sharedReferenceOutside": 0
+    },
+    "classification": "DIAGNOSTIC_ONLY"
+  },
+  "notice": {
+    "region": "mobile-4-chain-copy",
+    "y": 827,
+    "changed": 6018,
+    "policy": "Retain independent recovery notice; full ROI unchanged"
+  },
+  "trials": [
+    "color810",
+    "type810"
+  ]
+}
