@@ -1,0 +1,33 @@
+name: TARA V5 offline differential acceptance
+on:
+  push:
+    branches: [recovery/production-audit]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  offline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify frozen inputs
+        run: |
+          sha256sum -c <<EOF
+          a805ecec0b972a4ffecec2001a17ef2a897279f0b6ffae2c0fc31e1fecace6e2  package-lock.json
+          422dc2e224779e755da3280d7d068b026bf4f7ffbf78401465859a6ccff2d22a  src/recovery/v4/fixtures.json
+          eb8e3b823081981e33d9a81609752c4551544e28a234cb78fd48d00c5e640858  src/recovery/v5/fixtures.json
+          EOF
+      - run: npm ci --no-audit --no-fund
+      - run: npm test
+      - run: npm run test:v2
+      - run: npm run test:v3
+      - run: npm run test:v4
+      - run: node --test tests/v5/*.test.mjs
+      - run: python3 -m unittest discover -s scripts -p 'test_*.py'
+      - run: npm run build
+      - run: npx playwright install chromium
+      - run: npm run test:browser

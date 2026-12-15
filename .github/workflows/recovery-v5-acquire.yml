@@ -1,9 +1,5 @@
 name: TARA V5 card pose and state evidence
 on:
-  push:
-    branches: [recovery/production-audit]
-    paths:
-      - '.github/workflows/recovery-v5-acquire.yml'
   workflow_dispatch:
 permissions:
   contents: read

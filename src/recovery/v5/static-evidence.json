@@ -1,0 +1,1509 @@
+{
+  "run": 49495125780,
+  "artifact": 16857925852,
+  "sourceCommit": "de9e6b1be30fe1f44381005241f8145ba46b3de0",
+  "sourceEvidenceHash": "14508ec8babfa23d9ebff95eac10a53189a24ebad75cbb0acb82b398cb8b116b",
+  "request": {
+    "path": "/",
+    "status": 200,
+    "bytes": 304061,
+    "sha256": "e8fac4f7814c5d3389610390b0d3a4691176776683aba78fdc5bccde672d100a"
+  },
+  "module": {
+    "bytes": 165259,
+    "sha256": "dcb96b5b456c56518040caeef2d214276137eb1b71dfca40a27744ce3e5b05f6"
+  },
+  "pose": [
+    {
+      "line": 106,
+      "initializer": {
+        "fields": [
+          {
+            "value": {
+              "kind": "SpreadAssignment"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "line": 1295,
+      "initializer": {
+        "fields": [
+          {
+            "name": "out",
+            "value": {
+              "n": 0
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "positions": [
+    {
+      "line": 170,
+      "owner": "restBounds",
+      "method": "set",
+      "receiver": "three",
+      "kind": "PropertyAccessExpression",
+      "expression": {
+        "prop": "z",
+        "of": {
+          "id": "P",
+          "binding": 168
+        }
+      },
+      "value": null,
+      "status": "EXCLUDED_THREE"
+    },
+    {
+      "line": 171,
+      "owner": "restBounds",
+      "method": "set",
+      "receiver": "three",
+      "kind": "PropertyAccessExpression",
+      "expression": {
+        "prop": "rz",
+        "of": {
+          "id": "P",
+          "binding": 168
+        }
+      },
+      "value": null,
+      "status": "EXCLUDED_THREE"
+    },
+    {
+      "line": 183,
+      "owner": "restBounds",
+      "method": "set",
+      "receiver": "three",
+      "kind": "ConditionalExpression",
+      "expression": {
+        "if": {
+          "op": "&",
+          "a": {
+            "id": "i",
+            "binding": 182
+          },
+          "b": {
+            "n": 4
+          }
+        },
+        "yes": {
+          "prop": "z",
+          "of": {
+            "prop": "max",
+            "of": {
+              "id": "b",
+              "binding": 181
+            }
+          }
+        },
+        "no": {
+          "prop": "z",
+          "of": {
+            "prop": "min",
+            "of": {
+              "id": "b",
+              "binding": 181
+            }
+          }
+        }
+      },
+      "value": null,
+      "status": "EXCLUDED_THREE"
+    },
+    {
+      "line": 842,
+      "owner": "applyPoses",
+      "method": "set",
+      "receiver": "unknown",
+      "kind": "BinaryExpression",
+      "expression": {
+        "op": "+",
+        "a": {
+          "prop": "z",
+          "of": {
+            "id": "phonePose",
+            "binding": 105
+          }
+        },
+        "b": {
+          "prop": "z",
+          "of": {
+            "id": "phoneLift",
+            "binding": 894
+          }
+        }
+      },
+      "value": null,
+      "status": "HOLD_RECEIVER"
+    },
+    {
+      "line": 847,
+      "owner": "applyPoses",
+      "method": "set",
+      "receiver": "unknown",
+      "kind": "PropertyAccessExpression",
+      "expression": {
+        "prop": "rz",
+        "of": {
+          "id": "phonePose",
+          "binding": 105
+        }
+      },
+      "value": null,
+      "status": "HOLD_RECEIVER"
+    },
+    {
+      "line": 852,
+      "owner": "applyPoses",
+      "method": "set",
+      "receiver": "unknown",
+      "kind": "BinaryExpression",
+      "expression": {
+        "op": "+",
+        "a": {
+          "prop": "z",
+          "of": {
+            "id": "cardPose",
+            "binding": 106
+          }
+        },
+        "b": {
+          "prop": "z",
+          "of": {
+            "id": "cardLift",
+            "binding": 893
+          }
+        }
+      },
+      "value": null,
+      "status": "HOLD_RECEIVER"
+    },
+    {
+      "line": 857,
+      "owner": "applyPoses",
+      "method": "set",
+      "receiver": "unknown",
+      "kind": "PropertyAccessExpression",
+      "expression": {
+        "prop": "rz",
+        "of": {
+          "id": "cardPose",
+          "binding": 106
+        }
+      },
+      "value": null,
+      "status": "HOLD_RECEIVER"
+    },
+    {
+      "line": 925,
+      "owner": "flipLift",
+      "method": "set",
+      "receiver": "three",
+      "kind": "PropertyAccessExpression",
+      "expression": {
+        "prop": "z",
+        "of": {
+          "id": "cardPose",
+          "binding": 106
+        }
+      },
+      "value": null,
+      "status": "EXCLUDED_THREE"
+    },
+    {
+      "line": 929,
+      "owner": "flipLift",
+      "method": "set",
+      "receiver": "three",
+      "kind": "PropertyAccessExpression",
+      "expression": {
+        "prop": "z",
+        "of": {
+          "id": "_ft",
+          "binding": 891
+        }
+      },
+      "value": null,
+      "status": "EXCLUDED_THREE"
+    },
+    {
+      "line": 959,
+      "owner": "flipCard",
+      "method": "to",
+      "receiver": "timeline",
+      "kind": "Identifier",
+      "expression": {
+        "id": "back",
+        "binding": 954
+      },
+      "value": null,
+      "status": "HOLD_DYNAMIC"
+    },
+    {
+      "line": 959,
+      "owner": "flipCard",
+      "method": "to",
+      "receiver": "timeline",
+      "kind": "Identifier",
+      "expression": {
+        "id": "back",
+        "binding": 954
+      },
+      "value": null,
+      "status": "HOLD_DYNAMIC"
+    },
+    {
+      "line": 959,
+      "owner": "flipCard",
+      "method": "to",
+      "receiver": "timeline",
+      "kind": "Identifier",
+      "expression": {
+        "id": "back",
+        "binding": 954
+      },
+      "value": null,
+      "status": "HOLD_DYNAMIC"
+    },
+    {
+      "line": 1140,
+      "owner": "buildScrollStory",
+      "method": "fromTo",
+      "receiver": "timeline",
+      "kind": "BinaryExpression",
+      "expression": {
+        "op": "+",
+        "a": {
+          "n": 5
+        },
+        "b": {
+          "id": "INTRO_SHIFT",
+          "binding": 90
+        }
+      },
+      "value": null,
+      "status": "HOLD_DYNAMIC"
+    },
+    {
+      "line": 1140,
+      "owner": "buildScrollStory",
+      "method": "fromTo",
+      "receiver": "timeline",
+      "kind": "BinaryExpression",
+      "expression": {
+        "op": "+",
+        "a": {
+          "n": 5
+        },
+        "b": {
+          "id": "INTRO_SHIFT",
+          "binding": 90
+        }
+      },
+      "value": null,
+      "status": "HOLD_DYNAMIC"
+    },
+    {
+      "line": 1140,
+      "owner": "buildScrollStory",
+      "method": "to",
+      "receiver": "timeline",
+      "kind": "BinaryExpression",
+      "expression": {
+        "op": "+",
+        "a": {
+          "n": 4.8
+        },
+        "b": {
+          "id": "INTRO_SHIFT",
+          "binding": 90
+        }
+      },
+      "value": null,
+      "status": "HOLD_DYNAMIC"
+    },
+    {
+      "line": 1258,
+      "owner": "buildScrollStory",
+      "method": "to",
+      "receiver": "timeline",
+      "kind": "BinaryExpression",
+      "expression": {
+        "op": "+",
+        "a": {
+          "op": "+",
+          "a": {
+            "id": "at",
+            "binding": 1251
+          },
+          "b": {
+            "id": "IN",
+            "binding": 1235
+          }
+        },
+        "b": {
+          "id": "HOLD",
+          "binding": 1236
+        }
+      },
+      "value": null,
+      "status": "HOLD_DYNAMIC"
+    },
+    {
+      "line": 1258,
+      "owner": "buildScrollStory",
+      "method": "fromTo",
+      "receiver": "timeline",
+      "kind": "Identifier",
+      "expression": {
+        "id": "at",
+        "binding": 1251
+      },
+      "value": null,
+      "status": "HOLD_DYNAMIC"
+    },
+    {
+      "line": 1269,
+      "owner": "buildScrollStory",
+      "method": "fromTo",
+      "receiver": "timeline",
+      "kind": "Identifier",
+      "expression": {
+        "id": "at",
+        "binding": 1251
+      },
+      "value": null,
+      "status": "HOLD_DYNAMIC"
+    },
+    {
+      "line": 2132,
+      "owner": "buildRevealBlock",
+      "method": "set",
+      "receiver": "three",
+      "kind": "ConditionalExpression",
+      "expression": {
+        "if": {
+          "op": "&",
+          "a": {
+            "id": "i",
+            "binding": 2131
+          },
+          "b": {
+            "n": 4
+          }
+        },
+        "yes": {
+          "prop": "z",
+          "of": {
+            "prop": "max",
+            "of": {
+              "id": "cardBox",
+              "binding": 2121
+            }
+          }
+        },
+        "no": {
+          "prop": "z",
+          "of": {
+            "prop": "min",
+            "of": {
+              "id": "cardBox",
+              "binding": 2121
+            }
+          }
+        }
+      },
+      "value": null,
+      "status": "EXCLUDED_THREE"
+    },
+    {
+      "line": 2181,
+      "owner": "render",
+      "method": "set",
+      "receiver": "unknown",
+      "kind": "BinaryExpression",
+      "expression": {
+        "op": "+",
+        "a": {
+          "prop": "z",
+          "of": {
+            "id": "BASE",
+            "binding": 2161
+          }
+        },
+        "b": {
+          "op": "*",
+          "a": {
+            "op": "*",
+            "a": {
+              "call": {
+                "prop": "sin",
+                "of": {
+                  "id": "Math",
+                  "binding": null
+                }
+              },
+              "args": [
+                {
+                  "op": "/",
+                  "a": {
+                    "id": "t",
+                    "binding": 2172
+                  },
+                  "b": {
+                    "n": 3100
+                  }
+                }
+              ]
+            },
+            "b": {
+              "call": {
+                "id": "rad",
+                "binding": 15
+              },
+              "args": [
+                {
+                  "n": 1.5
+                }
+              ]
+            }
+          },
+          "b": {
+            "id": "F",
+            "binding": 2178
+          }
+        }
+      },
+      "value": null,
+      "status": "HOLD_RECEIVER"
+    },
+    {
+      "line": 2196,
+      "owner": "render",
+      "method": "set",
+      "receiver": "three",
+      "kind": "CallExpression",
+      "expression": {
+        "call": {
+          "id": "rad",
+          "binding": 15
+        },
+        "args": [
+          {
+            "op": "+",
+            "a": {
+              "prop": "tuckRoll",
+              "of": {
+                "id": "CARD",
+                "binding": 2104
+              }
+            },
+            "b": {
+              "op": "*",
+              "a": {
+                "op": "-",
+                "a": {
+                  "prop": "outRoll",
+                  "of": {
+                    "id": "CARD",
+                    "binding": 2104
+                  }
+                },
+                "b": {
+                  "prop": "tuckRoll",
+                  "of": {
+                    "id": "CARD",
+                    "binding": 2104
+                  }
+                }
+              },
+              "b": {
+                "id": "s",
+                "binding": 2187
+              }
+            }
+          }
+        ]
+      },
+      "value": null,
+      "status": "EXCLUDED_THREE"
+    },
+    {
+      "line": 2209,
+      "owner": "render",
+      "method": "set",
+      "receiver": "three",
+      "kind": "CallExpression",
+      "expression": {
+        "call": {
+          "id": "mix",
+          "binding": 2188
+        },
+        "args": [
+          {
+            "s": "behind"
+          }
+        ]
+      },
+      "value": null,
+      "status": "EXCLUDED_THREE"
+    },
+    {
+      "line": 2514,
+      "owner": "buildRevealBlock",
+      "method": "fromTo",
+      "receiver": "unknown",
+      "kind": "Identifier",
+      "expression": {
+        "id": "BENEFIT_ENTRY_AT",
+        "binding": 2375
+      },
+      "value": null,
+      "status": "HOLD_RECEIVER"
+    },
+    {
+      "line": 2514,
+      "owner": "buildRevealBlock",
+      "method": "fromTo",
+      "receiver": "unknown",
+      "kind": "Identifier",
+      "expression": {
+        "id": "LAND_AT",
+        "binding": 2374
+      },
+      "value": null,
+      "status": "HOLD_RECEIVER"
+    },
+    {
+      "line": 2514,
+      "owner": "buildRevealBlock",
+      "method": "fromTo",
+      "receiver": "unknown",
+      "kind": "Identifier",
+      "expression": {
+        "id": "LAND_AT",
+        "binding": 2374
+      },
+      "value": null,
+      "status": "HOLD_RECEIVER"
+    },
+    {
+      "line": 2514,
+      "owner": "buildRevealBlock",
+      "method": "to",
+      "receiver": "unknown",
+      "kind": "Identifier",
+      "expression": {
+        "id": "TITLE_EXIT_AT",
+        "binding": 2373
+      },
+      "value": null,
+      "status": "HOLD_RECEIVER"
+    },
+    {
+      "line": 2514,
+      "owner": "buildRevealBlock",
+      "method": "to",
+      "receiver": "unknown",
+      "kind": "Identifier",
+      "expression": {
+        "id": "TITLE_EXIT_AT",
+        "binding": 2373
+      },
+      "value": null,
+      "status": "HOLD_RECEIVER"
+    },
+    {
+      "line": 2588,
+      "owner": "buildRevealBlock",
+      "method": "fromTo",
+      "receiver": "unknown",
+      "kind": "Identifier",
+      "expression": {
+        "id": "BENEFIT_ENTRY_AT",
+        "binding": 2375
+      },
+      "value": null,
+      "status": "HOLD_RECEIVER"
+    },
+    {
+      "line": 2599,
+      "owner": "buildRevealBlock",
+      "method": "addLabel",
+      "receiver": "unknown",
+      "kind": "Identifier",
+      "expression": {
+        "id": "S0_AT",
+        "binding": 2376
+      },
+      "value": null,
+      "status": "HOLD_RECEIVER"
+    },
+    {
+      "line": 2606,
+      "owner": "buildRevealBlock",
+      "method": "set",
+      "receiver": "unknown",
+      "kind": "BinaryExpression",
+      "expression": {
+        "op": "+",
+        "a": {
+          "id": "moveAt",
+          "binding": 2601
+        },
+        "b": {
+          "op": "*",
+          "a": {
+            "id": "weight",
+            "binding": 2604
+          },
+          "b": {
+            "id": "COPY_IN_AT",
+            "binding": 1515
+          }
+        }
+      },
+      "value": null,
+      "status": "HOLD_RECEIVER"
+    },
+    {
+      "line": 2606,
+      "owner": "buildRevealBlock",
+      "method": "fromTo",
+      "receiver": "unknown",
+      "kind": "BinaryExpression",
+      "expression": {
+        "op": "+",
+        "a": {
+          "id": "moveAt",
+          "binding": 2601
+        },
+        "b": {
+          "op": "*",
+          "a": {
+            "id": "weight",
+            "binding": 2604
+          },
+          "b": {
+            "id": "COPY_IN_AT",
+            "binding": 1515
+          }
+        }
+      },
+      "value": null,
+      "status": "HOLD_RECEIVER"
+    },
+    {
+      "line": 2606,
+      "owner": "buildRevealBlock",
+      "method": "fromTo",
+      "receiver": "unknown",
+      "kind": "BinaryExpression",
+      "expression": {
+        "op": "+",
+        "a": {
+          "id": "moveAt",
+          "binding": 2601
+        },
+        "b": {
+          "op": "*",
+          "a": {
+            "id": "weight",
+            "binding": 2604
+          },
+          "b": {
+            "id": "COPY_OUT_AT",
+            "binding": 1513
+          }
+        }
+      },
+      "value": null,
+      "status": "HOLD_RECEIVER"
+    },
+    {
+      "line": 2606,
+      "owner": "buildRevealBlock",
+      "method": "to",
+      "receiver": "unknown",
+      "kind": "BinaryExpression",
+      "expression": {
+        "op": "+",
+        "a": {
+          "id": "moveAt",
+          "binding": 2601
+        },
+        "b": {
+          "op": "*",
+          "a": {
+            "id": "weight",
+            "binding": 2604
+          },
+          "b": {
+            "id": "MOVE_LEAD_FRACTION",
+            "binding": 1512
+          }
+        }
+      },
+      "value": null,
+      "status": "HOLD_RECEIVER"
+    },
+    {
+      "line": 2606,
+      "owner": "buildRevealBlock",
+      "method": "to",
+      "receiver": "unknown",
+      "kind": "BinaryExpression",
+      "expression": {
+        "op": "+",
+        "a": {
+          "id": "moveAt",
+          "binding": 2601
+        },
+        "b": {
+          "op": "*",
+          "a": {
+            "id": "weight",
+            "binding": 2604
+          },
+          "b": {
+            "id": "MOVE_LEAD_FRACTION",
+            "binding": 1512
+          }
+        }
+      },
+      "value": null,
+      "status": "HOLD_RECEIVER"
+    },
+    {
+      "line": 2653,
+      "owner": "buildRevealBlock",
+      "method": "to",
+      "receiver": "unknown",
+      "kind": "BinaryExpression",
+      "expression": {
+        "op": "+",
+        "a": {
+          "id": "moveAt",
+          "binding": 2601
+        },
+        "b": {
+          "op": "*",
+          "a": {
+            "id": "weight",
+            "binding": 2604
+          },
+          "b": {
+            "id": "MOVE_LEAD_FRACTION",
+            "binding": 1512
+          }
+        }
+      },
+      "value": null,
+      "status": "HOLD_RECEIVER"
+    },
+    {
+      "line": 2666,
+      "owner": "buildRevealBlock",
+      "method": "to",
+      "receiver": "unknown",
+      "kind": "Identifier",
+      "expression": {
+        "id": "moveEnd",
+        "binding": 2605
+      },
+      "value": null,
+      "status": "HOLD_RECEIVER"
+    },
+    {
+      "line": 2675,
+      "owner": "buildRevealBlock",
+      "method": "addLabel",
+      "receiver": "unknown",
+      "kind": "BinaryExpression",
+      "expression": {
+        "op": "+",
+        "a": {
+          "id": "moveEnd",
+          "binding": 2605
+        },
+        "b": {
+          "id": "FINAL_DWELL_WEIGHT",
+          "binding": 1501
+        }
+      },
+      "value": null,
+      "status": "HOLD_RECEIVER"
+    },
+    {
+      "line": 2677,
+      "owner": "buildRevealBlock",
+      "method": "addLabel",
+      "receiver": "unknown",
+      "kind": "Identifier",
+      "expression": {
+        "id": "moveEnd",
+        "binding": 2605
+      },
+      "value": null,
+      "status": "HOLD_RECEIVER"
+    },
+    {
+      "line": 2747,
+      "owner": "buildRevealBlock",
+      "method": "to",
+      "receiver": "timeline",
+      "kind": "ConditionalExpression",
+      "expression": {
+        "if": {
+          "op": ">",
+          "a": {
+            "id": "i",
+            "binding": 2732
+          },
+          "b": {
+            "n": 0
+          }
+        },
+        "yes": {
+          "s": ">"
+        },
+        "no": {
+          "n": 0
+        }
+      },
+      "value": null,
+      "status": "HOLD_DYNAMIC"
+    }
+  ],
+  "phone": [
+    {
+      "name": "paintClipFrame",
+      "guards": [
+        {
+          "line": 1822,
+          "condition": {
+            "op": "||",
+            "a": {
+              "op": "||",
+              "a": {
+                "unary": "!",
+                "arg": {
+                  "id": "v",
+                  "binding": 1821
+                }
+              },
+              "b": {
+                "op": "<",
+                "a": {
+                  "prop": "readyState",
+                  "of": {
+                    "id": "v",
+                    "binding": 1821
+                  }
+                },
+                "b": {
+                  "n": 2
+                }
+              }
+            },
+            "b": {
+              "unary": "!",
+              "arg": {
+                "call": {
+                  "id": "ready",
+                  "binding": 1780
+                },
+                "args": [
+                  {
+                    "index": {
+                      "id": "at",
+                      "binding": 1820
+                    },
+                    "of": {
+                      "id": "SCREENS",
+                      "binding": 1300
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "thenReturns": true
+        }
+      ],
+      "writes": [
+        {
+          "line": 1827,
+          "target": {
+            "prop": "needsUpdate",
+            "of": {
+              "id": "canvasTex",
+              "binding": 1759
+            }
+          },
+          "operator": "=",
+          "value": {
+            "b": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "playClip",
+      "guards": [
+        {
+          "line": 1893,
+          "condition": {
+            "unary": "!",
+            "arg": {
+              "id": "v",
+              "binding": 1892
+            }
+          },
+          "thenReturns": true
+        }
+      ],
+      "writes": [
+        {
+          "line": 1907,
+          "target": {
+            "id": "clipRun",
+            "binding": 1874
+          },
+          "operator": "=",
+          "value": {
+            "fields": [
+              {
+                "name": "stop",
+                "value": {
+                  "kind": "ArrowFunction"
+                }
+              },
+              {
+                "name": "dismiss",
+                "value": {
+                  "kind": "ArrowFunction"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "line": 1921,
+          "target": {
+            "prop": "currentTime",
+            "of": {
+              "id": "v",
+              "binding": 1892
+            }
+          },
+          "operator": "=",
+          "value": {
+            "n": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "tapScreen",
+      "guards": [
+        {
+          "line": 1954,
+          "condition": {
+            "op": "||",
+            "a": {
+              "unary": "!",
+              "arg": {
+                "id": "screen",
+                "binding": 1743
+              }
+            },
+            "b": {
+              "unary": "!",
+              "arg": {
+                "index": {
+                  "id": "shownIdx",
+                  "binding": 1863
+                },
+                "of": {
+                  "id": "TAPS",
+                  "binding": 1344
+                }
+              }
+            }
+          },
+          "thenReturns": true
+        },
+        {
+          "line": 1955,
+          "condition": {
+            "id": "clipRun",
+            "binding": 1874
+          },
+          "thenReturns": true
+        },
+        {
+          "line": 1956,
+          "condition": {
+            "id": "tapTl",
+            "binding": 1867
+          },
+          "thenReturns": true
+        },
+        {
+          "line": 1959,
+          "condition": {
+            "prop": "clip",
+            "of": {
+              "id": "step",
+              "binding": 1958
+            }
+          },
+          "thenReturns": true
+        },
+        {
+          "line": 1963,
+          "condition": {
+            "unary": "!",
+            "arg": {
+              "call": {
+                "id": "ready",
+                "binding": 1780
+              },
+              "args": [
+                {
+                  "prop": "over",
+                  "of": {
+                    "id": "step",
+                    "binding": 1958
+                  }
+                }
+              ]
+            }
+          },
+          "thenReturns": true
+        }
+      ],
+      "writes": [
+        {
+          "line": 1962,
+          "target": {
+            "prop": "over",
+            "of": {
+              "id": "step",
+              "binding": 1958
+            }
+          },
+          "operator": "=",
+          "value": {
+            "call": {
+              "id": "nextOver",
+              "binding": 1443
+            },
+            "args": [
+              {
+                "index": {
+                  "id": "at",
+                  "binding": 1957
+                },
+                "of": {
+                  "id": "TAPS",
+                  "binding": 1344
+                }
+              },
+              {
+                "id": "ready",
+                "binding": 1780
+              },
+              {
+                "id": "img",
+                "binding": 1766
+              }
+            ]
+          }
+        },
+        {
+          "line": 1967,
+          "target": {
+            "prop": "p",
+            "of": {
+              "id": "tapProg",
+              "binding": 1868
+            }
+          },
+          "operator": "=",
+          "value": {
+            "n": 0
+          }
+        },
+        {
+          "line": 1968,
+          "target": {
+            "id": "tapOpen",
+            "binding": 1871
+          },
+          "operator": "=",
+          "value": {
+            "fields": [
+              {
+                "name": "step",
+                "value": {
+                  "kind": "ShorthandPropertyAssignment"
+                }
+              },
+              {
+                "name": "at",
+                "value": {
+                  "kind": "ShorthandPropertyAssignment"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "line": 1969,
+          "target": {
+            "id": "tapTl",
+            "binding": 1867
+          },
+          "operator": "=",
+          "value": {
+            "call": {
+              "prop": "to",
+              "of": {
+                "call": {
+                  "prop": "to",
+                  "of": {
+                    "call": {
+                      "prop": "timeline",
+                      "of": {
+                        "id": "gsap",
+                        "binding": null
+                      }
+                    },
+                    "args": [
+                      {
+                        "fields": [
+                          {
+                            "name": "onComplete",
+                            "value": {
+                              "kind": "ArrowFunction"
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                },
+                "args": [
+                  {
+                    "id": "tapProg",
+                    "binding": 1868
+                  },
+                  {
+                    "fields": [
+                      {
+                        "name": "p",
+                        "value": {
+                          "n": 1
+                        }
+                      },
+                      {
+                        "name": "duration",
+                        "value": {
+                          "id": "MOVE",
+                          "binding": 1318
+                        }
+                      },
+                      {
+                        "name": "ease",
+                        "value": {
+                          "id": "EASE",
+                          "binding": 1321
+                        }
+                      },
+                      {
+                        "name": "onUpdate",
+                        "value": {
+                          "id": "paint",
+                          "binding": 1964
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            "args": [
+              {
+                "id": "tapProg",
+                "binding": 1868
+              },
+              {
+                "fields": [
+                  {
+                    "name": "p",
+                    "value": {
+                      "n": 0
+                    }
+                  },
+                  {
+                    "name": "duration",
+                    "value": {
+                      "id": "MOVE",
+                      "binding": 1318
+                    }
+                  },
+                  {
+                    "name": "ease",
+                    "value": {
+                      "id": "EASE",
+                      "binding": 1321
+                    }
+                  },
+                  {
+                    "name": "delay",
+                    "value": {
+                      "op": "/",
+                      "a": {
+                        "id": "TAP_HOLD",
+                        "binding": 1335
+                      },
+                      "b": {
+                        "n": 1000
+                      }
+                    }
+                  },
+                  {
+                    "name": "onUpdate",
+                    "value": {
+                      "id": "paint",
+                      "binding": 1964
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "showScreen",
+      "guards": [
+        {
+          "line": 1995,
+          "condition": {
+            "op": "||",
+            "a": {
+              "unary": "!",
+              "arg": {
+                "id": "screen",
+                "binding": 1743
+              }
+            },
+            "b": {
+              "op": "===",
+              "a": {
+                "id": "i",
+                "binding": 1994
+              },
+              "b": {
+                "id": "shownIdx",
+                "binding": 1863
+              }
+            }
+          },
+          "thenReturns": true
+        },
+        {
+          "line": 2005,
+          "condition": {
+            "op": ">",
+            "a": {
+              "call": {
+                "prop": "abs",
+                "of": {
+                  "id": "Math",
+                  "binding": null
+                }
+              },
+              "args": [
+                {
+                  "op": "-",
+                  "a": {
+                    "id": "i",
+                    "binding": 1994
+                  },
+                  "b": {
+                    "id": "previousIdx",
+                    "binding": 1997
+                  }
+                }
+              ]
+            },
+            "b": {
+              "n": 1
+            }
+          },
+          "thenReturns": true
+        },
+        {
+          "line": 2011,
+          "condition": {
+            "unary": "!",
+            "arg": {
+              "id": "step",
+              "binding": 1999
+            }
+          },
+          "thenReturns": true
+        }
+      ],
+      "writes": [
+        {
+          "line": 2001,
+          "target": {
+            "id": "shownIdx",
+            "binding": 1863
+          },
+          "operator": "=",
+          "value": {
+            "id": "i",
+            "binding": 1994
+          }
+        },
+        {
+          "line": 2015,
+          "target": {
+            "prop": "p",
+            "of": {
+              "id": "prog",
+              "binding": 1864
+            }
+          },
+          "operator": "=",
+          "value": {
+            "if": {
+              "id": "forward",
+              "binding": 1998
+            },
+            "yes": {
+              "n": 0
+            },
+            "no": {
+              "n": 1
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "functions": [
+    {
+      "name": "restBounds",
+      "dependencies": 16,
+      "guards": 3,
+      "writes": 4,
+      "calls": 14
+    },
+    {
+      "name": "reframe",
+      "dependencies": 18,
+      "guards": 7,
+      "writes": 0,
+      "calls": 18
+    },
+    {
+      "name": "applyPoses",
+      "dependencies": 18,
+      "guards": 3,
+      "writes": 0,
+      "calls": 6
+    },
+    {
+      "name": "flipLift",
+      "dependencies": 8,
+      "guards": 1,
+      "writes": 0,
+      "calls": 7
+    },
+    {
+      "name": "flipCard",
+      "dependencies": 13,
+      "guards": 1,
+      "writes": 1,
+      "calls": 9
+    },
+    {
+      "name": "updatePoke",
+      "dependencies": 16,
+      "guards": 7,
+      "writes": 2,
+      "calls": 27
+    },
+    {
+      "name": "buildScrollStory",
+      "dependencies": 8,
+      "guards": 2,
+      "writes": 0,
+      "calls": 26
+    },
+    {
+      "name": "buildRevealBlock",
+      "dependencies": 3,
+      "guards": 5,
+      "writes": 4,
+      "calls": 54
+    },
+    {
+      "name": "slotShiftPct",
+      "dependencies": 3,
+      "guards": 0,
+      "writes": 2,
+      "calls": 0
+    },
+    {
+      "name": "paintClipFrame",
+      "dependencies": 8,
+      "guards": 1,
+      "writes": 1,
+      "calls": 4
+    },
+    {
+      "name": "playClip",
+      "dependencies": 2,
+      "guards": 1,
+      "writes": 2,
+      "calls": 3
+    },
+    {
+      "name": "tapScreen",
+      "dependencies": 17,
+      "guards": 5,
+      "writes": 4,
+      "calls": 8
+    },
+    {
+      "name": "showScreen",
+      "dependencies": 9,
+      "guards": 3,
+      "writes": 2,
+      "calls": 6
+    }
+  ],
+  "vector": [
+    {
+      "name": "flipLift",
+      "status": "PASS_AST_FIXTURES",
+      "attempted": 226,
+      "samples": 226,
+      "errors": []
+    }
+  ],
+  "limitations": "Function census covers 13 directly named declarations; cardRoom and wireScrub retained from V4, not newly resolved. Receiver classification conservative; HOLD_RECEIVER is not proof of GSAP or Three.js. Guard branches are static, not async runtime traces."
+}

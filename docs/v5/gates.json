@@ -1,0 +1,23 @@
+{
+  "baselineV4": "PASS",
+  "flipLift": "PASS_AST_FIXTURES",
+  "cardPose": "PARTIAL_LEXICAL_NOT_RUNTIME",
+  "restBounds": "PARTIAL_EIGHT_CORNER_SUBPROBLEM",
+  "reframe": "HOLD",
+  "applyPoses": "HOLD",
+  "flipCard": "PARTIAL_STATIC",
+  "updatePoke": "HOLD",
+  "paintClipFrame": "PARTIAL_STATIC_GUARD",
+  "playClip": "PARTIAL_STATIC_GUARD",
+  "tapScreen": "PARTIAL_STATIC_GUARD",
+  "showScreen": "PARTIAL_STATIC_GUARD",
+  "phoneStateMachine": "HOLD",
+  "dynamicTimeline": "PARTIAL_10_EXPRESSIONS_21_RECEIVERS_HOLD",
+  "cardRoom": "HOLD_V4_METADATA_ONLY",
+  "slotShiftPct": "HOLD",
+  "wireScrub": "HOLD_V4_METADATA_ONLY",
+  "runtime": "HOLD",
+  "pixelParity": "NOT_TESTED",
+  "sourceMaps": "HOLD",
+  "deployment": "NOT_RUN"
+}
