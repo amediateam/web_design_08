@@ -1,0 +1,24 @@
+{
+  "run": 49491183388,
+  "artifact": 16854858688,
+  "commit": "c1b06fadcb8f601e97e97941a439a3b20965c046",
+  "archiveSha256": "1a40e6f95acdb4715e02eead1732fca2c053eb30ea3a840f0bc56f3dd8924ef8",
+  "oracleSha256": "ea3118e0177e26a9d6de5e50fe117a4cfd6dd59d42acc11a94bcc1bed214f044",
+  "static": {
+    "rad": 81,
+    "spring": 243,
+    "phonePush": 76,
+    "flipLift": {
+      "samples": 1,
+      "attempted": 76,
+      "error": "unsupported external binding cardPose"
+    }
+  },
+  "spring": {
+    "omega": 3.2,
+    "zeta": 0.85,
+    "line": 1017
+  },
+  "lockVerified": true,
+  "notes": "Static AST interpretation on controlled fixtures, not live original runtime. All dynamic timeline positions and phone state-machine transitions remain HOLD."
+}

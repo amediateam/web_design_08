@@ -6,6 +6,7 @@ const Home = lazy(() => import('../pages/HomePage'))
 const Legal = lazy(() => import('../pages/LegalPage'))
 const Unrecovered = lazy(() => import('../pages/UnrecoveredPage'))
 const SceneLab = lazy(() => import('../recovery/SceneLab'))
+const OracleLab = lazy(() => import('../recovery/v4/OracleLab'))
 export default function App() {
-  return <><aside className="notice">Independent recovery preview · not a live financial service</aside><Suspense fallback={<main role="status">Loading preview…</main>}><Routes><Route path="/" element={<Home/>}/><Route path="/legal" element={<Legal/>}/>{unrecoveredPaths.map(path=><Route key={path} path={path} element={<Unrecovered/>}/>)}<Route path="/__recovery/scene" element={<SceneLab/>}/><Route path="*" element={<main className="shell"><h1>Page not recovered</h1><Link to="/">Home</Link></main>}/></Routes></Suspense></>
+  return <><aside className="notice">Independent recovery preview · not a live financial service</aside><Suspense fallback={<main role="status">Loading preview…</main>}><Routes><Route path="/" element={<Home/>}/><Route path="/legal" element={<Legal/>}/>{unrecoveredPaths.map(path=><Route key={path} path={path} element={<Unrecovered/>}/>)}<Route path="/__recovery/scene" element={<SceneLab/>}/><Route path="/__recovery/oracle" element={<OracleLab/>}/><Route path="*" element={<main className="shell"><h1>Page not recovered</h1><Link to="/">Home</Link></main>}/></Routes></Suspense></>
 }

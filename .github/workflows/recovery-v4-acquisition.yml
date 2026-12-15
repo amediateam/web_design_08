@@ -1,9 +1,5 @@
 name: TARA V4 lexical oracle acquisition
 on:
-  push:
-    branches: [recovery/production-audit]
-    paths:
-      - '.github/workflows/recovery-v4-acquisition.yml'
   workflow_dispatch:
 permissions:
   contents: read

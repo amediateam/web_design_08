@@ -1,0 +1,46 @@
+name: TARA V4 offline differential acceptance
+on:
+  push:
+    branches: [recovery/production-audit]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  offline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check frozen fixture
+        id: fixture
+        run: |
+          if test -f src/recovery/v4/fixtures.json; then echo "present=true" >> "$GITHUB_OUTPUT"; else echo "present=false" >> "$GITHUB_OUTPUT"; fi
+      - uses: actions/download-artifact@v4
+        if: steps.fixture.outputs.present == 'false'
+        with:
+          name: tara-v4-oracle
+          run-id: 49491183388
+          github-token: ${{ github.token }}
+      - name: Freeze verified oracle fixtures
+        run: node scripts/v4/freeze.mjs
+      - name: Lockfile integrity
+        run: echo 'a805ecec0b972a4ffecec2001a17ef2a897279f0b6ffae2c0fc31e1fecace6e2  package-lock.json' | sha256sum -c -
+      - run: npm ci --no-audit --no-fund
+      - run: npm test
+      - run: npm run test:v2
+      - run: npm run test:v3
+      - run: npm run test:v4
+      - run: python3 -m unittest discover -s scripts -p 'test_*.py'
+      - run: npm run build
+      - run: npx playwright install chromium
+      - run: npm run test:browser
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: tara-v4-offline-fixture
+          path: src/recovery/v4/fixtures.json
+          retention-days: 14
