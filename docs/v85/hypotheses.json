@@ -1,0 +1,24 @@
+{
+  "sourceArtifact": 16875971732,
+  "sourceReportSHA256": "8c3fa7ced1723761e27e77bedc9b178d061feffb08f23229b28a764a816aad66",
+  "variants": [
+    {
+      "id": "join",
+      "basis": "Original disabled preview action Join 58x26px rather than 96px Motion fixture; same header container; V84 card content unchanged."
+    },
+    {
+      "id": "join-white",
+      "basis": "Original sampled card RGB 255,255,255; combine with semantic Join."
+    },
+    {
+      "id": "mobile-colors",
+      "basis": "Exact sampled circle RGB #C3EDCE #FFC7C7, otherwise unchanged V84 mobile story."
+    },
+    {
+      "id": "mobile-copy",
+      "basis": "Original copy is wider and starts earlier; faded second line; 0.53125px H1 optical shift from V83. Local estimates, not identified font."
+    }
+  ],
+  "geometry": "Semantic Join is the explicitly altered target; button box separately checked against original observed sampled 58x26 rect (right inset 100 desktop / 24 mobile), all previous section/canvas/header checks retained.",
+  "policy": "All 51 frozen V8 ROI checks and exact control RGB unchanged; header metrics additionally protected against V84 tech-mark; all 12 header ROIs must remain improved. 18 ink ablation retained. No automatic promotion."
+}

@@ -1,7 +1,5 @@
 name: TARA V8 underlying content and glyph reconstruction
 on:
-  push:
-    branches: [recovery/production-audit]
   workflow_dispatch:
 permissions:
   contents: read
