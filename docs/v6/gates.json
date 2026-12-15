@@ -1,0 +1,19 @@
+{
+  "originalDesktop": "PARTIAL_OBSERVED_6",
+  "originalMobile": "HOLD_CONTEXT_DESTROYED",
+  "cameraMatrices": "HOLD",
+  "restBounds": "PARTIAL_STATIC_COMPOSITION",
+  "reframe": "PARTIAL_STATIC_FACTOR",
+  "applyPoses": "PARTIAL_STATIC_POSE_COMPOSITION",
+  "flipCard": "PARTIAL_STATIC",
+  "updatePoke": "HOLD",
+  "cardRoom": "STATIC_SYMBOL_ONLY",
+  "slotShiftPct": "STATIC_LOOP_ONLY",
+  "wireScrub": "STATIC_CALLBACK_CENSUS",
+  "phoneMediaLifecycle": "HOLD_ORIGINAL_LOCAL_ADAPTER_ONLY",
+  "timelineReceivers": "PARTIAL_7_CLASSIFIED_14_UNKNOWN",
+  "timelineConstantCandidates": "4_RECORDS_3_DISTINCT_VALUES",
+  "sourceMaps": "HOLD",
+  "pixelParity": "NOT_TESTED",
+  "deployment": "NOT_RUN"
+}

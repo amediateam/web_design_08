@@ -1,8 +1,5 @@
 name: TARA V6 bounded original browser evidence
 on:
-  push:
-    branches: [recovery/production-audit]
-    paths: ['.github/workflows/recovery-v6-runtime.yml']
   workflow_dispatch:
 permissions:
   contents: read

@@ -1,0 +1,62 @@
+{
+  "run": 49496699293,
+  "artifact": 16858775056,
+  "sourceCommit": "b66c5b7a66e719731e6d7269665a33824e9c1c34",
+  "artifactJsonSHA256": "3b63b7a864affe5bba5df49f671b1d247d8b3f6ebd889711ca2fe7ba85ee039b",
+  "status": "PARTIAL_DESKTOP_OBSERVED",
+  "http": {
+    "home": 200,
+    "requests": 61,
+    "status200": 54,
+    "status206": 7,
+    "blockedStatus": null
+  },
+  "desktop": {
+    "width": 1440,
+    "height": 900,
+    "scrollHeight": 18070,
+    "scrollY": [
+      0,
+      1717,
+      4293,
+      8585,
+      12878,
+      17170
+    ],
+    "canvasCount": 4,
+    "canvasBacking": [
+      [
+        1440,
+        900
+      ],
+      [
+        720,
+        739
+      ],
+      [
+        720,
+        739
+      ],
+      [
+        420,
+        420
+      ]
+    ],
+    "videoCount": 5,
+    "videoDurations": [
+      5.041667,
+      2.5,
+      2.55,
+      0.75,
+      0.75
+    ],
+    "animationCount": 1
+  },
+  "mobile": {
+    "samples": 0,
+    "reason": "Execution context destroyed during navigation after viewport resize"
+  },
+  "cameraTransforms": "NOT_EXPOSED",
+  "originalPixelComparisons": 0,
+  "limitations": "Restricted browser: third-party dependencies and analytics filtered, no original internal camera/mesh matrices, no taps or playback actions. Six desktop samples only. No retry."
+}
