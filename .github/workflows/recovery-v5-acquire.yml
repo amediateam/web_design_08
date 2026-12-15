@@ -1,0 +1,31 @@
+name: TARA V5 card pose and state evidence
+on:
+  push:
+    branches: [recovery/production-audit]
+    paths:
+      - '.github/workflows/recovery-v5-acquire.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  evidence:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          sha256sum -c <<EOF
+          a805ecec0b972a4ffecec2001a17ef2a897279f0b6ffae2c0fc31e1fecace6e2  package-lock.json
+          422dc2e224779e755da3280d7d068b026bf4f7ffbf78401465859a6ccff2d22a  src/recovery/v4/fixtures.json
+          EOF
+      - run: npm ci --no-audit --no-fund
+      - run: node --test tests/v5/*.test.mjs
+      - run: node scripts/v5/acquire.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tara-v5-evidence
+          path: recovery-output/v5*.json
+          retention-days: 14

@@ -1,0 +1,3 @@
+# TARA V5 — card pose, state and dynamic timeline recovery
+Baseline f577fbc565642b70c3500728db58312637685a7f. Final V4 run 49491793415 SUCCESS. Lockfile and V4 frozen cases unchanged.
+One public homepage request, exact SHA of HTML and module required; no maps, redirects, retries or third-party fetches. No source execution. New vector oracle accepts explicit synthetic cardPose after lexical binding validation, not original runtime card pose. Static analyzer records selected function dependencies, state guards and writes, distinguishes known timeline receivers from Three.js operations, resolves immutable numeric expressions only. Uncertain receivers and dynamic state remain HOLD. Acquisition pending. No deployment.
