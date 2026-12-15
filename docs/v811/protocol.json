@@ -1,0 +1,22 @@
+{
+  "baseline": "706aa55597a085fcf419c385e2c8dd97cb538c2f",
+  "priorRun": 49560484219,
+  "priorArtifact": 16888104915,
+  "priorReportSHA256": "3072f019a657c950fb4d8f8c0a819ab88be132c790f833497fbfdaee2dc06f71",
+  "mandatory": [
+    "control",
+    "desktop",
+    "chain"
+  ],
+  "experiments": [
+    "shape811",
+    "gradient811",
+    "glyph811"
+  ],
+  "evidence": {
+    "card": "Original visible bottom edge approx (85,62) to (306,100); nearly vertical side edges; skewY(10deg) hypothesis.",
+    "gradient": "Linear least-squares fit on archived unoccluded margins x28–70 /330–360, y0–149 (excluding header y15–50), green/blue angle ~160deg. Rounded CSS endpoints.",
+    "glyph": "Narrower body optical width and intermediate tone, second-line fade; no content deletion."
+  },
+  "policy": "V810 fail-closed gate unchanged; all 51 frozen ROI, exact accepted desktop and chain RGB, all 12 V85 Header and three V85 mobile ROI in experiments; compare Color810 metrics separately, no automatic promotion. Notice retained; diagnostic split is not acceptance metric."
+}

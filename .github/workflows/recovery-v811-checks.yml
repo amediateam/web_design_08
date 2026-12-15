@@ -1,0 +1,148 @@
+name: TARA V8 color and glyph final isolation
+on:
+  push:
+    branches: [recovery/production-audit]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  offline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify frozen inputs
+        run: |
+          sha256sum -c <<EOF
+          a805ecec0b972a4ffecec2001a17ef2a897279f0b6ffae2c0fc31e1fecace6e2  package-lock.json
+          422dc2e224779e755da3280d7d068b026bf4f7ffbf78401465859a6ccff2d22a  src/recovery/v4/fixtures.json
+          eb8e3b823081981e33d9a81609752c4551544e28a234cb78fd48d00c5e640858  src/recovery/v5/fixtures.json
+          3b63b7a864affe5bba5df49f671b1d247d8b3f6ebd889711ca2fe7ba85ee039b  docs/v6/full-evidence.json
+          EOF
+      - run: npm ci --no-audit --no-fund
+      - run: npm test
+      - run: npm run test:v2
+      - run: npm run test:v3
+      - run: npm run test:v4
+      - run: node --test tests/v5/*.test.mjs
+      - run: node --test tests/v6/*.test.mjs
+      - run: node --test tests/v7/*.test.mjs
+      - run: node --test tests/v8/*.test.mjs
+      - run: node --test tests/v81/*.test.mjs
+      - run: node --test tests/v82/*.test.mjs
+      - run: node --test tests/v83/*.test.mjs
+      - run: node --test tests/v84/*.test.mjs
+      - run: node --test tests/v85/*.test.mjs
+      - run: node --test tests/v86/*.test.mjs
+      - run: node --test tests/v88/*.test.mjs
+      - run: node --test tests/v89/*.test.mjs
+      - run: node --test tests/v810/*.test.mjs
+      - run: node --test tests/v811/*.test.mjs
+      - run: python3 -m unittest discover -s scripts -p 'test_*.py'
+      - run: npm run build
+      - run: npx playwright install chromium
+      - run: npm run test:browser
+      - uses: actions/download-artifact@v4
+        with:
+          name: tara-v7-complete-evidence
+          run-id: 49499037215
+          github-token: ${{ github.token }}
+          path: baseline
+      - uses: actions/download-artifact@v4
+        with:
+          name: tara-v7-candidate-evidence
+          run-id: 49499605694
+          github-token: ${{ github.token }}
+          path: previous
+      - uses: actions/download-artifact@v4
+        with:
+          name: tara-v8-regional-evidence
+          run-id: 49523901361
+          github-token: ${{ github.token }}
+          path: frozen-v8
+      - uses: actions/download-artifact@v4
+        with:
+          name: tara-v81-evidence
+          run-id: 49527937199
+          github-token: ${{ github.token }}
+          path: closing
+      - uses: actions/download-artifact@v4
+        with:
+          name: tara-v82-isolation-evidence
+          run-id: 49530432348
+          github-token: ${{ github.token }}
+          path: isolation
+      - uses: actions/download-artifact@v4
+        with:
+          name: tara-v83-optical-evidence
+          run-id: 49531726385
+          github-token: ${{ github.token }}
+          path: optical
+      - uses: actions/download-artifact@v4
+        with:
+          name: tara-v84-content-evidence
+          run-id: 49533228199
+          github-token: ${{ github.token }}
+          path: content-v84
+      - uses: actions/download-artifact@v4
+        with:
+          name: tara-v85-semantic-evidence
+          run-id: 49537030334
+          github-token: ${{ github.token }}
+          path: semantic-v85
+      - uses: actions/download-artifact@v4
+        with:
+          name: tara-v86-glyph-evidence
+          run-id: 49539303365
+          github-token: ${{ github.token }}
+          path: glyph-v86
+      - uses: actions/download-artifact@v4
+        with:
+          name: tara-v87-context-evidence
+          run-id: 49553504955
+          github-token: ${{ github.token }}
+          path: context-v87
+      - uses: actions/download-artifact@v4
+        with:
+          name: tara-v87-final-evidence
+          run-id: 49554346774
+          github-token: ${{ github.token }}
+          path: closing-v87
+      - uses: actions/download-artifact@v4
+        with:
+          name: tara-v88-integration-evidence
+          run-id: 49556770424
+          github-token: ${{ github.token }}
+          path: integration-v88
+      - uses: actions/download-artifact@v4
+        with:
+          name: tara-v89-isolation-evidence
+          run-id: 49559094879
+          github-token: ${{ github.token }}
+          path: isolation-v89
+      - uses: actions/download-artifact@v4
+        with:
+          name: tara-v810-protected-evidence
+          run-id: 49560484219
+          github-token: ${{ github.token }}
+          path: protected-v810
+      - run: |
+          npm run preview -- --port 4173 --strictPort > /tmp/preview.log 2>&1 &
+          for i in $(seq 1 20); do curl -fsS http://127.0.0.1:4173/ > /dev/null && break; sleep 1; done
+          node scripts/v7/candidate.mjs
+          node scripts/v8/run.mjs
+          node scripts/v8/geometry.mjs
+          node scripts/v811/check.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: tara-v811-isolation-evidence
+          path: |
+            recovery-output/candidate/
+            recovery-output/v8/
+            recovery-output/v811/
+          retention-days: 14
