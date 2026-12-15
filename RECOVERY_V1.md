@@ -5,7 +5,7 @@ Status: PARTIAL / EVIDENCE HOLD
 
 ## Direct observations
 - Public rendered home page: hero, two account sections, benefits, technical capabilities, partners, waitlist UI (header and footer), footer links.
-- /legal: legal document index, seven document links plus home.
+- /legal: legal document index, eight document links plus home.
 - /phone-scene/home.webp: confirmed publicly accessible phone-screen illustration; not copied.
 - /logo.svg: referenced, fetch not verified.
 - robots.txt and sitemap.xml: web reader did not return content; HTTP status unknown.
