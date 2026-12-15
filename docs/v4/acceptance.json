@@ -1,0 +1,76 @@
+{
+  "run": 49491616006,
+  "job": 152359417522,
+  "codeCommit": "5c179bc45cf0d7355141a9dfeab78f6dcf452acd",
+  "fixture": {
+    "artifact": 16856052788,
+    "bytes": 81810,
+    "sha256": "422dc2e224779e755da3280d7d068b026bf4f7ffbf78401465859a6ccff2d22a"
+  },
+  "tests": {
+    "nodeV1": 3,
+    "nodeV2": 7,
+    "nodeV3": 6,
+    "nodeV4": 11,
+    "python": 4,
+    "browser": 9,
+    "total": 40,
+    "failed": 0
+  },
+  "buildSeconds": 2.35,
+  "browserSeconds": 6,
+  "comparisons": [
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "report": {
+        "rad": 81,
+        "spring": 1458,
+        "phone": 228,
+        "timeline": 210,
+        "maxRad": 0,
+        "maxSpring": 0,
+        "maxPhone": 2.220446049250313e-16,
+        "maxTimeline": 4.996243425647862e-7,
+        "maxTiming": 0,
+        "scrollChecks": 42,
+        "maxScrollError": 0,
+        "maxScrollBoundsError": 0
+      }
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "report": {
+        "rad": 81,
+        "spring": 1458,
+        "phone": 228,
+        "timeline": 210,
+        "maxRad": 0,
+        "maxSpring": 0,
+        "maxPhone": 2.220446049250313e-16,
+        "maxTimeline": 4.996243425647862e-7,
+        "maxTiming": 0,
+        "scrollChecks": 42,
+        "maxScrollError": 0,
+        "maxScrollBoundsError": 0
+      }
+    }
+  ],
+  "totals": {
+    "rad": 162,
+    "spring": 2916,
+    "phone": 456,
+    "timeline": 420,
+    "scroll": 84,
+    "all": 4038,
+    "astOracleCompared": 3534,
+    "localLibraryComparisons": 504
+  },
+  "originalLiveRuntimeComparisons": 0,
+  "originalPixelComparisons": 0
+}

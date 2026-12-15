@@ -1,7 +1,7 @@
 {
-  "rad": "PASS_AST_SAMPLED",
-  "spring": "PASS_AST_SAMPLED",
-  "phonePush": "PASS_AST_SAMPLED",
+  "rad": "PASS_AST_SAMPLED_AND_LOCAL_DIFFERENTIAL",
+  "spring": "PASS_AST_SAMPLED_AND_LOCAL_DIFFERENTIAL",
+  "phonePush": "PASS_AST_SAMPLED_AND_LOCAL_DIFFERENTIAL",
   "flipLift": "PARTIAL_NULL_BRANCH_ONLY",
   "restBounds": "HOLD",
   "reframe": "HOLD",
@@ -20,5 +20,8 @@
   "sourceMaps": "HOLD",
   "originalRuntime": "HOLD",
   "pixelParity": "NOT_TESTED",
-  "deployment": "NOT_RUN"
+  "deployment": "NOT_RUN",
+  "timelineLiteralSubset": "PASS_LOCAL_10_TRACKS",
+  "scrollPredicateSubset": "PASS_LOCAL_2_PREDICATES",
+  "lockfile": "PASS_SHA256_NPM_CI"
 }

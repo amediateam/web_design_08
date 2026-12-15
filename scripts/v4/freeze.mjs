@@ -24,5 +24,6 @@ if(existsSync(src)){
 if(!existsSync(path))throw Error('frozen fixture file missing')
 const s=readFileSync(path,'utf8'),d=JSON.parse(s)
 if(d.sourceDigest!==expected||d.rad.length!==81||d.spring.length!==243||d.phone.length!==76||d.timeline.length!==10||d.scroll.length!==2)throw Error('invalid fixture set')
+if(hash(s)!=='422dc2e224779e755da3280d7d068b026bf4f7ffbf78401465859a6ccff2d22a')throw Error('frozen fixture digest mismatch')
 for(let i=0;i<s.length;i+=2000)console.log('FIXTURE_CHUNK '+i+' '+JSON.stringify(s.slice(i,i+2000)))
 console.log('FIXTURE_SHA '+hash(s)+' '+s.length)
