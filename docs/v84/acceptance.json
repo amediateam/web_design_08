@@ -1,0 +1,404 @@
+{
+  "run": 49533228199,
+  "job": 152502718157,
+  "codeCommit": "38fc5ff0eb73626e012f7bdd5a3fb61d093d0d99",
+  "conclusion": "success",
+  "tests": {
+    "node": 49,
+    "python": 4,
+    "browser": 16,
+    "total": 69
+  },
+  "buildSeconds": 2.12,
+  "browserSeconds": 9,
+  "artifact": 16875971732,
+  "archiveSHA256": "db93b1bd6980bb1bdf3bd642b51cfe36692c6fd6c0fe7ab748ff8f1ac10ea7c5",
+  "content": {
+    "sha256": "8c3fa7ced1723761e27e77bedc9b178d061feffb08f23229b28a764a816aad66",
+    "summary": {
+      "screenshots": 50,
+      "regionalComparisons": 204,
+      "semanticComponentsAccepted": 0
+    },
+    "ink": {
+      "geometrySame": true,
+      "controlRGB": 0,
+      "changedPriorSpill": 18,
+      "count": 11948,
+      "outside": 18,
+      "bbox": [
+        25,
+        210,
+        277,
+        368
+      ]
+    },
+    "reports": [
+      {
+        "mode": "control",
+        "summary": {
+          "regressions": 0,
+          "improved": 0,
+          "boundaryFailures": 0,
+          "pixelProxyPass": 0
+        },
+        "decision": "PASS_CONTROL",
+        "regressed": [],
+        "improved": [],
+        "boundaryFailures": [],
+        "targetMetrics": [
+          {
+            "id": "desktop-5-header",
+            "ssim": 0.5765679149482076,
+            "bbox": 31,
+            "recall": 0.1543172075933864
+          },
+          {
+            "id": "mobile-0-hero-typography",
+            "ssim": 0.4523284819005061,
+            "bbox": 97,
+            "recall": 0.2382035247299602
+          },
+          {
+            "id": "mobile-0-hero-cta",
+            "ssim": 0.47009603363722,
+            "bbox": 89,
+            "recall": 0.0878594249201278
+          },
+          {
+            "id": "mobile-1-intro-icons",
+            "ssim": 0.5715118663257277,
+            "bbox": 28,
+            "recall": 0.2273627031257193
+          },
+          {
+            "id": "mobile-1-intro-copy",
+            "ssim": 0.7394038687208718,
+            "bbox": null,
+            "recall": 0
+          }
+        ]
+      },
+      {
+        "mode": "tech",
+        "summary": {
+          "regressions": 1,
+          "improved": 1,
+          "boundaryFailures": 0,
+          "pixelProxyPass": 0
+        },
+        "decision": "REJECT",
+        "regressed": [
+          {
+            "id": "desktop-5-join",
+            "metrics": [
+              "ssim",
+              "foregroundMAE",
+              "fg.precision",
+              "edge.precision"
+            ]
+          }
+        ],
+        "improved": [
+          "desktop-5-header"
+        ],
+        "boundaryFailures": [],
+        "targetMetrics": [
+          {
+            "id": "desktop-5-header",
+            "ssim": 0.612531823499023,
+            "bbox": 4,
+            "recall": 0.4439681567666871
+          },
+          {
+            "id": "mobile-0-hero-typography",
+            "ssim": 0.4523284819005061,
+            "bbox": 97,
+            "recall": 0.2382035247299602
+          },
+          {
+            "id": "mobile-0-hero-cta",
+            "ssim": 0.47009603363722,
+            "bbox": 89,
+            "recall": 0.0878594249201278
+          },
+          {
+            "id": "mobile-1-intro-icons",
+            "ssim": 0.5715118663257277,
+            "bbox": 28,
+            "recall": 0.2273627031257193
+          },
+          {
+            "id": "mobile-1-intro-copy",
+            "ssim": 0.7394038687208718,
+            "bbox": null,
+            "recall": 0
+          }
+        ]
+      },
+      {
+        "mode": "tech-mark",
+        "summary": {
+          "regressions": 1,
+          "improved": 12,
+          "boundaryFailures": 0,
+          "pixelProxyPass": 0
+        },
+        "decision": "REJECT",
+        "regressed": [
+          {
+            "id": "desktop-5-join",
+            "metrics": [
+              "ssim",
+              "foregroundMAE",
+              "fg.precision",
+              "edge.precision"
+            ]
+          }
+        ],
+        "improved": [
+          "desktop-0-header",
+          "desktop-1-header",
+          "desktop-2-header",
+          "desktop-3-header",
+          "desktop-4-header",
+          "desktop-5-header",
+          "mobile-0-header",
+          "mobile-1-header",
+          "mobile-2-header",
+          "mobile-3-header",
+          "mobile-4-header",
+          "mobile-5-header"
+        ],
+        "boundaryFailures": [],
+        "targetMetrics": [
+          {
+            "id": "desktop-5-header",
+            "ssim": 0.8148651522887129,
+            "bbox": 1,
+            "recall": 0.6197183098591549
+          },
+          {
+            "id": "mobile-0-hero-typography",
+            "ssim": 0.4523284819005061,
+            "bbox": 97,
+            "recall": 0.2382035247299602
+          },
+          {
+            "id": "mobile-0-hero-cta",
+            "ssim": 0.47009603363722,
+            "bbox": 89,
+            "recall": 0.0878594249201278
+          },
+          {
+            "id": "mobile-1-intro-icons",
+            "ssim": 0.5715118663257277,
+            "bbox": 28,
+            "recall": 0.2273627031257193
+          },
+          {
+            "id": "mobile-1-intro-copy",
+            "ssim": 0.7394038687208718,
+            "bbox": null,
+            "recall": 0
+          }
+        ]
+      },
+      {
+        "mode": "mobile-story",
+        "summary": {
+          "regressions": 3,
+          "improved": 1,
+          "boundaryFailures": 0,
+          "pixelProxyPass": 0
+        },
+        "decision": "REJECT",
+        "regressed": [
+          {
+            "id": "mobile-0-hero-typography",
+            "metrics": [
+              "edge.precision"
+            ]
+          },
+          {
+            "id": "mobile-1-intro-icons",
+            "metrics": [
+              "bboxError"
+            ]
+          },
+          {
+            "id": "mobile-1-intro-copy",
+            "metrics": [
+              "ssim",
+              "mae",
+              "changedPixelFraction"
+            ]
+          }
+        ],
+        "improved": [
+          "mobile-0-hero-cta"
+        ],
+        "boundaryFailures": [],
+        "targetMetrics": [
+          {
+            "id": "desktop-5-header",
+            "ssim": 0.5765679149482076,
+            "bbox": 31,
+            "recall": 0.1543172075933864
+          },
+          {
+            "id": "mobile-0-hero-typography",
+            "ssim": 0.5448500627144948,
+            "bbox": 6,
+            "recall": 0.5986355884025014
+          },
+          {
+            "id": "mobile-0-hero-cta",
+            "ssim": 0.8064491452395348,
+            "bbox": 0,
+            "recall": 0.8889776357827476
+          },
+          {
+            "id": "mobile-1-intro-icons",
+            "ssim": 0.9481919327784653,
+            "bbox": 42,
+            "recall": 0.9949822768494223
+          },
+          {
+            "id": "mobile-1-intro-copy",
+            "ssim": 0.7353037283106222,
+            "bbox": 21,
+            "recall": 0.38163716814159293
+          }
+        ]
+      }
+    ]
+  },
+  "geometry": {
+    "summary": {
+      "frames": 12,
+      "geometryChecks": 192,
+      "protectedChecks": 168,
+      "protectedFailures": 0,
+      "unprotectedFailures": 0,
+      "intermediateLocalChecks": 6,
+      "intermediateFailures": 0
+    },
+    "failures": [],
+    "intermediate": [
+      {
+        "viewport": [
+          320,
+          640
+        ],
+        "profile": "extrapolated",
+        "canvasCount": 4,
+        "overflow": 0,
+        "pass": true
+      },
+      {
+        "viewport": [
+          768,
+          1024
+        ],
+        "profile": "extrapolated",
+        "canvasCount": 4,
+        "overflow": 0,
+        "pass": true
+      },
+      {
+        "viewport": [
+          860,
+          800
+        ],
+        "profile": "extrapolated",
+        "canvasCount": 4,
+        "overflow": 0,
+        "pass": true
+      },
+      {
+        "viewport": [
+          861,
+          800
+        ],
+        "profile": "extrapolated",
+        "canvasCount": 4,
+        "overflow": 0,
+        "pass": true
+      },
+      {
+        "viewport": [
+          1024,
+          768
+        ],
+        "profile": "extrapolated",
+        "canvasCount": 4,
+        "overflow": 0,
+        "pass": true
+      },
+      {
+        "viewport": [
+          1280,
+          720
+        ],
+        "profile": "extrapolated",
+        "canvasCount": 4,
+        "overflow": 0,
+        "pass": true
+      }
+    ]
+  },
+  "independentAudit": {
+    "verifiedHistoricalPNG": 178,
+    "verifiedNewPNG": 50,
+    "independentExactRGBCounts": 49,
+    "countMismatches": 0,
+    "ablation": {
+      "changed": 11948,
+      "priorSpillChanged": 18,
+      "geometrySame": true,
+      "bbox": [
+        25,
+        210,
+        277,
+        368
+      ],
+      "bboxConvention": "exclusive end",
+      "interpretation": "Changing only visibility of control H1 removes all 18 previously recorded out-of-box pixels; cause of those pixels established in local Chromium. No old gate relaxed."
+    },
+    "sampledOriginalRGB": {
+      "desktop5Cards": [
+        255,
+        255,
+        255
+      ],
+      "mobile1VaultCircle": [
+        195,
+        237,
+        206
+      ],
+      "mobile1CardCircle": [
+        255,
+        199,
+        199
+      ],
+      "mobileBackground": [
+        248,
+        248,
+        248
+      ]
+    },
+    "note": "V8.4 experimental colors were approximations (#fcfcfc, #bfeacb, #ffc3c4); measured correction is a future evidence-based hypothesis, not already tested.",
+    "terminalCTA": {
+      "frozenSSIM": 0.898674,
+      "techMarkSSIM": 0.873522,
+      "frozenForegroundPrecision": 0.670262,
+      "techMarkForegroundPrecision": 0.624582,
+      "interpretation": "Adding the visible underlying white card row changes the mixed CTA ROI despite unchanged header button DOM. No proven CTA mitigation."
+    }
+  },
+  "decision": "KEEP_CONTROL_REJECT_ALL_THREE_COMPOSITION_VARIANTS",
+  "semanticComponentsAccepted": 0,
+  "fullVisualAcceptance": "NOT_ACCEPTED",
+  "deployment": "NOT_RUN"
+}

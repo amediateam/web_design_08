@@ -1,0 +1,17 @@
+{
+  "historicalEvidence": "PASS_178_PNG",
+  "newEvidence": "PASS_50_PNG",
+  "independentRGB": "PASS_49_COUNTS",
+  "controlFrozenRGB": "PASS_12_OF_12",
+  "controlROI": "PASS_51_OF_51",
+  "geometry": "PASS_192_OF_192",
+  "protectedGeometry": "PASS_168_OF_168",
+  "inkSpillCause": "PASS_LOCAL_VISIBILITY_ABLATION_18_OF_18",
+  "originalGlyphParity": "HOLD",
+  "tech": "REJECT_1_CTA_ROI",
+  "techMark": "REJECT_1_CTA_ROI_12_HEADER_IMPROVEMENTS",
+  "mobileStory": "REJECT_3_ROI",
+  "continuousHeroMotion": "HOLD",
+  "absoluteParity": "NOT_ACCEPTED_50_FAIL_1_HOLD",
+  "deployment": "NOT_RUN"
+}

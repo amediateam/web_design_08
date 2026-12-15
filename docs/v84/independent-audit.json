@@ -1,0 +1,49 @@
+{
+  "verifiedHistoricalPNG": 178,
+  "verifiedNewPNG": 50,
+  "independentExactRGBCounts": 49,
+  "countMismatches": 0,
+  "ablation": {
+    "changed": 11948,
+    "priorSpillChanged": 18,
+    "geometrySame": true,
+    "bbox": [
+      25,
+      210,
+      277,
+      368
+    ],
+    "bboxConvention": "exclusive end",
+    "interpretation": "Changing only visibility of control H1 removes all 18 previously recorded out-of-box pixels; cause of those pixels established in local Chromium. No old gate relaxed."
+  },
+  "sampledOriginalRGB": {
+    "desktop5Cards": [
+      255,
+      255,
+      255
+    ],
+    "mobile1VaultCircle": [
+      195,
+      237,
+      206
+    ],
+    "mobile1CardCircle": [
+      255,
+      199,
+      199
+    ],
+    "mobileBackground": [
+      248,
+      248,
+      248
+    ]
+  },
+  "note": "V8.4 experimental colors were approximations (#fcfcfc, #bfeacb, #ffc3c4); measured correction is a future evidence-based hypothesis, not already tested.",
+  "terminalCTA": {
+    "frozenSSIM": 0.898674,
+    "techMarkSSIM": 0.873522,
+    "frozenForegroundPrecision": 0.670262,
+    "techMarkForegroundPrecision": 0.624582,
+    "interpretation": "Adding the visible underlying white card row changes the mixed CTA ROI despite unchanged header button DOM. No proven CTA mitigation."
+  }
+}
